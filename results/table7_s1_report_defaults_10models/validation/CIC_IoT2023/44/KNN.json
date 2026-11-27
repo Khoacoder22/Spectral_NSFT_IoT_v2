@@ -1,0 +1,14 @@
+﻿{
+  "params": "{\"n_neighbors\": 5}",
+  "n_train": 800,
+  "n_eval": 1600,
+  "fit_seconds": 0.00022620003437623382,
+  "mcc": 0.785792815069654,
+  "macro_f1": 75.307662691549,
+  "accuracy": 84.9375,
+  "dataset": "CIC_IoT2023",
+  "seed": 44,
+  "model": "KNN",
+  "scaler": "QuantileTransformer",
+  "poly": -1
+}

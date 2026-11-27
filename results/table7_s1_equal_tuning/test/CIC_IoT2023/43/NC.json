@@ -1,0 +1,15 @@
+﻿{
+  "dataset": "CIC_IoT2023",
+  "seed": 43,
+  "model": "NC",
+  "scaler": "StandardScaler",
+  "poly": -1,
+  "params": "{\"shrink_threshold\": 0.5}",
+  "validation_mcc": 0.7085265871498778,
+  "n_train": 7640,
+  "n_test": 2000,
+  "mcc": 0.7041988427245292,
+  "macro_f1": 65.93974764432235,
+  "accuracy": 79.55,
+  "effective_nu": null
+}

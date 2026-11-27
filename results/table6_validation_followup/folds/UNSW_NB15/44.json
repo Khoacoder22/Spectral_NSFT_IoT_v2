@@ -1,0 +1,20 @@
+﻿{
+  "dataset": "UNSW_NB15",
+  "seed": 44,
+  "split": "followup",
+  "table6_scaler": "QuantileTransformer",
+  "table6_poly": 0,
+  "table6_gamma": 0.1,
+  "table6_Q": 4,
+  "table6_mcc": 0.5188855102582131,
+  "table6_macro_f1": 54.97168065985274,
+  "table6_accuracy": 58.18815331010453,
+  "six_gamma_scaler": "QuantileTransformer",
+  "six_gamma_poly": 0,
+  "six_gamma_gamma": 0.03,
+  "six_gamma_Q": 3,
+  "six_gamma_mcc": 0.553593472501958,
+  "six_gamma_macro_f1": 60.94407719425228,
+  "six_gamma_accuracy": 61.41114982578397,
+  "delta_mcc": -0.03470796224374495
+}

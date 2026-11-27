@@ -1,0 +1,53 @@
+﻿{
+  "repo": "D:\\Research-new\\Spectral-NFST",
+  "repo_code": {
+    "nnfst_competitor16_pipeline.py": "9dd28b71439d9c1195f22889515f2dc172db91e04f1d2b8cf0606e304eed3ad8",
+    "run_nnfst_paper.py": "41f393489ac38a24aa1a88cc49c7398f8ac88f1f9c0a896518327e7314e016f5",
+    "cpai/models.py": "474a684220d68d7d26eb321bd135a1e4505ecbd0417cd0e2cbb5f943e593825b",
+    "cpai/preprocessing.py": "073a2d6e80fc7e222f850371b8b8ec3ad33b48a5b89718f6bbe15d74ff20f7ba",
+    "cpai/datasets.py": "44ec42016d0ac3856a288144ac7b1c9d4e827c7a99dd62fc42bd38f6aef51baa",
+    "cpai/kernels.py": "e909603e2fd75d8c651ee740bf558a3162be12f79d2cf0ce81a9d21fdffb43fc",
+    "cpai/gaussian_elim.py": "a0e269917a92d896b7e5a61fb13d2c504ff4042e1634d1301fafc55641a13043"
+  },
+  "datasets": {
+    "5G_NIDD_1000.csv": [
+      2008024,
+      1787663543045299800
+    ],
+    "BoT_IoT_1000.csv": [
+      2303163,
+      1787663543054806100
+    ],
+    "CIC_IoT2023_1000.csv": [
+      11321799,
+      1787663543102390200
+    ],
+    "edge_iiotset_1000.csv": [
+      2925508,
+      1787663543179023900
+    ],
+    "iotid20_1000.csv": [
+      1116820,
+      1787663543189528500
+    ],
+    "N_BaIoT_1000.csv": [
+      11443191,
+      1787663543147479200
+    ],
+    "ToN_IoT_1000.csv": [
+      1768071,
+      1787663543155981900
+    ],
+    "UNSW_NB15_1000.csv": [
+      2205259,
+      1787663543171015100
+    ]
+  },
+  "fixed_runner": {
+    "run_table7_spectral_fullgrid.py": "eec33863d2fe13e87548b9a207a57326e4017f2bc2fe46f3dfa615ca4e470a4d",
+    "run_table7_s1_equal_tuning.py": "77f6148a64b760af06548d480143a00e0542de051a64dcf5bf30253ff6985f01",
+    "baselines.py": "ce10c727ebb9b960f4049995f6eeab6bb3440b0edc617a48929947f383b1e6cf",
+    "nnfst_paper.py": "2e06c126422409c6b282d7a2df9855735a3ec135cfd14729ded033f710ad1185",
+    "run_s1_fair.py": "3e7ef6c5155e15102a43ee3ac86c5c11cec5707fc70c768485ef7a45d731c388"
+  }
+}

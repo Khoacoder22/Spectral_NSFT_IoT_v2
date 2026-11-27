@@ -1,0 +1,15 @@
+﻿{
+  "dataset": "IoTID20",
+  "seed": 42,
+  "model": "SGD",
+  "scaler": "StandardScaler",
+  "poly": -1,
+  "params": "{\"alpha\": 1e-05, \"loss\": \"hinge\"}",
+  "validation_mcc": 0.950891879401562,
+  "n_train": 2320,
+  "n_test": 600,
+  "mcc": 0.9428300482854611,
+  "macro_f1": 96.17312962689671,
+  "accuracy": 96.16666666666667,
+  "effective_nu": null
+}

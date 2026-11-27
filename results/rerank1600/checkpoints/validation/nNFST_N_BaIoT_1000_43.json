@@ -1,0 +1,38 @@
+﻿[
+  {
+    "model": "nNFST",
+    "dataset": "N_BaIoT_1000",
+    "seed": 43,
+    "scaler": "QuantileTransformer",
+    "poly": 0,
+    "gamma": 0.01,
+    "parameter": 20,
+    "mcc": 0.9929811407924984,
+    "macro_f1": 99.3766776756703,
+    "accuracy": 99.375
+  },
+  {
+    "model": "nNFST",
+    "dataset": "N_BaIoT_1000",
+    "seed": 43,
+    "scaler": "QuantileTransformer",
+    "poly": 0,
+    "gamma": 0.01,
+    "parameter": 30,
+    "mcc": 0.9929811407924984,
+    "macro_f1": 99.3766776756703,
+    "accuracy": 99.375
+  },
+  {
+    "model": "nNFST",
+    "dataset": "N_BaIoT_1000",
+    "seed": 43,
+    "scaler": "QuantileTransformer",
+    "poly": 0,
+    "gamma": 0.003,
+    "parameter": 15,
+    "mcc": 0.9929784471024968,
+    "macro_f1": 99.37583026023157,
+    "accuracy": 99.375
+  }
+]

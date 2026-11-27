@@ -1,0 +1,19 @@
+﻿{
+  "dataset": "ToN_IoT",
+  "held_out": "Malware",
+  "seed": 43,
+  "model": "nNFST",
+  "scaler": "StandardScaler",
+  "poly": -1,
+  "kernel": "l05_exponential_kernel",
+  "gamma": 0.01,
+  "Q": null,
+  "r": 30,
+  "n_train": 4650,
+  "s1_source": "rerank1600_bot_iot/inputs/nnfst_s1_3scalers",
+  "AUROC": 97.64276315789473,
+  "OS_F1": 96.8153879572801,
+  "threshold": 0.011296008882199773,
+  "NDR": 100.0,
+  "KRR": 4.473684210526316
+}

@@ -1,0 +1,19 @@
+﻿{
+  "dataset": "CIC_IoT2023",
+  "held_out": "DDoS/DoS",
+  "seed": 42,
+  "model": "KNFST",
+  "scaler": "QuantileTransformer",
+  "poly": -1,
+  "kernel": "rbf",
+  "gamma": 0.021739130434782608,
+  "Q": null,
+  "r": null,
+  "n_train": 3072,
+  "s1_source": "table7_s1_report_defaults_10models",
+  "AUROC": 98.08449999999999,
+  "OS_F1": 84.97407766848468,
+  "threshold": 0.011590194744703736,
+  "NDR": 99.5,
+  "KRR": 7.3
+}

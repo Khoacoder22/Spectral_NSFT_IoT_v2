@@ -1,0 +1,15 @@
+﻿{
+  "dataset": "IoTID20",
+  "seed": 44,
+  "model": "NuSVC",
+  "scaler": "StandardScaler",
+  "poly": -1,
+  "params": "{\"nu_fraction\": 0.25, \"gamma\": \"auto\"}",
+  "validation_mcc": 0.9221331854084379,
+  "n_train": 2320,
+  "n_test": 600,
+  "mcc": 0.9353547225945633,
+  "macro_f1": 95.68076721861001,
+  "accuracy": 95.66666666666667,
+  "effective_nu": 0.24358974358974358
+}

@@ -1,0 +1,19 @@
+﻿dataset,held_out,seed,model,n_train,scaler,poly,kernel,gamma,Q,r,config_source,threshold,AUROC,OS_F1,NDR,KRR
+IoTID20,DoS,42,KNFST,1248,QuantileTransformer,-1,l05_exponential_kernel,0.01,,,archived_knfst_gamma,0.0063187146970073325,93.10249999999999,69.6799986190974,30.0,5.75
+IoTID20,MITM ARP Spoofing,42,KNFST,1248,QuantileTransformer,-1,l05_exponential_kernel,0.001,,,archived_knfst_gamma,0.001983044854881392,88.715,75.92054671312735,43.0,5.75
+IoTID20,DoS,43,KNFST,1248,QuantileTransformer,-1,l05_exponential_kernel,0.001,,,archived_knfst_gamma,0.001695037503040439,53.690000000000005,53.80305224990555,1.5,6.5
+IoTID20,MITM ARP Spoofing,43,KNFST,1248,QuantileTransformer,-1,l05_exponential_kernel,0.001,,,archived_knfst_gamma,0.0019216500305545483,84.99374999999999,70.0786706284183,31.5,7.249999999999999
+IoTID20,DoS,44,KNFST,1248,QuantileTransformer,-1,l05_exponential_kernel,0.01,,,archived_knfst_gamma,0.008345664958633583,98.4825,96.00402067690904,99.0,4.0
+IoTID20,MITM ARP Spoofing,44,KNFST,1248,QuantileTransformer,-1,l05_exponential_kernel,0.001,,,archived_knfst_gamma,0.0022296632604734174,90.45999999999998,72.62093666048338,34.0,4.75
+IoTID20,DoS,42,Spectral NFST,1248,StandardScaler,-1,l05_exponential_kernel,0.01,2,,table6_s1,0.0010346003118766097,99.76625,91.99143179566596,100.0,9.25
+IoTID20,MITM ARP Spoofing,42,Spectral NFST,1248,StandardScaler,-1,l05_exponential_kernel,0.01,2,,table6_s1,0.005266475460748129,89.4425,64.09892872551214,17.5,5.75
+IoTID20,DoS,43,Spectral NFST,1248,StandardScaler,-1,l05_exponential_kernel,0.01,2,,table6_s1,0.001846803718419727,100.0,94.97716108694628,100.0,4.75
+IoTID20,MITM ARP Spoofing,43,Spectral NFST,1248,StandardScaler,-1,l05_exponential_kernel,0.01,2,,table6_s1,0.002892633344841103,89.32875,68.8235437384615,27.500000000000004,6.25
+IoTID20,DoS,44,Spectral NFST,1248,StandardScaler,-1,l05_exponential_kernel,0.01,2,,table6_s1,0.001545157367059833,99.85624999999999,93.81879280021268,100.0,6.75
+IoTID20,MITM ARP Spoofing,44,Spectral NFST,1248,StandardScaler,-1,l05_exponential_kernel,0.01,2,,table6_s1,0.003652646248007446,90.78249999999998,66.6582000549104,22.5,5.75
+IoTID20,DoS,42,nNFST,1248,QuantileTransformer,-1,l05_exponential_kernel,0.001,,30,final_s1_validation,0.012576416074119837,98.73875,92.86004151153018,99.0,8.25
+IoTID20,MITM ARP Spoofing,42,nNFST,1248,QuantileTransformer,-1,l05_exponential_kernel,0.001,,30,final_s1_validation,0.0200938894224417,89.495,63.918650535750906,19.0,7.75
+IoTID20,DoS,43,nNFST,1248,QuantileTransformer,-1,l05_exponential_kernel,0.001,,30,final_s1_validation,0.01678292786746083,98.24125000000001,95.13407248055464,100.0,3.5000000000000004
+IoTID20,MITM ARP Spoofing,43,nNFST,1248,QuantileTransformer,-1,l05_exponential_kernel,0.001,,30,final_s1_validation,0.02106797594063181,88.77375,62.36878731858651,14.000000000000002,5.25
+IoTID20,DoS,44,nNFST,1248,QuantileTransformer,-1,l05_exponential_kernel,0.001,,30,final_s1_validation,0.01746790637332291,99.95875,93.31723952908737,100.0,6.75
+IoTID20,MITM ARP Spoofing,44,nNFST,1248,QuantileTransformer,-1,l05_exponential_kernel,0.001,,30,final_s1_validation,0.018953310058978885,90.84125,68.22370386604142,26.5,6.5

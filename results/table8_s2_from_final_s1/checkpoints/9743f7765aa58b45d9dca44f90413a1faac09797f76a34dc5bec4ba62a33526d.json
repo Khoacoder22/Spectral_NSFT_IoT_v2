@@ -1,0 +1,19 @@
+﻿{
+  "dataset": "CIC_IoT2023",
+  "held_out": "Scan",
+  "seed": 43,
+  "model": "nNFST",
+  "scaler": "QuantileTransformer",
+  "poly": -1,
+  "kernel": "l05_exponential_kernel",
+  "gamma": 0.01,
+  "Q": null,
+  "r": 30,
+  "n_train": 5504,
+  "s1_source": "rerank1600_bot_iot/inputs/nnfst_s1_3scalers",
+  "AUROC": 98.60805555555555,
+  "OS_F1": 89.95862915156087,
+  "threshold": 0.04964173178832181,
+  "NDR": 100.0,
+  "KRR": 4.055555555555555
+}

@@ -1,0 +1,15 @@
+﻿{
+  "dataset": "N_BaIoT",
+  "seed": 43,
+  "model": "LDA",
+  "scaler": "QuantileTransformer",
+  "poly": -1,
+  "params": "{\"solver\": \"svd\"}",
+  "validation_mcc": 0.8714272078688059,
+  "n_train": 6880,
+  "n_test": 1800,
+  "mcc": 0.8805164717714222,
+  "macro_f1": 87.48743596645608,
+  "accuracy": 89.0,
+  "effective_nu": null
+}

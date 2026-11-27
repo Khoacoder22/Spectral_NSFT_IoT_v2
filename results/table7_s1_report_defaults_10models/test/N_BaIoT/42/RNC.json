@@ -1,0 +1,15 @@
+﻿{
+  "params": "{\"outlier_label\": \"most_frequent\"}",
+  "n_train": 6880,
+  "n_eval": 1800,
+  "fit_seconds": 0.0015991000109352171,
+  "mcc": 0.6974307609508709,
+  "macro_f1": 72.61666407146168,
+  "accuracy": 70.16666666666667,
+  "dataset": "N_BaIoT",
+  "seed": 42,
+  "model": "RNC",
+  "scaler": "QuantileTransformer",
+  "poly": -1,
+  "n_test": 1800
+}

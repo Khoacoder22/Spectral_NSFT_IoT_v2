@@ -1,0 +1,19 @@
+﻿{
+  "dataset": "BoT_IoT",
+  "held_out": "theft",
+  "seed": 44,
+  "model": "KNFST",
+  "scaler": "QuantileTransformer",
+  "poly": -1,
+  "kernel": "rbf",
+  "gamma": 0.045454545454545456,
+  "Q": null,
+  "r": null,
+  "n_train": 5504,
+  "s1_source": "table7_s1_report_defaults_10models",
+  "AUROC": 98.63343253968254,
+  "OS_F1": 94.75371722369906,
+  "threshold": 0.0019766817760693838,
+  "NDR": 100.0,
+  "KRR": 4.888888888888889
+}

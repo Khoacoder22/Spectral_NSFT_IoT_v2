@@ -1,0 +1,19 @@
+﻿{
+  "dataset": "CIC_IoT2023",
+  "held_out": "Spoofing",
+  "seed": 44,
+  "model": "KNFST",
+  "scaler": "QuantileTransformer",
+  "poly": -1,
+  "kernel": "rbf",
+  "gamma": 0.021739130434782608,
+  "Q": null,
+  "r": null,
+  "n_train": 5504,
+  "s1_source": "table7_s1_report_defaults_10models",
+  "AUROC": 90.15472222222223,
+  "OS_F1": 80.91697929638786,
+  "threshold": 0.008746498637089012,
+  "NDR": 37.0,
+  "KRR": 4.444444444444445
+}

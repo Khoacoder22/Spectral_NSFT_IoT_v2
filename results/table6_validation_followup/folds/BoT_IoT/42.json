@@ -1,0 +1,20 @@
+﻿{
+  "dataset": "BoT_IoT",
+  "seed": 42,
+  "split": "followup",
+  "table6_scaler": "QuantileTransformer",
+  "table6_poly": -1,
+  "table6_gamma": 0.01,
+  "table6_Q": 2,
+  "table6_mcc": 0.9827703768182424,
+  "table6_macro_f1": 98.32470791067061,
+  "table6_accuracy": 98.57936998147004,
+  "six_gamma_scaler": "StandardScaler",
+  "six_gamma_poly": -1,
+  "six_gamma_gamma": 0.01,
+  "six_gamma_Q": 2,
+  "six_gamma_mcc": 0.9819850945899443,
+  "six_gamma_macro_f1": 98.12225347700462,
+  "six_gamma_accuracy": 98.51760345892527,
+  "delta_mcc": 0.0007852822282981009
+}

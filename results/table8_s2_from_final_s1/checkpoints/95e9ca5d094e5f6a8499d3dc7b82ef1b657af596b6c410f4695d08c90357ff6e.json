@@ -1,0 +1,19 @@
+﻿{
+  "dataset": "N_BaIoT",
+  "held_out": "tcp",
+  "seed": 44,
+  "model": "KNFST",
+  "scaler": "QuantileTransformer",
+  "poly": -1,
+  "kernel": "rbf",
+  "gamma": 0.008695652173913044,
+  "Q": null,
+  "r": null,
+  "n_train": 4896,
+  "s1_source": "table7_s1_report_defaults_10models",
+  "AUROC": 5.839687499999997,
+  "OS_F1": 82.75982307781653,
+  "threshold": 0.011223059298215007,
+  "NDR": 0.5,
+  "KRR": 4.75
+}

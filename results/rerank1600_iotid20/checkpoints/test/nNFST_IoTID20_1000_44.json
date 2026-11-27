@@ -1,0 +1,14 @@
+﻿{
+  "model": "nNFST",
+  "dataset": "IoTID20_1000",
+  "seed": 44,
+  "scaler": "QuantileTransformer",
+  "poly": -1,
+  "gamma": 0.001,
+  "parameter": 30,
+  "validation_mcc": 0.9687689214527788,
+  "mcc": 0.9675362832909479,
+  "macro_f1": 97.83826798590755,
+  "accuracy": 97.83333333333334,
+  "source": "reused_test"
+}

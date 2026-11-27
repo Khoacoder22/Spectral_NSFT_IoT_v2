@@ -1,0 +1,38 @@
+﻿[
+  {
+    "model": "nNFST",
+    "dataset": "5G_NIDD_1000",
+    "seed": 44,
+    "scaler": "StandardScaler",
+    "poly": -1,
+    "gamma": 0.01,
+    "parameter": 30,
+    "mcc": 0.9914100151276496,
+    "macro_f1": 99.23541852654384,
+    "accuracy": 99.23611111111111
+  },
+  {
+    "model": "nNFST",
+    "dataset": "5G_NIDD_1000",
+    "seed": 44,
+    "scaler": "StandardScaler",
+    "poly": 0,
+    "gamma": 0.01,
+    "parameter": 30,
+    "mcc": 0.9914100151276496,
+    "macro_f1": 99.23541852654384,
+    "accuracy": 99.23611111111111
+  },
+  {
+    "model": "nNFST",
+    "dataset": "5G_NIDD_1000",
+    "seed": 44,
+    "scaler": "StandardScaler",
+    "poly": -1,
+    "gamma": 0.003,
+    "parameter": 15,
+    "mcc": 0.9890641098061763,
+    "macro_f1": 99.02668525044837,
+    "accuracy": 99.02777777777779
+  }
+]

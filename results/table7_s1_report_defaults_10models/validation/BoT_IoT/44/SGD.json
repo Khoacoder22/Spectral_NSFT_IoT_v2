@@ -1,0 +1,14 @@
+﻿{
+  "params": "{\"random_state\": 42}",
+  "n_train": 800,
+  "n_eval": 1619,
+  "fit_seconds": 0.0034047000226564705,
+  "mcc": 0.9549990452462322,
+  "macro_f1": 95.93776726134593,
+  "accuracy": 96.29400864731316,
+  "dataset": "BoT_IoT",
+  "seed": 44,
+  "model": "SGD",
+  "scaler": "QuantileTransformer",
+  "poly": -1
+}

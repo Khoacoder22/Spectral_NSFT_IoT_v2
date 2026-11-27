@@ -1,0 +1,19 @@
+﻿{
+  "dataset": "UNSW_NB15",
+  "held_out": "Shellcode",
+  "seed": 42,
+  "model": "KNFST",
+  "scaler": "QuantileTransformer",
+  "poly": -1,
+  "kernel": "rbf",
+  "gamma": 0.022727272727272728,
+  "Q": null,
+  "r": null,
+  "n_train": 3785,
+  "s1_source": "table7_s1_report_defaults_10models",
+  "AUROC": 74.73036437246964,
+  "OS_F1": 28.452275756877647,
+  "threshold": 0.010027269314109554,
+  "NDR": 13.5,
+  "KRR": 5.748987854251012
+}

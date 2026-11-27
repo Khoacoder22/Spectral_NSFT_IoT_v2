@@ -1,0 +1,15 @@
+﻿{
+  "dataset": "BoT_IoT",
+  "seed": 43,
+  "model": "KNN",
+  "scaler": "StandardScaler",
+  "poly": -1,
+  "params": "{\"n_neighbors\": 3, \"weights\": \"distance\"}",
+  "validation_mcc": 0.9647148101490038,
+  "n_train": 7729,
+  "n_test": 2024,
+  "mcc": 0.9729967538396291,
+  "macro_f1": 97.43337884609402,
+  "accuracy": 97.77667984189723,
+  "effective_nu": null
+}

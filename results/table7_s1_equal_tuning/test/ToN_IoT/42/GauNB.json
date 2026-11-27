@@ -1,0 +1,15 @@
+﻿{
+  "dataset": "ToN_IoT",
+  "seed": 42,
+  "model": "GauNB",
+  "scaler": "RobustScaler",
+  "poly": -1,
+  "params": "{\"var_smoothing\": 1e-09}",
+  "validation_mcc": 0.7400049217311966,
+  "n_train": 7333,
+  "n_test": 1920,
+  "mcc": 0.6276619775449211,
+  "macro_f1": 60.67853315250987,
+  "accuracy": 66.875,
+  "effective_nu": null
+}

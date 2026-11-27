@@ -1,0 +1,15 @@
+﻿{
+  "params": "{\"kernel\": \"rbf\"}",
+  "n_train": 2320,
+  "n_eval": 600,
+  "fit_seconds": 74.97564339998644,
+  "mcc": 0.8251237778507128,
+  "macro_f1": 88.40453685412551,
+  "accuracy": 88.33333333333333,
+  "dataset": "IoTID20",
+  "seed": 43,
+  "model": "KNFST",
+  "scaler": "QuantileTransformer",
+  "poly": -1,
+  "n_test": 600
+}

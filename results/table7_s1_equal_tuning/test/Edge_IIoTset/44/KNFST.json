@@ -1,0 +1,15 @@
+﻿{
+  "dataset": "Edge_IIoTset",
+  "seed": 44,
+  "model": "KNFST",
+  "scaler": "QuantileTransformer",
+  "poly": 0,
+  "params": "{\"gamma\": 0.01}",
+  "validation_mcc": 0.8213474024255055,
+  "n_train": 10545,
+  "n_test": 3000,
+  "mcc": 0.33029133801778654,
+  "macro_f1": 36.754202018276864,
+  "accuracy": 36.93333333333334,
+  "effective_nu": null
+}

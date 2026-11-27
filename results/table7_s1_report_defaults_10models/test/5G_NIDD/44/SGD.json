@@ -1,0 +1,15 @@
+﻿{
+  "params": "{\"random_state\": 42}",
+  "n_train": 6880,
+  "n_eval": 1800,
+  "fit_seconds": 0.05856470001162961,
+  "mcc": 0.9756846269936412,
+  "macro_f1": 97.82925854492665,
+  "accuracy": 97.83333333333334,
+  "dataset": "5G_NIDD",
+  "seed": 44,
+  "model": "SGD",
+  "scaler": "QuantileTransformer",
+  "poly": -1,
+  "n_test": 1800
+}

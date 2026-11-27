@@ -1,0 +1,15 @@
+﻿{
+  "dataset": "Edge_IIoTset",
+  "seed": 43,
+  "model": "LGBM",
+  "scaler": "StandardScaler",
+  "poly": -1,
+  "params": "{\"n_estimators\": 100, \"num_leaves\": 15}",
+  "validation_mcc": 0.8435418570588731,
+  "n_train": 11440,
+  "n_test": 3000,
+  "mcc": 0.891735423672882,
+  "macro_f1": 89.8944375154586,
+  "accuracy": 89.86666666666666,
+  "effective_nu": null
+}

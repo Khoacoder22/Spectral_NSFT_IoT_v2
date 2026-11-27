@@ -1,0 +1,19 @@
+﻿{
+  "dataset": "Edge_IIoTset",
+  "held_out": "DDoS_ICMP",
+  "seed": 42,
+  "model": "Spectral NFST",
+  "scaler": "QuantileTransformer",
+  "poly": -1,
+  "kernel": "l05_exponential_kernel",
+  "gamma": 0.001,
+  "Q": 5,
+  "r": null,
+  "n_train": 8557,
+  "s1_source": "table7_image_configs_recheck",
+  "AUROC": 99.81982142857142,
+  "OS_F1": 74.80312692497164,
+  "threshold": 2.0174588266433382e-05,
+  "NDR": 100.0,
+  "KRR": 4.642857142857143
+}

@@ -1,0 +1,14 @@
+﻿{
+  "model": "Spectral NFST",
+  "dataset": "BoT_IoT_1000",
+  "seed": 43,
+  "scaler": "StandardScaler",
+  "poly": -1,
+  "gamma": 0.01,
+  "parameter": 2,
+  "validation_mcc": 0.9864782448256959,
+  "mcc": 0.9880061474775899,
+  "macro_f1": 98.76047895685804,
+  "accuracy": 99.01185770750988,
+  "source": "reused_test"
+}

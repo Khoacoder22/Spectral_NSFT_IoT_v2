@@ -1,0 +1,15 @@
+﻿{
+  "dataset": "CIC_IoT2023",
+  "seed": 42,
+  "model": "CPAI-OvR",
+  "scaler": "QuantileTransformer",
+  "poly": -1,
+  "params": "{\"gamma\": 0.01, \"ridge\": 1e-05}",
+  "validation_mcc": 0.9529106744602682,
+  "n_train": 7640,
+  "n_test": 2000,
+  "mcc": 0.9665159069903273,
+  "macro_f1": 96.05393328790514,
+  "accuracy": 97.65,
+  "effective_nu": null
+}

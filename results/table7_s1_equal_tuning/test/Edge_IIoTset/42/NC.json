@@ -1,0 +1,15 @@
+﻿{
+  "dataset": "Edge_IIoTset",
+  "seed": 42,
+  "model": "NC",
+  "scaler": "QuantileTransformer",
+  "poly": -1,
+  "params": "{\"shrink_threshold\": 0.5}",
+  "validation_mcc": 0.41695872016126495,
+  "n_train": 11440,
+  "n_test": 3000,
+  "mcc": 0.414707946924855,
+  "macro_f1": 39.80973091869495,
+  "accuracy": 44.36666666666667,
+  "effective_nu": null
+}

@@ -1,0 +1,15 @@
+﻿{
+  "params": "{\"kernel\": \"rbf\"}",
+  "n_train": 6880,
+  "n_eval": 1800,
+  "fit_seconds": 793.9257551999763,
+  "mcc": 0.8890127297364688,
+  "macro_f1": 90.06118092295954,
+  "accuracy": 90.11111111111111,
+  "dataset": "N_BaIoT",
+  "seed": 42,
+  "model": "KNFST",
+  "scaler": "QuantileTransformer",
+  "poly": -1,
+  "n_test": 1800
+}

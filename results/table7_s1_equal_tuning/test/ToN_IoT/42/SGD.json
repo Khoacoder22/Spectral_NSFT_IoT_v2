@@ -1,0 +1,15 @@
+﻿{
+  "dataset": "ToN_IoT",
+  "seed": 42,
+  "model": "SGD",
+  "scaler": "StandardScaler",
+  "poly": -1,
+  "params": "{\"alpha\": 0.001, \"loss\": \"hinge\"}",
+  "validation_mcc": 0.8540185398630085,
+  "n_train": 7335,
+  "n_test": 1920,
+  "mcc": 0.8483467166624177,
+  "macro_f1": 79.3247381421256,
+  "accuracy": 86.875,
+  "effective_nu": null
+}

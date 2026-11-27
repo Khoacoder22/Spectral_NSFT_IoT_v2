@@ -1,0 +1,15 @@
+﻿{
+  "dataset": "CIC_IoT2023",
+  "seed": 44,
+  "model": "RNC",
+  "scaler": "QuantileTransformer",
+  "poly": -1,
+  "params": "{\"radius\": 4}",
+  "validation_mcc": 0.7477994615171396,
+  "n_train": 7640,
+  "n_test": 2000,
+  "mcc": 0.8081116549673412,
+  "macro_f1": 79.56129583713522,
+  "accuracy": 86.6,
+  "effective_nu": null
+}

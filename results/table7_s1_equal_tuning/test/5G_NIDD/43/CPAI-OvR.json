@@ -1,0 +1,15 @@
+﻿{
+  "dataset": "5G_NIDD",
+  "seed": 43,
+  "model": "CPAI-OvR",
+  "scaler": "StandardScaler",
+  "poly": -1,
+  "params": "{\"gamma\": 0.01, \"ridge\": 1e-05}",
+  "validation_mcc": 0.9898539536252462,
+  "n_train": 6880,
+  "n_test": 1800,
+  "mcc": 0.9981260397151661,
+  "macro_f1": 99.83333229166014,
+  "accuracy": 99.83333333333333,
+  "effective_nu": null
+}

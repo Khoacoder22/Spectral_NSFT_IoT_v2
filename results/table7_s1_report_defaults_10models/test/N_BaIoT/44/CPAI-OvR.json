@@ -1,0 +1,15 @@
+﻿{
+  "params": "{\"gamma\": null, \"kernel\": \"laplacian\", \"ridge\": 1e-05}",
+  "n_train": 6880,
+  "n_eval": 1800,
+  "fit_seconds": 8.44626519997837,
+  "mcc": 0.9893904593467044,
+  "macro_f1": 99.05654551485785,
+  "accuracy": 99.05555555555556,
+  "dataset": "N_BaIoT",
+  "seed": 44,
+  "model": "CPAI-OvR",
+  "scaler": "QuantileTransformer",
+  "poly": -1,
+  "n_test": 1800
+}

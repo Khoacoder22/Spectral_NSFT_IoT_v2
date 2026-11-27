@@ -1,0 +1,14 @@
+﻿{
+  "params": "{\"n_neighbors\": 5}",
+  "n_train": 800,
+  "n_eval": 1619,
+  "fit_seconds": 0.0001748999929986894,
+  "mcc": 0.9512819272593211,
+  "macro_f1": 95.72174054777389,
+  "accuracy": 95.98517603458924,
+  "dataset": "BoT_IoT",
+  "seed": 44,
+  "model": "KNN",
+  "scaler": "QuantileTransformer",
+  "poly": -1
+}

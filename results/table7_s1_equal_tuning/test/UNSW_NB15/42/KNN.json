@@ -1,0 +1,15 @@
+﻿{
+  "dataset": "UNSW_NB15",
+  "seed": 42,
+  "model": "KNN",
+  "scaler": "RobustScaler",
+  "poly": 0,
+  "params": "{\"n_neighbors\": 5, \"weights\": \"distance\"}",
+  "validation_mcc": 0.5127685438404113,
+  "n_train": 5325,
+  "n_test": 1435,
+  "mcc": 0.48445112545528823,
+  "macro_f1": 56.64461977264577,
+  "accuracy": 55.400696864111495,
+  "effective_nu": null
+}

@@ -1,0 +1,15 @@
+﻿{
+  "dataset": "ToN_IoT",
+  "seed": 42,
+  "model": "Spectral NFST",
+  "scaler": "StandardScaler",
+  "poly": 0,
+  "params": "{\"gamma\": 0.1, \"n_components\": 3}",
+  "validation_mcc": 0.985540940231361,
+  "n_train": 7247,
+  "n_test": 1920,
+  "mcc": 0.9866132105092212,
+  "macro_f1": 98.65984720007901,
+  "accuracy": 98.85416666666667,
+  "effective_nu": null
+}

@@ -1,0 +1,15 @@
+﻿{
+  "params": "{\"implementation\": \"lowmem_same_products_v1\", \"kernel\": \"rbf\"}",
+  "n_train": 11440,
+  "n_eval": 3000,
+  "fit_seconds": 1384.0079326,
+  "mcc": 0.3872566447920831,
+  "macro_f1": 40.44820706671796,
+  "accuracy": 42.333333333333336,
+  "dataset": "Edge_IIoTset",
+  "seed": 44,
+  "model": "KNFST",
+  "scaler": "QuantileTransformer",
+  "poly": -1,
+  "n_test": 3000
+}

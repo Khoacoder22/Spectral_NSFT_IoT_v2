@@ -1,0 +1,15 @@
+﻿{
+  "dataset": "ToN_IoT",
+  "seed": 42,
+  "model": "CPAI-OvR",
+  "scaler": "StandardScaler",
+  "poly": -1,
+  "params": "{\"gamma\": 0.01, \"ridge\": 0.001}",
+  "validation_mcc": 0.9908801953449032,
+  "n_train": 7335,
+  "n_test": 1920,
+  "mcc": 0.9920912903180341,
+  "macro_f1": 99.18758638403833,
+  "accuracy": 99.32291666666667,
+  "effective_nu": null
+}

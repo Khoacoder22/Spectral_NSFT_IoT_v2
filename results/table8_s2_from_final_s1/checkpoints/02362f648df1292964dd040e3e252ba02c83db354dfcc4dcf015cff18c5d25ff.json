@@ -1,0 +1,19 @@
+﻿{
+  "dataset": "CIC_IoT2023",
+  "held_out": "Mirai",
+  "seed": 44,
+  "model": "KNFST",
+  "scaler": "QuantileTransformer",
+  "poly": -1,
+  "kernel": "rbf",
+  "gamma": 0.021739130434782608,
+  "Q": null,
+  "r": null,
+  "n_train": 5504,
+  "s1_source": "table7_s1_report_defaults_10models",
+  "AUROC": 96.63111111111111,
+  "OS_F1": 80.87441245257577,
+  "threshold": 0.007639924945441356,
+  "NDR": 78.0,
+  "KRR": 4.444444444444445
+}

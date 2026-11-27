@@ -1,0 +1,15 @@
+﻿{
+  "dataset": "Edge_IIoTset",
+  "seed": 42,
+  "model": "GauNB",
+  "scaler": "QuantileTransformer",
+  "poly": -1,
+  "params": "{\"var_smoothing\": 1e-05}",
+  "validation_mcc": 0.4563546549049204,
+  "n_train": 11440,
+  "n_test": 3000,
+  "mcc": 0.4426303302940234,
+  "macro_f1": 40.010703390249006,
+  "accuracy": 45.666666666666664,
+  "effective_nu": null
+}

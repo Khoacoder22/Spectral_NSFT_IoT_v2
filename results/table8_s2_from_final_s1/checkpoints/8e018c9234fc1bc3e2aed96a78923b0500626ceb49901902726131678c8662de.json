@@ -1,0 +1,19 @@
+﻿{
+  "dataset": "ToN_IoT",
+  "held_out": "Malware",
+  "seed": 43,
+  "model": "Spectral NFST",
+  "scaler": "StandardScaler",
+  "poly": 0,
+  "kernel": "l05_exponential_kernel",
+  "gamma": 0.01,
+  "Q": 3,
+  "r": null,
+  "n_train": 4647,
+  "s1_source": "table7_image_configs_recheck",
+  "AUROC": 98.5889802631579,
+  "OS_F1": 96.66677884047714,
+  "threshold": 0.00025458549582074003,
+  "NDR": 100.0,
+  "KRR": 4.407894736842105
+}

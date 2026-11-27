@@ -1,0 +1,15 @@
+﻿{
+  "dataset": "5G_NIDD",
+  "seed": 43,
+  "model": "KNN",
+  "scaler": "QuantileTransformer",
+  "poly": -1,
+  "params": "{\"n_neighbors\": 3, \"weights\": \"distance\"}",
+  "validation_mcc": 0.973446478226153,
+  "n_train": 6880,
+  "n_test": 1800,
+  "mcc": 0.9819360319486972,
+  "macro_f1": 98.38996166577716,
+  "accuracy": 98.38888888888889,
+  "effective_nu": null
+}

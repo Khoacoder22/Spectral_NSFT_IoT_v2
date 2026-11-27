@@ -1,0 +1,18 @@
+﻿{
+  "dataset": "IoTID20",
+  "held_out": "DoS",
+  "seed": 43,
+  "model": "nNFST",
+  "n_train": 1248,
+  "scaler": "QuantileTransformer",
+  "poly": -1,
+  "kernel": "l05_exponential_kernel",
+  "gamma": 0.01,
+  "Q": null,
+  "r": 15,
+  "threshold": 0.11718596515836971,
+  "AUROC": 98.62625,
+  "OS_F1": 95.13734904613517,
+  "NDR": 100.0,
+  "KRR": 3.5000000000000004
+}

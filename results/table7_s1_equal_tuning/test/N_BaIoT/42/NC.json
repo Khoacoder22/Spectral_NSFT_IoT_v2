@@ -1,0 +1,15 @@
+﻿{
+  "dataset": "N_BaIoT",
+  "seed": 42,
+  "model": "NC",
+  "scaler": "StandardScaler",
+  "poly": 0,
+  "params": "{\"shrink_threshold\": 0.15}",
+  "validation_mcc": 0.6599478818500669,
+  "n_train": 6854,
+  "n_test": 1800,
+  "mcc": 0.6068916322138291,
+  "macro_f1": 65.10888809497588,
+  "accuracy": 64.61111111111111,
+  "effective_nu": null
+}

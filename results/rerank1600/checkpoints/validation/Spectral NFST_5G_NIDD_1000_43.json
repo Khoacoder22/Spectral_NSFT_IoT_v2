@@ -1,0 +1,38 @@
+﻿[
+  {
+    "model": "Spectral NFST",
+    "dataset": "5G_NIDD_1000",
+    "seed": 43,
+    "scaler": "StandardScaler",
+    "poly": -1,
+    "gamma": 0.001,
+    "parameter": 4,
+    "mcc": 0.9875085721602279,
+    "macro_f1": 98.88836323266467,
+    "accuracy": 98.88888888888889
+  },
+  {
+    "model": "Spectral NFST",
+    "dataset": "5G_NIDD_1000",
+    "seed": 43,
+    "scaler": "StandardScaler",
+    "poly": 0,
+    "gamma": 0.001,
+    "parameter": 4,
+    "mcc": 0.9875085721602279,
+    "macro_f1": 98.88836323266467,
+    "accuracy": 98.88888888888889
+  },
+  {
+    "model": "Spectral NFST",
+    "dataset": "5G_NIDD_1000",
+    "seed": 43,
+    "scaler": "StandardScaler",
+    "poly": -1,
+    "gamma": 0.001,
+    "parameter": 3,
+    "mcc": 0.9875155372047906,
+    "macro_f1": 98.8871899681269,
+    "accuracy": 98.88888888888889
+  }
+]

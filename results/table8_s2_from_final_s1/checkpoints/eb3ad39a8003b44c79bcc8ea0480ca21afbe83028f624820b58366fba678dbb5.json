@@ -1,0 +1,19 @@
+﻿{
+  "dataset": "UNSW_NB15",
+  "held_out": "Worms",
+  "seed": 42,
+  "model": "Spectral NFST",
+  "scaler": "QuantileTransformer",
+  "poly": 0,
+  "kernel": "l05_exponential_kernel",
+  "gamma": 0.1,
+  "Q": 4,
+  "r": null,
+  "n_train": 4175,
+  "s1_source": "table7_image_configs_recheck",
+  "AUROC": 84.16530612244898,
+  "OS_F1": 51.4284719102527,
+  "threshold": 0.0612319632979528,
+  "NDR": 2.857142857142857,
+  "KRR": 3.9285714285714284
+}

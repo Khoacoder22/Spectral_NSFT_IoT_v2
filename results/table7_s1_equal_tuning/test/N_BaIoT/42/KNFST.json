@@ -1,0 +1,15 @@
+﻿{
+  "dataset": "N_BaIoT",
+  "seed": 42,
+  "model": "KNFST",
+  "scaler": "QuantileTransformer",
+  "poly": -1,
+  "params": "{\"gamma\": 0.003}",
+  "validation_mcc": 0.9937586264144066,
+  "n_train": 6880,
+  "n_test": 1800,
+  "mcc": 0.9987510403662089,
+  "macro_f1": 99.88874825777543,
+  "accuracy": 99.8888888888889,
+  "effective_nu": null
+}

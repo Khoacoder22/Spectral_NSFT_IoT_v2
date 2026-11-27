@@ -1,0 +1,14 @@
+﻿{
+  "model": "nNFST",
+  "dataset": "IoTID20_1000",
+  "seed": 43,
+  "scaler": "StandardScaler",
+  "poly": -1,
+  "gamma": 0.01,
+  "parameter": 10,
+  "validation_mcc": 0.9444696944819584,
+  "mcc": 0.9577274872955577,
+  "macro_f1": 97.16736835352863,
+  "accuracy": 97.16666666666667,
+  "source": "new_test"
+}

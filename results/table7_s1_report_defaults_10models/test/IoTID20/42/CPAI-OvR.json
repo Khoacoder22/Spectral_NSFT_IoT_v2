@@ -1,0 +1,15 @@
+﻿{
+  "params": "{\"gamma\": null, \"kernel\": \"laplacian\", \"ridge\": 1e-05}",
+  "n_train": 2320,
+  "n_eval": 600,
+  "fit_seconds": 0.5120699999970384,
+  "mcc": 0.9600760090261911,
+  "macro_f1": 97.34101361676686,
+  "accuracy": 97.33333333333334,
+  "dataset": "IoTID20",
+  "seed": 42,
+  "model": "CPAI-OvR",
+  "scaler": "QuantileTransformer",
+  "poly": -1,
+  "n_test": 600
+}

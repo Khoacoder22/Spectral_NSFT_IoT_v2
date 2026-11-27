@@ -1,0 +1,19 @@
+﻿{
+  "dataset": "5G_NIDD",
+  "held_out": "UDPFlood",
+  "seed": 44,
+  "model": "Spectral NFST",
+  "scaler": "QuantileTransformer",
+  "poly": -1,
+  "kernel": "l05_exponential_kernel",
+  "gamma": 0.01,
+  "Q": 2,
+  "r": null,
+  "n_train": 4896,
+  "s1_source": "table7_image_configs_recheck",
+  "AUROC": 94.4328125,
+  "OS_F1": 91.86915387436872,
+  "threshold": 0.0028638152131653574,
+  "NDR": 62.0,
+  "KRR": 4.6875
+}

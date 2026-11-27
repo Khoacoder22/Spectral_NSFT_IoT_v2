@@ -1,0 +1,15 @@
+﻿{
+  "params": "{\"n_estimators\": 100, \"random_state\": 42, \"verbosity\": -1}",
+  "n_train": 5492,
+  "n_eval": 1435,
+  "fit_seconds": 2.4056274999747984,
+  "mcc": 0.5521110861597104,
+  "macro_f1": 63.90202421160582,
+  "accuracy": 61.32404181184668,
+  "dataset": "UNSW_NB15",
+  "seed": 42,
+  "model": "LGBM",
+  "scaler": "QuantileTransformer",
+  "poly": -1,
+  "n_test": 1435
+}

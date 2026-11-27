@@ -1,0 +1,15 @@
+﻿{
+  "dataset": "UNSW_NB15",
+  "seed": 44,
+  "model": "SGD",
+  "scaler": "QuantileTransformer",
+  "poly": -1,
+  "params": "{\"alpha\": 0.0001, \"loss\": \"modified_huber\"}",
+  "validation_mcc": 0.5137638921771864,
+  "n_train": 5492,
+  "n_test": 1435,
+  "mcc": 0.47821007101467655,
+  "macro_f1": 43.95171448465197,
+  "accuracy": 52.613240418118465,
+  "effective_nu": null
+}

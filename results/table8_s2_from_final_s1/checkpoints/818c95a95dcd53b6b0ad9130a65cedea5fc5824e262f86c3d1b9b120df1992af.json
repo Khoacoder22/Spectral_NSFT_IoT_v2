@@ -1,0 +1,19 @@
+﻿{
+  "dataset": "UNSW_NB15",
+  "held_out": "Fuzzers",
+  "seed": 43,
+  "model": "nNFST",
+  "scaler": "QuantileTransformer",
+  "poly": -1,
+  "kernel": "l05_exponential_kernel",
+  "gamma": 0.001,
+  "Q": null,
+  "r": 10,
+  "n_train": 3785,
+  "s1_source": "rerank1600_bot_iot/inputs/nnfst_s1_3scalers",
+  "AUROC": 35.15485829959514,
+  "OS_F1": 61.24089162055088,
+  "threshold": 0.017689376979472256,
+  "NDR": 5.5,
+  "KRR": 5.101214574898785
+}

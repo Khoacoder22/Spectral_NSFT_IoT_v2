@@ -1,0 +1,19 @@
+﻿{
+  "dataset": "UNSW_NB15",
+  "held_out": "Exploits",
+  "seed": 42,
+  "model": "nNFST",
+  "scaler": "QuantileTransformer",
+  "poly": 0,
+  "kernel": "l05_exponential_kernel",
+  "gamma": 0.01,
+  "Q": null,
+  "r": 5,
+  "n_train": 3688,
+  "s1_source": "rerank1600_bot_iot/inputs/nnfst_s1_3scalers",
+  "AUROC": 63.709514170040485,
+  "OS_F1": 59.5893892758442,
+  "threshold": 0.11837737208723563,
+  "NDR": 21.5,
+  "KRR": 3.967611336032389
+}

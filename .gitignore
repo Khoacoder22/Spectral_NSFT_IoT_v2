@@ -38,3 +38,5 @@ results/scene_b/runs/
 results/baselines_default/runs/
 results/ablation_ridge/runs/
 results/ablation_gamma/runs/
+
+/results/table7_s1_equal_tuning/knfst_tmp_*/

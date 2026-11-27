@@ -1,0 +1,19 @@
+﻿{
+  "dataset": "BoT_IoT",
+  "held_out": "UDP",
+  "seed": 42,
+  "model": "nNFST",
+  "scaler": "StandardScaler",
+  "poly": -1,
+  "kernel": "l05_exponential_kernel",
+  "gamma": 0.01,
+  "Q": null,
+  "r": 30,
+  "n_train": 4967,
+  "s1_source": "rerank1600_bot_iot",
+  "AUROC": 96.6564039408867,
+  "OS_F1": 94.43972420086934,
+  "threshold": 0.017660469287786473,
+  "NDR": 90.5,
+  "KRR": 4.064039408866995
+}

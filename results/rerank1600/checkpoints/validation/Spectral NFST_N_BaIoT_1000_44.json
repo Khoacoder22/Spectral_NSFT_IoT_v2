@@ -1,0 +1,38 @@
+﻿[
+  {
+    "model": "Spectral NFST",
+    "dataset": "N_BaIoT_1000",
+    "seed": 44,
+    "scaler": "QuantileTransformer",
+    "poly": 0,
+    "gamma": 0.01,
+    "parameter": 2,
+    "mcc": 0.9898550277094176,
+    "macro_f1": 99.09803129098775,
+    "accuracy": 99.09722222222223
+  },
+  {
+    "model": "Spectral NFST",
+    "dataset": "N_BaIoT_1000",
+    "seed": 44,
+    "scaler": "QuantileTransformer",
+    "poly": 0,
+    "gamma": 0.001,
+    "parameter": 2,
+    "mcc": 0.9906357491441379,
+    "macro_f1": 99.16683075307246,
+    "accuracy": 99.16666666666667
+  },
+  {
+    "model": "Spectral NFST",
+    "dataset": "N_BaIoT_1000",
+    "seed": 44,
+    "scaler": "QuantileTransformer",
+    "poly": 0,
+    "gamma": 0.003,
+    "parameter": 2,
+    "mcc": 0.9906357491441379,
+    "macro_f1": 99.16683075307246,
+    "accuracy": 99.16666666666667
+  }
+]

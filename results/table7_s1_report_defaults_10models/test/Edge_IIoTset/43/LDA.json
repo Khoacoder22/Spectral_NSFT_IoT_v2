@@ -1,0 +1,15 @@
+﻿{
+  "params": "{\"solver\": \"svd\"}",
+  "n_train": 11440,
+  "n_eval": 3000,
+  "fit_seconds": 0.03426019998732954,
+  "mcc": 0.5423932123157191,
+  "macro_f1": 53.48824066019032,
+  "accuracy": 56.733333333333334,
+  "dataset": "Edge_IIoTset",
+  "seed": 43,
+  "model": "LDA",
+  "scaler": "QuantileTransformer",
+  "poly": -1,
+  "n_test": 3000
+}

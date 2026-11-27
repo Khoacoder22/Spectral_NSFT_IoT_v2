@@ -1,0 +1,14 @@
+﻿{
+  "params": "{\"n_estimators\": 100, \"random_state\": 42, \"verbosity\": -1}",
+  "n_train": 800,
+  "n_eval": 1440,
+  "fit_seconds": 0.23510940000414848,
+  "mcc": 0.9929714436110851,
+  "macro_f1": 99.3745537224459,
+  "accuracy": 99.375,
+  "dataset": "5G_NIDD",
+  "seed": 44,
+  "model": "LGBM",
+  "scaler": "QuantileTransformer",
+  "poly": -1
+}

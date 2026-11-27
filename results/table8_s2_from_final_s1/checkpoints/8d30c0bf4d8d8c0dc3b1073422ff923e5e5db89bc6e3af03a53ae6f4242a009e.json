@@ -1,0 +1,19 @@
+﻿{
+  "dataset": "Edge_IIoTset",
+  "held_out": "DDoS_TCP",
+  "seed": 42,
+  "model": "nNFST",
+  "scaler": "QuantileTransformer",
+  "poly": -1,
+  "kernel": "l05_exponential_kernel",
+  "gamma": 0.001,
+  "Q": null,
+  "r": 5,
+  "n_train": 8557,
+  "s1_source": "rerank1600_bot_iot/inputs/nnfst_s1_3scalers",
+  "AUROC": 99.11964285714285,
+  "OS_F1": 81.19422746126148,
+  "threshold": 0.004167108420085614,
+  "NDR": 100.0,
+  "KRR": 4.428571428571428
+}

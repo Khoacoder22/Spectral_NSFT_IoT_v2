@@ -1,0 +1,15 @@
+﻿{
+  "dataset": "IoTID20",
+  "seed": 44,
+  "model": "KNN",
+  "scaler": "StandardScaler",
+  "poly": -1,
+  "params": "{\"n_neighbors\": 5, \"weights\": \"uniform\"}",
+  "validation_mcc": 0.9531436162680565,
+  "n_train": 2320,
+  "n_test": 600,
+  "mcc": 0.9676572570824521,
+  "macro_f1": 97.83952470550015,
+  "accuracy": 97.83333333333334,
+  "effective_nu": null
+}

@@ -1,0 +1,15 @@
+﻿{
+  "dataset": "CIC_IoT2023",
+  "seed": 44,
+  "model": "LDA",
+  "scaler": "QuantileTransformer",
+  "poly": -1,
+  "params": "{\"solver\": \"lsqr\", \"shrinkage\": null}",
+  "validation_mcc": 0.840396374131537,
+  "n_train": 7640,
+  "n_test": 2000,
+  "mcc": 0.8555291234479335,
+  "macro_f1": 83.27895023499998,
+  "accuracy": 89.9,
+  "effective_nu": null
+}

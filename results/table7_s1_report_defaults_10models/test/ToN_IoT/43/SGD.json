@@ -1,0 +1,15 @@
+﻿{
+  "params": "{\"random_state\": 42}",
+  "n_train": 7333,
+  "n_eval": 1920,
+  "fit_seconds": 0.2098942999728024,
+  "mcc": 0.8522433811906062,
+  "macro_f1": 82.14092999493954,
+  "accuracy": 87.03125,
+  "dataset": "ToN_IoT",
+  "seed": 43,
+  "model": "SGD",
+  "scaler": "QuantileTransformer",
+  "poly": -1,
+  "n_test": 1920
+}

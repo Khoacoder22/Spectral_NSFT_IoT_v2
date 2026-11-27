@@ -1,0 +1,14 @@
+﻿{
+  "params": "{\"outlier_label\": \"most_frequent\"}",
+  "n_train": 800,
+  "n_eval": 1440,
+  "fit_seconds": 0.00024560000747442245,
+  "mcc": 0.8004303890695927,
+  "macro_f1": 80.40413083491445,
+  "accuracy": 80.41666666666667,
+  "dataset": "5G_NIDD",
+  "seed": 44,
+  "model": "RNC",
+  "scaler": "QuantileTransformer",
+  "poly": -1
+}

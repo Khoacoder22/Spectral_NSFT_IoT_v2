@@ -1,0 +1,19 @@
+﻿{
+  "dataset": "ToN_IoT",
+  "held_out": "MITM",
+  "seed": 44,
+  "model": "KNFST",
+  "scaler": "QuantileTransformer",
+  "poly": -1,
+  "kernel": "rbf",
+  "gamma": 0.024390243902439025,
+  "Q": null,
+  "r": null,
+  "n_train": 5258,
+  "s1_source": "table7_s1_report_defaults_10models",
+  "AUROC": 96.0764534883721,
+  "OS_F1": 87.45434932051808,
+  "threshold": 0.00013444382691990363,
+  "NDR": 66.5,
+  "KRR": 5.5813953488372094
+}

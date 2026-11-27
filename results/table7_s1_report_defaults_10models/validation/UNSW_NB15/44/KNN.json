@@ -1,0 +1,14 @@
+﻿{
+  "params": "{\"n_neighbors\": 5}",
+  "n_train": 800,
+  "n_eval": 1148,
+  "fit_seconds": 0.00027029996272176504,
+  "mcc": 0.4122114286165596,
+  "macro_f1": 46.342712098203485,
+  "accuracy": 49.12891986062718,
+  "dataset": "UNSW_NB15",
+  "seed": 44,
+  "model": "KNN",
+  "scaler": "QuantileTransformer",
+  "poly": -1
+}

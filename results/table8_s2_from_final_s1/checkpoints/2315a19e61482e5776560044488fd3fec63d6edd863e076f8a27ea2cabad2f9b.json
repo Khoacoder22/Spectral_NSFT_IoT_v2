@@ -1,0 +1,19 @@
+﻿{
+  "dataset": "ToN_IoT",
+  "held_out": "WebAttack",
+  "seed": 42,
+  "model": "nNFST",
+  "scaler": "StandardScaler",
+  "poly": 0,
+  "kernel": "l05_exponential_kernel",
+  "gamma": 0.01,
+  "Q": null,
+  "r": 10,
+  "n_train": 4592,
+  "s1_source": "rerank1600_bot_iot/inputs/nnfst_s1_3scalers",
+  "AUROC": 94.35641447368421,
+  "OS_F1": 77.98755054909843,
+  "threshold": 0.023025531238943454,
+  "NDR": 10.25,
+  "KRR": 3.8815789473684212
+}

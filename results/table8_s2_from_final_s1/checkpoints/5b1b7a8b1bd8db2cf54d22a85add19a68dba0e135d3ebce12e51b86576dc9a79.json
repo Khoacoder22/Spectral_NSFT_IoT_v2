@@ -1,0 +1,19 @@
+﻿{
+  "dataset": "ToN_IoT",
+  "held_out": "WebAttack",
+  "seed": 44,
+  "model": "Spectral NFST",
+  "scaler": "StandardScaler",
+  "poly": 0,
+  "kernel": "l05_exponential_kernel",
+  "gamma": 0.01,
+  "Q": 3,
+  "r": null,
+  "n_train": 4587,
+  "s1_source": "table7_image_configs_recheck",
+  "AUROC": 97.67055921052632,
+  "OS_F1": 95.91395669057374,
+  "threshold": 0.00023152635059554407,
+  "NDR": 96.75,
+  "KRR": 4.671052631578947
+}

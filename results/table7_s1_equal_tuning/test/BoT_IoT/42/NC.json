@@ -1,0 +1,15 @@
+﻿{
+  "dataset": "BoT_IoT",
+  "seed": 42,
+  "model": "NC",
+  "scaler": "StandardScaler",
+  "poly": -1,
+  "params": "{\"shrink_threshold\": 0.5}",
+  "validation_mcc": 0.8819269873190589,
+  "n_train": 7729,
+  "n_test": 2024,
+  "mcc": 0.8709014763494419,
+  "macro_f1": 86.12520376435639,
+  "accuracy": 89.27865612648222,
+  "effective_nu": null
+}

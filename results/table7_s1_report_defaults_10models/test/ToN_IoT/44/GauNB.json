@@ -1,0 +1,15 @@
+﻿{
+  "params": "{\"var_smoothing\": 1e-09}",
+  "n_train": 7333,
+  "n_eval": 1920,
+  "fit_seconds": 0.0033877999521791935,
+  "mcc": 0.4912026402096956,
+  "macro_f1": 44.83262836701564,
+  "accuracy": 53.28125,
+  "dataset": "ToN_IoT",
+  "seed": 44,
+  "model": "GauNB",
+  "scaler": "QuantileTransformer",
+  "poly": -1,
+  "n_test": 1920
+}

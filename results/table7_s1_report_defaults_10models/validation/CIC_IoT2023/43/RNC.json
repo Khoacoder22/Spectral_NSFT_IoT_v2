@@ -1,0 +1,14 @@
+﻿{
+  "params": "{\"outlier_label\": \"most_frequent\"}",
+  "n_train": 800,
+  "n_eval": 1600,
+  "fit_seconds": 0.0002258999738842249,
+  "mcc": 0.5237449361086126,
+  "macro_f1": 48.24567708673164,
+  "accuracy": 67.3125,
+  "dataset": "CIC_IoT2023",
+  "seed": 43,
+  "model": "RNC",
+  "scaler": "QuantileTransformer",
+  "poly": -1
+}

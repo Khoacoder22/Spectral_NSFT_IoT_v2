@@ -1,0 +1,19 @@
+﻿{
+  "dataset": "N_BaIoT",
+  "held_out": "tcp",
+  "seed": 44,
+  "model": "Spectral NFST",
+  "scaler": "QuantileTransformer",
+  "poly": -1,
+  "kernel": "l05_exponential_kernel",
+  "gamma": 0.001,
+  "Q": 2,
+  "r": null,
+  "n_train": 4896,
+  "s1_source": "table7_image_configs_recheck",
+  "AUROC": 5.452812500000001,
+  "OS_F1": 82.66327305182443,
+  "threshold": 0.0010468593811798579,
+  "NDR": 0.5,
+  "KRR": 5.125
+}

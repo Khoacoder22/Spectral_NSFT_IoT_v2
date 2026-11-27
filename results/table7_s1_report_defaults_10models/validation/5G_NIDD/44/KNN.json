@@ -1,0 +1,14 @@
+﻿{
+  "params": "{\"n_neighbors\": 5}",
+  "n_train": 800,
+  "n_eval": 1440,
+  "fit_seconds": 0.00020969996694475412,
+  "mcc": 0.9414343422642,
+  "macro_f1": 94.77758989730263,
+  "accuracy": 94.79166666666666,
+  "dataset": "5G_NIDD",
+  "seed": 44,
+  "model": "KNN",
+  "scaler": "QuantileTransformer",
+  "poly": -1
+}

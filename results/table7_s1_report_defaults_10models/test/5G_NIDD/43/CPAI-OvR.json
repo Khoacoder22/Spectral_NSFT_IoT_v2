@@ -1,0 +1,15 @@
+﻿{
+  "params": "{\"gamma\": null, \"kernel\": \"laplacian\", \"ridge\": 1e-05}",
+  "n_train": 6880,
+  "n_eval": 1800,
+  "fit_seconds": 4.960747700009961,
+  "mcc": 0.9875428630336378,
+  "macro_f1": 98.88931557375167,
+  "accuracy": 98.88888888888889,
+  "dataset": "5G_NIDD",
+  "seed": 43,
+  "model": "CPAI-OvR",
+  "scaler": "QuantileTransformer",
+  "poly": -1,
+  "n_test": 1800
+}

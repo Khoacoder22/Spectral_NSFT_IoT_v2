@@ -1,0 +1,19 @@
+﻿{
+  "dataset": "CIC_IoT2023",
+  "held_out": "Spoofing",
+  "seed": 44,
+  "model": "Spectral NFST",
+  "scaler": "QuantileTransformer",
+  "poly": -1,
+  "kernel": "l05_exponential_kernel",
+  "gamma": 0.1,
+  "Q": 3,
+  "r": null,
+  "n_train": 5504,
+  "s1_source": "table7_image_configs_recheck",
+  "AUROC": 91.8625,
+  "OS_F1": 83.60611802432044,
+  "threshold": 0.04471299246904122,
+  "NDR": 46.5,
+  "KRR": 4.777777777777778
+}

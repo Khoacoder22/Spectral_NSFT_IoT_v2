@@ -1,0 +1,15 @@
+﻿{
+  "dataset": "UNSW_NB15",
+  "seed": 44,
+  "model": "LDA",
+  "scaler": "QuantileTransformer",
+  "poly": 0,
+  "params": "{\"solver\": \"lsqr\", \"shrinkage\": null}",
+  "validation_mcc": 0.48898219328654724,
+  "n_train": 5329,
+  "n_test": 1435,
+  "mcc": 0.5127612668523753,
+  "macro_f1": 56.74688109229997,
+  "accuracy": 57.491289198606275,
+  "effective_nu": null
+}

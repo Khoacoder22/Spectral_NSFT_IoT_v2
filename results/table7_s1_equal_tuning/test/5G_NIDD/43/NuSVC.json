@@ -1,0 +1,15 @@
+﻿{
+  "dataset": "5G_NIDD",
+  "seed": 43,
+  "model": "NuSVC",
+  "scaler": "QuantileTransformer",
+  "poly": -1,
+  "params": "{\"nu_fraction\": 0.25, \"gamma\": \"auto\"}",
+  "validation_mcc": 0.9419143421473624,
+  "n_train": 6880,
+  "n_test": 1800,
+  "mcc": 0.9509955642187815,
+  "macro_f1": 95.61699792884049,
+  "accuracy": 95.61111111111111,
+  "effective_nu": 0.24358974358974358
+}

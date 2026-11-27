@@ -1,0 +1,15 @@
+﻿{
+  "dataset": "CIC_IoT2023",
+  "seed": 44,
+  "model": "KNN",
+  "scaler": "RobustScaler",
+  "poly": -1,
+  "params": "{\"n_neighbors\": 3, \"weights\": \"distance\"}",
+  "validation_mcc": 0.8367677465903726,
+  "n_train": 7640,
+  "n_test": 2000,
+  "mcc": 0.8715359503529649,
+  "macro_f1": 85.19135146261388,
+  "accuracy": 91.0,
+  "effective_nu": null
+}

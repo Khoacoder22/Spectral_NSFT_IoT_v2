@@ -1,0 +1,15 @@
+﻿{
+  "dataset": "5G_NIDD",
+  "seed": 44,
+  "model": "GauNB",
+  "scaler": "StandardScaler",
+  "poly": -1,
+  "params": "{\"var_smoothing\": 1e-07}",
+  "validation_mcc": 0.9049155050610911,
+  "n_train": 6880,
+  "n_test": 1800,
+  "mcc": 0.8818575223076753,
+  "macro_f1": 88.68618105999651,
+  "accuracy": 89.16666666666667,
+  "effective_nu": null
+}

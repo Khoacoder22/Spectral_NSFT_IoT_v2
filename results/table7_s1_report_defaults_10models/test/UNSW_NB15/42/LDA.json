@@ -1,0 +1,15 @@
+﻿{
+  "params": "{\"solver\": \"svd\"}",
+  "n_train": 5492,
+  "n_eval": 1435,
+  "fit_seconds": 0.013248300005216151,
+  "mcc": 0.5007700493887048,
+  "macro_f1": 55.64616504490117,
+  "accuracy": 56.51567944250871,
+  "dataset": "UNSW_NB15",
+  "seed": 42,
+  "model": "LDA",
+  "scaler": "QuantileTransformer",
+  "poly": -1,
+  "n_test": 1435
+}

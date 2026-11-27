@@ -1,0 +1,15 @@
+﻿{
+  "dataset": "BoT_IoT",
+  "seed": 43,
+  "model": "GauNB",
+  "scaler": "StandardScaler",
+  "poly": -1,
+  "params": "{\"var_smoothing\": 1e-11}",
+  "validation_mcc": 0.9688081826194677,
+  "n_train": 7729,
+  "n_test": 2024,
+  "mcc": 0.920271549585264,
+  "macro_f1": 91.0941157129934,
+  "accuracy": 93.37944664031622,
+  "effective_nu": null
+}

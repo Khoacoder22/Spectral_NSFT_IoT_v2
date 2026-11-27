@@ -1,0 +1,20 @@
+﻿{
+  "dataset": "5G_NIDD",
+  "seed": 42,
+  "split": "followup",
+  "table6_scaler": "QuantileTransformer",
+  "table6_poly": -1,
+  "table6_gamma": 0.01,
+  "table6_Q": 2,
+  "table6_mcc": 0.9867246386737267,
+  "table6_macro_f1": 98.82091632301162,
+  "table6_accuracy": 98.81944444444444,
+  "six_gamma_scaler": "StandardScaler",
+  "six_gamma_poly": -1,
+  "six_gamma_gamma": 0.01,
+  "six_gamma_Q": 2,
+  "six_gamma_mcc": 0.9898458981054082,
+  "six_gamma_macro_f1": 99.09786647570077,
+  "six_gamma_accuracy": 99.09722222222223,
+  "delta_mcc": -0.003121259431681511
+}

@@ -1,0 +1,15 @@
+﻿{
+  "dataset": "BoT_IoT",
+  "seed": 42,
+  "model": "CPAI-OvR",
+  "scaler": "RobustScaler",
+  "poly": -1,
+  "params": "{\"gamma\": 0.001, \"ridge\": 1e-05}",
+  "validation_mcc": 0.9864840263144159,
+  "n_train": 7729,
+  "n_test": 2024,
+  "mcc": 0.9957924888959327,
+  "macro_f1": 99.49767273923896,
+  "accuracy": 99.65415019762845,
+  "effective_nu": null
+}

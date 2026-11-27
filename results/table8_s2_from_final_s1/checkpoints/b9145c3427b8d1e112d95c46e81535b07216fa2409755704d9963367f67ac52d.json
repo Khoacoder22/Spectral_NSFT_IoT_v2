@@ -1,0 +1,19 @@
+﻿{
+  "dataset": "N_BaIoT",
+  "held_out": "ack",
+  "seed": 43,
+  "model": "nNFST",
+  "scaler": "QuantileTransformer",
+  "poly": 0,
+  "kernel": "l05_exponential_kernel",
+  "gamma": 0.01,
+  "Q": null,
+  "r": 20,
+  "n_train": 4881,
+  "s1_source": "rerank1600",
+  "AUROC": 96.5428125,
+  "OS_F1": 92.25441485833062,
+  "threshold": 0.07276255628210648,
+  "NDR": 73.0,
+  "KRR": 5.625
+}

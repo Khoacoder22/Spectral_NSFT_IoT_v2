@@ -1,0 +1,15 @@
+﻿{
+  "dataset": "N_BaIoT",
+  "seed": 44,
+  "model": "NuSVC",
+  "scaler": "QuantileTransformer",
+  "poly": 0,
+  "params": "{\"nu_fraction\": 0.25, \"gamma\": \"auto\"}",
+  "validation_mcc": 0.9402917604650324,
+  "n_train": 6858,
+  "n_test": 1800,
+  "mcc": 0.9588279079326578,
+  "macro_f1": 96.3327042383576,
+  "accuracy": 96.33333333333334,
+  "effective_nu": 0.2422680412371134
+}

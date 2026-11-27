@@ -1,0 +1,15 @@
+﻿{
+  "dataset": "CIC_IoT2023",
+  "seed": 43,
+  "model": "SGD",
+  "scaler": "QuantileTransformer",
+  "poly": -1,
+  "params": "{\"alpha\": 1e-05, \"loss\": \"hinge\"}",
+  "validation_mcc": 0.8406181175963232,
+  "n_train": 7640,
+  "n_test": 2000,
+  "mcc": 0.8808883029952502,
+  "macro_f1": 85.42656147554652,
+  "accuracy": 91.5,
+  "effective_nu": null
+}

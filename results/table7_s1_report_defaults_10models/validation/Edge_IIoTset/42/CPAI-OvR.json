@@ -1,0 +1,14 @@
+﻿{
+  "params": "{\"gamma\": null, \"kernel\": \"laplacian\", \"ridge\": 1e-05}",
+  "n_train": 800,
+  "n_eval": 2400,
+  "fit_seconds": 0.015856600017286837,
+  "mcc": 0.8217369334889035,
+  "macro_f1": 83.38666704761178,
+  "accuracy": 83.33333333333334,
+  "dataset": "Edge_IIoTset",
+  "seed": 42,
+  "model": "CPAI-OvR",
+  "scaler": "QuantileTransformer",
+  "poly": -1
+}

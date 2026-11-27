@@ -1,0 +1,15 @@
+﻿{
+  "dataset": "Edge_IIoTset",
+  "seed": 44,
+  "model": "KNN",
+  "scaler": "RobustScaler",
+  "poly": -1,
+  "params": "{\"n_neighbors\": 5, \"weights\": \"distance\"}",
+  "validation_mcc": 0.6690995763660528,
+  "n_train": 11440,
+  "n_test": 3000,
+  "mcc": 0.7489186863848251,
+  "macro_f1": 76.34652694751587,
+  "accuracy": 76.53333333333333,
+  "effective_nu": null
+}

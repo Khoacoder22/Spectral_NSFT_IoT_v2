@@ -1,0 +1,19 @@
+﻿{
+  "dataset": "BoT_IoT",
+  "held_out": "scan",
+  "seed": 43,
+  "model": "nNFST",
+  "scaler": "QuantileTransformer",
+  "poly": -1,
+  "kernel": "l05_exponential_kernel",
+  "gamma": 0.01,
+  "Q": null,
+  "r": 30,
+  "n_train": 4967,
+  "s1_source": "rerank1600_bot_iot",
+  "AUROC": 99.68288177339902,
+  "OS_F1": 95.16566879074156,
+  "threshold": 0.027112987056782646,
+  "NDR": 98.75,
+  "KRR": 5.110837438423645
+}

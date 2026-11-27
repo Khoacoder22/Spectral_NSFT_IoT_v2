@@ -1,0 +1,14 @@
+﻿{
+  "params": "{\"kernel\": \"rbf\", \"nu\": 0.2, \"random_state\": 42}",
+  "n_train": 800,
+  "n_eval": 1148,
+  "fit_seconds": 0.05164309998508543,
+  "mcc": 0.4884459185016933,
+  "macro_f1": 51.649913175778515,
+  "accuracy": 55.57491289198606,
+  "dataset": "UNSW_NB15",
+  "seed": 44,
+  "model": "NuSVC",
+  "scaler": "QuantileTransformer",
+  "poly": -1
+}

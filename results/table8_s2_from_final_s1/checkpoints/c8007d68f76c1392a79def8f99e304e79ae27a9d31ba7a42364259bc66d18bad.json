@@ -1,0 +1,19 @@
+﻿{
+  "dataset": "UNSW_NB15",
+  "held_out": "Worms",
+  "seed": 44,
+  "model": "KNFST",
+  "scaler": "QuantileTransformer",
+  "poly": -1,
+  "kernel": "rbf",
+  "gamma": 0.022727272727272728,
+  "Q": null,
+  "r": null,
+  "n_train": 4288,
+  "s1_source": "table7_s1_report_defaults_10models",
+  "AUROC": 72.70816326530613,
+  "OS_F1": 32.20602756285331,
+  "threshold": 0.004499560998374198,
+  "NDR": 11.428571428571429,
+  "KRR": 6.0
+}

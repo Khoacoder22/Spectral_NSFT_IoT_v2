@@ -1,0 +1,13 @@
+﻿{
+  "version": 1,
+  "top_k": 3,
+  "train_limit": 1600,
+  "inputs": {
+    "s1_fair_3scalers/protocol.json": "f5e6afad26fa4c3961eff5ed68f4f06daf5f65073747bec3dd82996c5ef74408",
+    "s1_fair_3scalers/validation.csv": "016004f444ede8fed194c979141e9dd436d762564cf25e6c1ce2569f781eae76",
+    "s1_fair_3scalers/test_runs.csv": "30eb059c4dcb390053a6bfad228433fc742a92c97b651db94ccaeb55d33fc27c",
+    "nnfst_s1_3scalers/protocol.json": "4fcb341c4412ecec8302eeebd63c612f11d08d10cd14d87e2c7434c8b30a82b9",
+    "nnfst_s1_3scalers/validation_runs.csv": "5101ad991dbddb1875692d9acaefc80ea26e1f27bfe1483a6a06e763c792e3cb",
+    "nnfst_s1_3scalers/test_runs.csv": "57c1da3b1514229a873b915507ad04de53b53a48ac9ec13ac3f2bbe769f13f60"
+  }
+}

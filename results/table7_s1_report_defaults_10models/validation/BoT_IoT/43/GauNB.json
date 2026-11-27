@@ -1,0 +1,14 @@
+﻿{
+  "params": "{\"var_smoothing\": 1e-09}",
+  "n_train": 800,
+  "n_eval": 1619,
+  "fit_seconds": 0.0004479999770410359,
+  "mcc": 0.9068131939444553,
+  "macro_f1": 90.26571701893101,
+  "accuracy": 92.27918468190241,
+  "dataset": "BoT_IoT",
+  "seed": 43,
+  "model": "GauNB",
+  "scaler": "QuantileTransformer",
+  "poly": -1
+}

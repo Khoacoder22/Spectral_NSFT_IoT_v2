@@ -1,0 +1,15 @@
+﻿{
+  "dataset": "ToN_IoT",
+  "seed": 43,
+  "model": "KNFST",
+  "scaler": "QuantileTransformer",
+  "poly": -1,
+  "params": "{\"gamma\": 0.01}",
+  "validation_mcc": 0.9840246600109394,
+  "n_train": 7333,
+  "n_test": 1920,
+  "mcc": 0.989048610118063,
+  "macro_f1": 98.9025396391736,
+  "accuracy": 99.0625,
+  "effective_nu": null
+}

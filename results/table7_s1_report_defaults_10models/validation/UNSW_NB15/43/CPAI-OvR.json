@@ -1,0 +1,14 @@
+﻿{
+  "params": "{\"gamma\": null, \"kernel\": \"laplacian\", \"ridge\": 1e-05}",
+  "n_train": 800,
+  "n_eval": 1148,
+  "fit_seconds": 0.026731799996923655,
+  "mcc": 0.5238721923932042,
+  "macro_f1": 57.70477526861371,
+  "accuracy": 58.88501742160279,
+  "dataset": "UNSW_NB15",
+  "seed": 43,
+  "model": "CPAI-OvR",
+  "scaler": "QuantileTransformer",
+  "poly": -1
+}

@@ -1,0 +1,14 @@
+﻿{
+  "params": "{\"solver\": \"svd\"}",
+  "n_train": 800,
+  "n_eval": 1440,
+  "fit_seconds": 0.010133299976587296,
+  "mcc": 0.8714272078688059,
+  "macro_f1": 87.66834583723869,
+  "accuracy": 88.33333333333333,
+  "dataset": "N_BaIoT",
+  "seed": 43,
+  "model": "LDA",
+  "scaler": "QuantileTransformer",
+  "poly": -1
+}

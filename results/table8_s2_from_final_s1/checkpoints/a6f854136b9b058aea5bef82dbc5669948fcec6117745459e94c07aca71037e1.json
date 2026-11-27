@@ -1,0 +1,19 @@
+﻿{
+  "dataset": "UNSW_NB15",
+  "held_out": "Worms",
+  "seed": 42,
+  "model": "nNFST",
+  "scaler": "QuantileTransformer",
+  "poly": 0,
+  "kernel": "l05_exponential_kernel",
+  "gamma": 0.01,
+  "Q": null,
+  "r": 5,
+  "n_train": 4175,
+  "s1_source": "rerank1600_bot_iot/inputs/nnfst_s1_3scalers",
+  "AUROC": 79.07755102040817,
+  "OS_F1": 51.880267604670784,
+  "threshold": 0.1192875409327029,
+  "NDR": 8.571428571428571,
+  "KRR": 3.8571428571428568
+}

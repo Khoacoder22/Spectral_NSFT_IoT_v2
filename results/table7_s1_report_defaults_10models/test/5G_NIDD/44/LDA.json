@@ -1,0 +1,15 @@
+﻿{
+  "params": "{\"solver\": \"svd\"}",
+  "n_train": 6880,
+  "n_eval": 1800,
+  "fit_seconds": 0.011957900016568601,
+  "mcc": 0.9044200641290601,
+  "macro_f1": 90.93226400975217,
+  "accuracy": 91.27777777777779,
+  "dataset": "5G_NIDD",
+  "seed": 44,
+  "model": "LDA",
+  "scaler": "QuantileTransformer",
+  "poly": -1,
+  "n_test": 1800
+}

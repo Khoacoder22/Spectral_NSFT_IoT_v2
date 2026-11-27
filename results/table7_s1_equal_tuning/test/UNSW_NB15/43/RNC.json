@@ -1,0 +1,15 @@
+﻿{
+  "dataset": "UNSW_NB15",
+  "seed": 43,
+  "model": "RNC",
+  "scaler": "RobustScaler",
+  "poly": 0,
+  "params": "{\"radius\": 16}",
+  "validation_mcc": 0.43430531174641285,
+  "n_train": 5333,
+  "n_test": 1435,
+  "mcc": 0.4659396215687235,
+  "macro_f1": 42.17127156708802,
+  "accuracy": 50.87108013937283,
+  "effective_nu": null
+}

@@ -1,0 +1,15 @@
+﻿{
+  "dataset": "BoT_IoT",
+  "seed": 42,
+  "model": "LGBM",
+  "scaler": "StandardScaler",
+  "poly": -1,
+  "params": "{\"n_estimators\": 100, \"num_leaves\": 15}",
+  "validation_mcc": 0.9887482245193763,
+  "n_train": 7729,
+  "n_test": 2024,
+  "mcc": 0.9957920693755253,
+  "macro_f1": 99.51251602437688,
+  "accuracy": 99.65415019762845,
+  "effective_nu": null
+}

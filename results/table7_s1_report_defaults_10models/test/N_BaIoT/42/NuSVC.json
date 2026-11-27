@@ -1,0 +1,15 @@
+﻿{
+  "params": "{\"kernel\": \"rbf\", \"nu\": 0.2, \"random_state\": 42}",
+  "n_train": 6880,
+  "n_eval": 1800,
+  "fit_seconds": 1.817825999984052,
+  "mcc": 0.9762923747205964,
+  "macro_f1": 97.88874366493717,
+  "accuracy": 97.88888888888889,
+  "dataset": "N_BaIoT",
+  "seed": 42,
+  "model": "NuSVC",
+  "scaler": "QuantileTransformer",
+  "poly": -1,
+  "n_test": 1800
+}

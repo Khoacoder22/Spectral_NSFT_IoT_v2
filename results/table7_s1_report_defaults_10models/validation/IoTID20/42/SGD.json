@@ -1,0 +1,14 @@
+﻿{
+  "params": "{\"random_state\": 42}",
+  "n_train": 800,
+  "n_eval": 480,
+  "fit_seconds": 0.0033191999536938965,
+  "mcc": 0.9192287862321403,
+  "macro_f1": 94.32593053749471,
+  "accuracy": 94.375,
+  "dataset": "IoTID20",
+  "seed": 42,
+  "model": "SGD",
+  "scaler": "QuantileTransformer",
+  "poly": -1
+}

@@ -1,0 +1,14 @@
+﻿{
+  "model": "Spectral NFST",
+  "dataset": "N_BaIoT_1000",
+  "seed": 43,
+  "scaler": "QuantileTransformer",
+  "poly": -1,
+  "gamma": 0.003,
+  "parameter": 2,
+  "validation_mcc": 0.9922036492793618,
+  "mcc": 0.9968774229689032,
+  "macro_f1": 99.72235660319242,
+  "accuracy": 99.72222222222223,
+  "source": "new_test"
+}

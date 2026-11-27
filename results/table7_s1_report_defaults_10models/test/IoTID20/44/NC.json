@@ -1,0 +1,15 @@
+﻿{
+  "params": "{\"metric\": \"euclidean\"}",
+  "n_train": 2320,
+  "n_eval": 600,
+  "fit_seconds": 0.0008484999998472631,
+  "mcc": 0.6308064884204958,
+  "macro_f1": 74.01921107713653,
+  "accuracy": 75.0,
+  "dataset": "IoTID20",
+  "seed": 44,
+  "model": "NC",
+  "scaler": "QuantileTransformer",
+  "poly": -1,
+  "n_test": 600
+}

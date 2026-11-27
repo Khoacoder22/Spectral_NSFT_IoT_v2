@@ -1,0 +1,20 @@
+﻿{
+  "dataset": "IoTID20",
+  "seed": 44,
+  "split": "followup",
+  "table6_scaler": "QuantileTransformer",
+  "table6_poly": -1,
+  "table6_gamma": 0.01,
+  "table6_Q": 2,
+  "table6_mcc": 0.9567047920160955,
+  "table6_macro_f1": 97.08265770261369,
+  "table6_accuracy": 97.08333333333333,
+  "six_gamma_scaler": "StandardScaler",
+  "six_gamma_poly": -1,
+  "six_gamma_gamma": 0.03,
+  "six_gamma_Q": 2,
+  "six_gamma_mcc": 0.965895438275279,
+  "six_gamma_macro_f1": 97.71263087576357,
+  "six_gamma_accuracy": 97.70833333333333,
+  "delta_mcc": -0.009190646259183533
+}

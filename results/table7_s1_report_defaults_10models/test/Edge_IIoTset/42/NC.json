@@ -1,0 +1,15 @@
+﻿{
+  "params": "{\"metric\": \"euclidean\"}",
+  "n_train": 11440,
+  "n_eval": 3000,
+  "fit_seconds": 0.0025507999816909432,
+  "mcc": 0.39027226946766164,
+  "macro_f1": 37.66739103097077,
+  "accuracy": 42.06666666666667,
+  "dataset": "Edge_IIoTset",
+  "seed": 42,
+  "model": "NC",
+  "scaler": "QuantileTransformer",
+  "poly": -1,
+  "n_test": 3000
+}

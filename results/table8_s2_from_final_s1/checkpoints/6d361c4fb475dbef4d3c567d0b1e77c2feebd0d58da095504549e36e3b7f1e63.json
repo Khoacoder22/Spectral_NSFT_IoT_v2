@@ -1,0 +1,19 @@
+﻿{
+  "dataset": "BoT_IoT",
+  "held_out": "UDP",
+  "seed": 43,
+  "model": "KNFST",
+  "scaler": "QuantileTransformer",
+  "poly": -1,
+  "kernel": "rbf",
+  "gamma": 0.045454545454545456,
+  "Q": null,
+  "r": null,
+  "n_train": 4967,
+  "s1_source": "table7_s1_report_defaults_10models",
+  "AUROC": 98.67118226600986,
+  "OS_F1": 95.01230513420099,
+  "threshold": 0.0017967950720437452,
+  "NDR": 96.25,
+  "KRR": 4.926108374384237
+}

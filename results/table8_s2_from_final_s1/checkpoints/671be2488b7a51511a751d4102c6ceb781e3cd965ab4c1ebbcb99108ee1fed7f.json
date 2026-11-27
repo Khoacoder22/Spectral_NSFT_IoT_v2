@@ -1,0 +1,19 @@
+﻿{
+  "dataset": "Edge_IIoTset",
+  "held_out": "Ransomware",
+  "seed": 44,
+  "model": "nNFST",
+  "scaler": "QuantileTransformer",
+  "poly": -1,
+  "kernel": "l05_exponential_kernel",
+  "gamma": 0.001,
+  "Q": null,
+  "r": 10,
+  "n_train": 8560,
+  "s1_source": "rerank1600_bot_iot/inputs/nnfst_s1_3scalers",
+  "AUROC": 85.025625,
+  "OS_F1": 78.00199558880504,
+  "threshold": 0.002165862190782738,
+  "NDR": 78.0,
+  "KRR": 5.142857142857142
+}

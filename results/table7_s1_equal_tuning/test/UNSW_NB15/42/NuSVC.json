@@ -1,0 +1,15 @@
+﻿{
+  "dataset": "UNSW_NB15",
+  "seed": 42,
+  "model": "NuSVC",
+  "scaler": "QuantileTransformer",
+  "poly": -1,
+  "params": "{\"nu_fraction\": 0.25, \"gamma\": \"scale\"}",
+  "validation_mcc": 0.5075640596834782,
+  "n_train": 5492,
+  "n_test": 1435,
+  "mcc": 0.550508789746478,
+  "macro_f1": 61.75990678548642,
+  "accuracy": 61.11498257839722,
+  "effective_nu": 0.07081545064377683
+}

@@ -1,0 +1,15 @@
+﻿{
+  "params": "{\"var_smoothing\": 1e-09}",
+  "n_train": 6880,
+  "n_eval": 1800,
+  "fit_seconds": 0.006620100000873208,
+  "mcc": 0.7206599821809333,
+  "macro_f1": 71.2587345972729,
+  "accuracy": 74.11111111111111,
+  "dataset": "N_BaIoT",
+  "seed": 42,
+  "model": "GauNB",
+  "scaler": "QuantileTransformer",
+  "poly": -1,
+  "n_test": 1800
+}

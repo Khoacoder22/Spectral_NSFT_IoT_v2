@@ -1,0 +1,15 @@
+﻿{
+  "dataset": "UNSW_NB15",
+  "seed": 44,
+  "model": "KNFST",
+  "scaler": "QuantileTransformer",
+  "poly": 0,
+  "params": "{\"gamma\": 0.003}",
+  "validation_mcc": 0.48622056529722163,
+  "n_train": 5329,
+  "n_test": 1435,
+  "mcc": 0.3485670854566526,
+  "macro_f1": 46.867951637364214,
+  "accuracy": 43.41463414634146,
+  "effective_nu": null
+}

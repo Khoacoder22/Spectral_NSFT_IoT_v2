@@ -1,0 +1,15 @@
+﻿{
+  "dataset": "ToN_IoT",
+  "seed": 43,
+  "model": "RNC",
+  "scaler": "QuantileTransformer",
+  "poly": 0,
+  "params": "{\"radius\": 1}",
+  "validation_mcc": 0.8477007060843352,
+  "n_train": 7236,
+  "n_test": 1920,
+  "mcc": 0.9318339446454333,
+  "macro_f1": 93.69548397189149,
+  "accuracy": 94.11458333333333,
+  "effective_nu": null
+}

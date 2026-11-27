@@ -1,0 +1,19 @@
+﻿{
+  "dataset": "Edge_IIoTset",
+  "held_out": "Port_Scanning",
+  "seed": 42,
+  "model": "Spectral NFST",
+  "scaler": "QuantileTransformer",
+  "poly": -1,
+  "kernel": "l05_exponential_kernel",
+  "gamma": 0.001,
+  "Q": 5,
+  "r": null,
+  "n_train": 8544,
+  "s1_source": "table7_image_configs_recheck",
+  "AUROC": 77.95821428571429,
+  "OS_F1": 72.83315752775754,
+  "threshold": 2.0222106873803553e-05,
+  "NDR": 46.0,
+  "KRR": 4.892857142857142
+}

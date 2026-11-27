@@ -265,6 +265,7 @@ class NNFSTPaper:
             + grand
         )
 
+        del K
         Kc = (Kc + Kc.T) * 0.5
 
         # ---------------------------------------
@@ -272,6 +273,7 @@ class NNFSTPaper:
         # ---------------------------------------
 
         w, U = np.linalg.eigh(Kc)
+        del Kc
 
         lambda_tol = max(
             1e-12,
@@ -297,9 +299,11 @@ class NNFSTPaper:
         E = Z - group @ (group.T @ Z)
 
         C = E.T @ E
+        del E
         C = (C + C.T) / 2
 
         ew, V = np.linalg.eigh(C)
+        del C
 
         within_tol = max(
             1e-12,
@@ -316,6 +320,7 @@ class NNFSTPaper:
             )
 
         null_vectors = V[:, null_ids]
+        del V
 
         # ---------------------------------------
         # Step 5: Remove zero-variance directions
@@ -357,6 +362,7 @@ class NNFSTPaper:
         ) @ null_vectors
 
         train_projected = Z @ null_vectors
+        del U, Z, null_vectors
 
         # ---------------------------------------
         # Step 7: SCC base points

@@ -1,0 +1,19 @@
+﻿{
+  "dataset": "UNSW_NB15",
+  "held_out": "Analysis",
+  "seed": 43,
+  "model": "Spectral NFST",
+  "n_train": 3701,
+  "scaler": "QuantileTransformer",
+  "poly": 0,
+  "kernel": "l05_exponential_kernel",
+  "gamma": 0.01,
+  "Q": 4,
+  "r": null,
+  "config_source": "table6_s1",
+  "threshold": 0.004008235882919028,
+  "AUROC": 33.24008097165992,
+  "OS_F1": 58.091991043515954,
+  "NDR": 18.0,
+  "KRR": 4.939271255060729
+}

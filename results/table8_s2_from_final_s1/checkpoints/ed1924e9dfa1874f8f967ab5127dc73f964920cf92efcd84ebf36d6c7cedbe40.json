@@ -1,0 +1,19 @@
+﻿{
+  "dataset": "Edge_IIoTset",
+  "held_out": "Password",
+  "seed": 42,
+  "model": "KNFST",
+  "scaler": "QuantileTransformer",
+  "poly": -1,
+  "kernel": "rbf",
+  "gamma": 0.023809523809523808,
+  "Q": null,
+  "r": null,
+  "n_train": 8557,
+  "s1_source": "table7_s1_report_defaults_10models",
+  "AUROC": 79.32339285714286,
+  "OS_F1": 43.778441849399954,
+  "threshold": 2.1885463884718545e-06,
+  "NDR": 32.0,
+  "KRR": 5.785714285714286
+}

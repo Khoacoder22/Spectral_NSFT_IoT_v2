@@ -1,0 +1,15 @@
+﻿{
+  "dataset": "5G_NIDD",
+  "seed": 44,
+  "model": "KNN",
+  "scaler": "StandardScaler",
+  "poly": -1,
+  "params": "{\"n_neighbors\": 3, \"weights\": \"distance\"}",
+  "validation_mcc": 0.9711854352445342,
+  "n_train": 6880,
+  "n_test": 1800,
+  "mcc": 0.9881294603166584,
+  "macro_f1": 98.94413336647001,
+  "accuracy": 98.94444444444444,
+  "effective_nu": null
+}

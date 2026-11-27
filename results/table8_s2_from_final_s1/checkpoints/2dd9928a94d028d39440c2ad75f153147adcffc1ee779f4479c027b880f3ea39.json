@@ -1,0 +1,19 @@
+﻿{
+  "dataset": "IoTID20",
+  "held_out": "MITM ARP Spoofing",
+  "seed": 43,
+  "model": "nNFST",
+  "scaler": "StandardScaler",
+  "poly": -1,
+  "kernel": "l05_exponential_kernel",
+  "gamma": 0.01,
+  "Q": null,
+  "r": 10,
+  "n_train": 1248,
+  "s1_source": "rerank1600_iotid20",
+  "AUROC": 88.41125000000001,
+  "OS_F1": 68.14609807038177,
+  "threshold": 0.09565153386604287,
+  "NDR": 25.5,
+  "KRR": 5.75
+}

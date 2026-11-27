@@ -1,0 +1,15 @@
+﻿{
+  "dataset": "ToN_IoT",
+  "seed": 44,
+  "model": "LGBM",
+  "scaler": "RobustScaler",
+  "poly": -1,
+  "params": "{\"n_estimators\": 100, \"num_leaves\": 15}",
+  "validation_mcc": 0.9916315562668071,
+  "n_train": 7333,
+  "n_test": 1920,
+  "mcc": 0.9939184766545792,
+  "macro_f1": 99.39217462352278,
+  "accuracy": 99.47916666666666,
+  "effective_nu": null
+}

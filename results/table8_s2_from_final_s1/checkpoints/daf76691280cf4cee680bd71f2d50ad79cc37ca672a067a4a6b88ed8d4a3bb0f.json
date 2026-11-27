@@ -1,0 +1,19 @@
+﻿{
+  "dataset": "ToN_IoT",
+  "held_out": "Malware",
+  "seed": 42,
+  "model": "KNFST",
+  "scaler": "QuantileTransformer",
+  "poly": -1,
+  "kernel": "rbf",
+  "gamma": 0.024390243902439025,
+  "Q": null,
+  "r": null,
+  "n_train": 4650,
+  "s1_source": "table7_s1_report_defaults_10models",
+  "AUROC": 98.33667763157894,
+  "OS_F1": 90.5932511430676,
+  "threshold": 0.00030324008379264717,
+  "NDR": 96.25,
+  "KRR": 4.934210526315789
+}

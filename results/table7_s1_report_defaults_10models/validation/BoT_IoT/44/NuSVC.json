@@ -1,0 +1,14 @@
+﻿{
+  "params": "{\"kernel\": \"rbf\", \"nu\": 0.2, \"random_state\": 42}",
+  "n_train": 800,
+  "n_eval": 1619,
+  "fit_seconds": 0.007521999999880791,
+  "mcc": 0.9385742495453376,
+  "macro_f1": 94.64131949952295,
+  "accuracy": 94.93514515132799,
+  "dataset": "BoT_IoT",
+  "seed": 44,
+  "model": "NuSVC",
+  "scaler": "QuantileTransformer",
+  "poly": -1
+}

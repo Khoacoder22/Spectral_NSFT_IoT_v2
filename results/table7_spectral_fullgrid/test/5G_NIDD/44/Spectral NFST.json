@@ -1,0 +1,15 @@
+﻿{
+  "dataset": "5G_NIDD",
+  "seed": 44,
+  "model": "Spectral NFST",
+  "scaler": "QuantileTransformer",
+  "poly": -1,
+  "params": "{\"gamma\": 0.1, \"n_components\": 4}",
+  "validation_mcc": 0.9851851132679232,
+  "n_train": 6880,
+  "n_test": 1800,
+  "mcc": 0.9919035865222358,
+  "macro_f1": 99.27838774790901,
+  "accuracy": 99.27777777777777,
+  "effective_nu": null
+}

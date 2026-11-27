@@ -1,0 +1,15 @@
+﻿{
+  "dataset": "N_BaIoT",
+  "seed": 44,
+  "model": "LGBM",
+  "scaler": "QuantileTransformer",
+  "poly": 0,
+  "params": "{\"n_estimators\": 100, \"num_leaves\": 15}",
+  "validation_mcc": 0.9898603981827218,
+  "n_train": 6858,
+  "n_test": 1800,
+  "mcc": 0.9956284570492555,
+  "macro_f1": 99.61109513800778,
+  "accuracy": 99.6111111111111,
+  "effective_nu": null
+}

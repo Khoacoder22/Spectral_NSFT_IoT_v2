@@ -1,0 +1,19 @@
+﻿{
+  "dataset": "ToN_IoT",
+  "held_out": "WebAttack",
+  "seed": 44,
+  "model": "KNFST",
+  "scaler": "QuantileTransformer",
+  "poly": -1,
+  "kernel": "rbf",
+  "gamma": 0.024390243902439025,
+  "Q": null,
+  "r": null,
+  "n_train": 4650,
+  "s1_source": "table7_s1_report_defaults_10models",
+  "AUROC": 91.50082236842105,
+  "OS_F1": 82.29746066208112,
+  "threshold": 0.0002092768954331073,
+  "NDR": 37.75,
+  "KRR": 5.723684210526316
+}

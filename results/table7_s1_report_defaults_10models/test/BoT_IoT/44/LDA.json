@@ -1,0 +1,15 @@
+﻿{
+  "params": "{\"solver\": \"svd\"}",
+  "n_train": 7729,
+  "n_eval": 2024,
+  "fit_seconds": 0.009579800011124462,
+  "mcc": 0.9675542948206349,
+  "macro_f1": 97.01180210726264,
+  "accuracy": 97.33201581027669,
+  "dataset": "BoT_IoT",
+  "seed": 44,
+  "model": "LDA",
+  "scaler": "QuantileTransformer",
+  "poly": -1,
+  "n_test": 2024
+}

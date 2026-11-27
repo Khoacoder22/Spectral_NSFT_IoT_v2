@@ -1,0 +1,20 @@
+﻿{
+  "dataset": "ToN_IoT",
+  "seed": 43,
+  "split": "followup",
+  "table6_scaler": "StandardScaler",
+  "table6_poly": 0,
+  "table6_gamma": 0.01,
+  "table6_Q": 3,
+  "table6_mcc": 0.9764415086511568,
+  "table6_macro_f1": 97.48118606758487,
+  "table6_accuracy": 97.98177083333334,
+  "six_gamma_scaler": "StandardScaler",
+  "six_gamma_poly": -1,
+  "six_gamma_gamma": 0.1,
+  "six_gamma_Q": 2,
+  "six_gamma_mcc": 0.9787318632375963,
+  "six_gamma_macro_f1": 98.01132735141135,
+  "six_gamma_accuracy": 98.17708333333334,
+  "delta_mcc": -0.002290354586439558
+}

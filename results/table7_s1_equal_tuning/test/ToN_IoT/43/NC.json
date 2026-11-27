@@ -1,0 +1,15 @@
+﻿{
+  "dataset": "ToN_IoT",
+  "seed": 43,
+  "model": "NC",
+  "scaler": "StandardScaler",
+  "poly": -1,
+  "params": "{\"shrink_threshold\": 0.5}",
+  "validation_mcc": 0.6140838077063846,
+  "n_train": 7333,
+  "n_test": 1920,
+  "mcc": 0.6033094615182015,
+  "macro_f1": 59.27940276350488,
+  "accuracy": 62.44791666666667,
+  "effective_nu": null
+}

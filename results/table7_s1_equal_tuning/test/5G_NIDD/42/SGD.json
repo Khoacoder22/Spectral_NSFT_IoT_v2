@@ -1,0 +1,15 @@
+﻿{
+  "dataset": "5G_NIDD",
+  "seed": 42,
+  "model": "SGD",
+  "scaler": "StandardScaler",
+  "poly": -1,
+  "params": "{\"alpha\": 0.0001, \"loss\": \"hinge\"}",
+  "validation_mcc": 0.982824764057406,
+  "n_train": 6880,
+  "n_test": 1800,
+  "mcc": 0.9812643102088698,
+  "macro_f1": 98.33219906603622,
+  "accuracy": 98.33333333333333,
+  "effective_nu": null
+}

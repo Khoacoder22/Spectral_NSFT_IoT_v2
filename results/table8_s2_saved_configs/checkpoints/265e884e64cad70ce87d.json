@@ -1,0 +1,19 @@
+﻿{
+  "dataset": "UNSW_NB15",
+  "held_out": "Backdoor",
+  "seed": 42,
+  "model": "KNFST",
+  "n_train": 3785,
+  "scaler": "QuantileTransformer",
+  "poly": -1,
+  "kernel": "l05_exponential_kernel",
+  "gamma": 0.001,
+  "Q": null,
+  "r": null,
+  "config_source": "known_validation",
+  "threshold": 0.002236541383900792,
+  "AUROC": 38.01882591093118,
+  "OS_F1": 45.09050539439961,
+  "NDR": 11.0,
+  "KRR": 5.910931174089069
+}

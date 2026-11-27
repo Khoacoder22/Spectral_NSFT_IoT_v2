@@ -1,0 +1,15 @@
+﻿{
+  "dataset": "IoTID20",
+  "seed": 42,
+  "model": "GauNB",
+  "scaler": "StandardScaler",
+  "poly": -1,
+  "params": "{\"var_smoothing\": 1e-07}",
+  "validation_mcc": 0.9357467281669867,
+  "n_train": 2320,
+  "n_test": 600,
+  "mcc": 0.9554937993941685,
+  "macro_f1": 97.00866376526228,
+  "accuracy": 97.0,
+  "effective_nu": null
+}

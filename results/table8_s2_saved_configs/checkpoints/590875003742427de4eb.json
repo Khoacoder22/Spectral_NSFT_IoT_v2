@@ -1,0 +1,19 @@
+﻿{
+  "dataset": "IoTID20",
+  "held_out": "DoS",
+  "seed": 44,
+  "model": "Spectral NFST",
+  "n_train": 1248,
+  "scaler": "StandardScaler",
+  "poly": -1,
+  "kernel": "l05_exponential_kernel",
+  "gamma": 0.01,
+  "Q": 2,
+  "r": null,
+  "config_source": "table6_s1",
+  "threshold": 0.001545157367059833,
+  "AUROC": 99.85624999999999,
+  "OS_F1": 93.81879280021268,
+  "NDR": 100.0,
+  "KRR": 6.75
+}

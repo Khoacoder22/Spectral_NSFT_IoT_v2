@@ -1,0 +1,15 @@
+﻿{
+  "params": "{\"kernel\": \"rbf\"}",
+  "n_train": 5492,
+  "n_eval": 1435,
+  "fit_seconds": 350.9387297000503,
+  "mcc": 0.2574840578716855,
+  "macro_f1": 36.32896034111087,
+  "accuracy": 35.54006968641115,
+  "dataset": "UNSW_NB15",
+  "seed": 44,
+  "model": "KNFST",
+  "scaler": "QuantileTransformer",
+  "poly": -1,
+  "n_test": 1435
+}

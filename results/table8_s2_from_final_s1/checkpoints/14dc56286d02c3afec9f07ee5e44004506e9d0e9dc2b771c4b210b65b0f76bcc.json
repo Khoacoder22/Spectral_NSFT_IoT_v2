@@ -1,0 +1,19 @@
+﻿{
+  "dataset": "5G_NIDD",
+  "held_out": "ICMPFlood",
+  "seed": 43,
+  "model": "nNFST",
+  "scaler": "StandardScaler",
+  "poly": -1,
+  "kernel": "l05_exponential_kernel",
+  "gamma": 0.001,
+  "Q": null,
+  "r": 30,
+  "n_train": 4896,
+  "s1_source": "rerank1600",
+  "AUROC": 99.9375,
+  "OS_F1": 96.36635321475482,
+  "threshold": 0.0025907495313955233,
+  "NDR": 100.0,
+  "KRR": 4.3125
+}

@@ -1,0 +1,15 @@
+﻿{
+  "dataset": "IoTID20",
+  "seed": 42,
+  "model": "CPAI-OvR",
+  "scaler": "QuantileTransformer",
+  "poly": -1,
+  "params": "{\"gamma\": 0.001, \"ridge\": 0.001}",
+  "validation_mcc": 0.9604323076281764,
+  "n_train": 2320,
+  "n_test": 600,
+  "mcc": 0.9751137699101214,
+  "macro_f1": 98.33807707659726,
+  "accuracy": 98.33333333333333,
+  "effective_nu": null
+}

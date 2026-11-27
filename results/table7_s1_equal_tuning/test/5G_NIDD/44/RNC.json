@@ -1,0 +1,15 @@
+﻿{
+  "dataset": "5G_NIDD",
+  "seed": 44,
+  "model": "RNC",
+  "scaler": "StandardScaler",
+  "poly": -1,
+  "params": "{\"radius\": 2}",
+  "validation_mcc": 0.8638467272209351,
+  "n_train": 6880,
+  "n_test": 1800,
+  "mcc": 0.9050947817875066,
+  "macro_f1": 91.29956439883675,
+  "accuracy": 91.38888888888889,
+  "effective_nu": null
+}

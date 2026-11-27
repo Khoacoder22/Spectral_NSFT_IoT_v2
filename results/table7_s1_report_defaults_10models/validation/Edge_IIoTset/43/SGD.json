@@ -1,0 +1,14 @@
+﻿{
+  "params": "{\"random_state\": 42}",
+  "n_train": 800,
+  "n_eval": 2400,
+  "fit_seconds": 0.01566790003562346,
+  "mcc": 0.5362983227281912,
+  "macro_f1": 49.351702797533065,
+  "accuracy": 55.041666666666664,
+  "dataset": "Edge_IIoTset",
+  "seed": 43,
+  "model": "SGD",
+  "scaler": "QuantileTransformer",
+  "poly": -1
+}

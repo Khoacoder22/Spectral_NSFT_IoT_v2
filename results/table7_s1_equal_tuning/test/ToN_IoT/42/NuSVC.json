@@ -1,0 +1,15 @@
+﻿{
+  "dataset": "ToN_IoT",
+  "seed": 42,
+  "model": "NuSVC",
+  "scaler": "QuantileTransformer",
+  "poly": -1,
+  "params": "{\"nu_fraction\": 0.25, \"gamma\": \"auto\"}",
+  "validation_mcc": 0.9467371766138725,
+  "n_train": 7333,
+  "n_test": 1920,
+  "mcc": 0.9336024803990054,
+  "macro_f1": 93.80962707320147,
+  "accuracy": 94.32291666666667,
+  "effective_nu": 0.11479979726305119
+}

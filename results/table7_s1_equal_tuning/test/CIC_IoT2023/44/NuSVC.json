@@ -1,0 +1,15 @@
+﻿{
+  "dataset": "CIC_IoT2023",
+  "seed": 44,
+  "model": "NuSVC",
+  "scaler": "RobustScaler",
+  "poly": -1,
+  "params": "{\"nu_fraction\": 0.25, \"gamma\": \"scale\"}",
+  "validation_mcc": 0.8599776389306095,
+  "n_train": 7640,
+  "n_test": 2000,
+  "mcc": 0.9016983983510136,
+  "macro_f1": 89.0142128167691,
+  "accuracy": 93.10000000000001,
+  "effective_nu": 0.08333333333333333
+}

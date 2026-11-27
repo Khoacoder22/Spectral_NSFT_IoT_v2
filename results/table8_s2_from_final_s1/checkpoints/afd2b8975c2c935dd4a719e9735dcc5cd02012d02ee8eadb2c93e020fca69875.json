@@ -1,0 +1,19 @@
+﻿{
+  "dataset": "Edge_IIoTset",
+  "held_out": "Fingerprinting",
+  "seed": 43,
+  "model": "KNFST",
+  "scaler": "QuantileTransformer",
+  "poly": -1,
+  "kernel": "rbf",
+  "gamma": 0.023809523809523808,
+  "Q": null,
+  "r": null,
+  "n_train": 8544,
+  "s1_source": "table7_s1_report_defaults_10models",
+  "AUROC": 64.97071428571428,
+  "OS_F1": 49.841594215303736,
+  "threshold": 9.612617875401356e-06,
+  "NDR": 50.0,
+  "KRR": 4.357142857142858
+}

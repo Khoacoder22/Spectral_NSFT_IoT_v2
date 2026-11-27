@@ -1,0 +1,19 @@
+﻿{
+  "dataset": "Edge_IIoTset",
+  "held_out": "SQL_injection+Uploading+XSS",
+  "seed": 44,
+  "model": "nNFST",
+  "scaler": "QuantileTransformer",
+  "poly": -1,
+  "kernel": "l05_exponential_kernel",
+  "gamma": 0.001,
+  "r": 10,
+  "n_train": 7344,
+  "s1_source": "rerank1600_bot_iot/inputs/nnfst_s1_3scalers",
+  "origin": "new_family_test",
+  "AUROC": 85.91930555555555,
+  "OS_F1": 77.86116031219292,
+  "threshold": 0.0020005138483469584,
+  "NDR": 39.0,
+  "KRR": 5.083333333333333
+}

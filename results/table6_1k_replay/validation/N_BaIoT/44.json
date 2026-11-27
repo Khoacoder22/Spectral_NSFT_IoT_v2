@@ -1,0 +1,20 @@
+﻿{
+  "dataset": "N_BaIoT",
+  "seed": 44,
+  "split": "followup",
+  "table6_scaler": "QuantileTransformer",
+  "table6_poly": -1,
+  "table6_gamma": 0.001,
+  "table6_Q": 2,
+  "table6_mcc": 0.9914213107679871,
+  "table6_macro_f1": 99.23840182469775,
+  "table6_accuracy": 99.23611111111111,
+  "six_gamma_scaler": "QuantileTransformer",
+  "six_gamma_poly": 0,
+  "six_gamma_gamma": 0.0003,
+  "six_gamma_Q": 2,
+  "six_gamma_mcc": 0.9914223865633938,
+  "six_gamma_macro_f1": 99.23774518403002,
+  "six_gamma_accuracy": 99.23611111111111,
+  "delta_mcc": -1.0757954066464848e-06
+}

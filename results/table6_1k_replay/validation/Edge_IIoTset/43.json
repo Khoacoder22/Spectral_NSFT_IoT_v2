@@ -1,0 +1,20 @@
+﻿{
+  "dataset": "Edge_IIoTset",
+  "seed": 43,
+  "split": "followup",
+  "table6_scaler": "QuantileTransformer",
+  "table6_poly": -1,
+  "table6_gamma": 0.001,
+  "table6_Q": 5,
+  "table6_mcc": 0.755553122217232,
+  "table6_macro_f1": 76.95764952452966,
+  "table6_accuracy": 76.75,
+  "six_gamma_scaler": "QuantileTransformer",
+  "six_gamma_poly": -1,
+  "six_gamma_gamma": 0.03,
+  "six_gamma_Q": 4,
+  "six_gamma_mcc": 0.7577958590258411,
+  "six_gamma_macro_f1": 77.45043656333442,
+  "six_gamma_accuracy": 77.125,
+  "delta_mcc": -0.0022427368086090915
+}

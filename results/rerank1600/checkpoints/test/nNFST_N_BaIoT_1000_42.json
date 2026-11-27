@@ -1,0 +1,14 @@
+﻿{
+  "model": "nNFST",
+  "dataset": "N_BaIoT_1000",
+  "seed": 42,
+  "scaler": "QuantileTransformer",
+  "poly": -1,
+  "gamma": 0.001,
+  "parameter": 20,
+  "validation_mcc": 0.9937629397058542,
+  "mcc": 0.9981263862876103,
+  "macro_f1": 99.83333055548613,
+  "accuracy": 99.83333333333333,
+  "source": "reused_test"
+}

@@ -1,0 +1,14 @@
+﻿{
+  "params": "{\"metric\": \"euclidean\"}",
+  "n_train": 800,
+  "n_eval": 1148,
+  "fit_seconds": 0.0009612999856472015,
+  "mcc": 0.14595548594494176,
+  "macro_f1": 18.174434680261236,
+  "accuracy": 22.038327526132402,
+  "dataset": "UNSW_NB15",
+  "seed": 43,
+  "model": "NC",
+  "scaler": "QuantileTransformer",
+  "poly": -1
+}

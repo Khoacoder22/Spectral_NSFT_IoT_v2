@@ -1,0 +1,15 @@
+﻿{
+  "dataset": "UNSW_NB15",
+  "seed": 42,
+  "model": "NC",
+  "scaler": "StandardScaler",
+  "poly": -1,
+  "params": "{\"shrink_threshold\": 0.3}",
+  "validation_mcc": 0.3328197193151142,
+  "n_train": 5493,
+  "n_test": 1435,
+  "mcc": 0.34101229313361986,
+  "macro_f1": 41.045106699697364,
+  "accuracy": 41.11498257839721,
+  "effective_nu": null
+}

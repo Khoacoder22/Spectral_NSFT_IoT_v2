@@ -1,0 +1,19 @@
+﻿{
+  "dataset": "BoT_IoT",
+  "held_out": "UDP",
+  "seed": 44,
+  "model": "Spectral NFST",
+  "scaler": "QuantileTransformer",
+  "poly": -1,
+  "kernel": "l05_exponential_kernel",
+  "gamma": 0.01,
+  "Q": 2,
+  "r": null,
+  "n_train": 4967,
+  "s1_source": "table7_image_configs_recheck",
+  "AUROC": 99.50431034482759,
+  "OS_F1": 96.73865731694242,
+  "threshold": 0.0019126781260134897,
+  "NDR": 100.0,
+  "KRR": 4.1871921182266005
+}

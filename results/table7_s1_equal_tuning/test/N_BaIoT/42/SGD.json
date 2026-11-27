@@ -1,0 +1,15 @@
+﻿{
+  "dataset": "N_BaIoT",
+  "seed": 42,
+  "model": "SGD",
+  "scaler": "QuantileTransformer",
+  "poly": -1,
+  "params": "{\"alpha\": 0.001, \"loss\": \"modified_huber\"}",
+  "validation_mcc": 0.8249342289468506,
+  "n_train": 6880,
+  "n_test": 1800,
+  "mcc": 0.9118247036966467,
+  "macro_f1": 91.4865787498963,
+  "accuracy": 91.94444444444444,
+  "effective_nu": null
+}

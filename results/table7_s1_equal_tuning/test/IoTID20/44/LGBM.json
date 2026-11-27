@@ -1,0 +1,15 @@
+﻿{
+  "dataset": "IoTID20",
+  "seed": 44,
+  "model": "LGBM",
+  "scaler": "RobustScaler",
+  "poly": -1,
+  "params": "{\"n_estimators\": 100, \"num_leaves\": 31}",
+  "validation_mcc": 0.9875835880858768,
+  "n_train": 2320,
+  "n_test": 600,
+  "mcc": 0.9800122502296923,
+  "macro_f1": 98.66831257247597,
+  "accuracy": 98.66666666666667,
+  "effective_nu": null
+}

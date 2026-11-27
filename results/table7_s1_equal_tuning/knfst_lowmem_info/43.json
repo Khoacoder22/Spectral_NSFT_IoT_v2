@@ -1,0 +1,7 @@
+﻿{
+  "seed": 43,
+  "method": "Full training, disk-backed Gram matrix, QR SVD",
+  "svd_driver": "gesvd",
+  "null_tolerance": 1e-12,
+  "prediction_batch": 128
+}

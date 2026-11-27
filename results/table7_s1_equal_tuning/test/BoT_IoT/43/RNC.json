@@ -1,0 +1,15 @@
+﻿{
+  "dataset": "BoT_IoT",
+  "seed": 43,
+  "model": "RNC",
+  "scaler": "QuantileTransformer",
+  "poly": -1,
+  "params": "{\"radius\": 4}",
+  "validation_mcc": 0.9489952420013259,
+  "n_train": 7729,
+  "n_test": 2024,
+  "mcc": 0.9526346055720855,
+  "macro_f1": 95.61830687354566,
+  "accuracy": 96.09683794466403,
+  "effective_nu": null
+}

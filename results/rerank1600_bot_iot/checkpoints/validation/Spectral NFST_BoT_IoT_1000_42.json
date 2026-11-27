@@ -1,0 +1,38 @@
+﻿[
+  {
+    "model": "Spectral NFST",
+    "dataset": "BoT_IoT_1000",
+    "seed": 42,
+    "scaler": "StandardScaler",
+    "poly": -1,
+    "gamma": 0.01,
+    "parameter": 2,
+    "mcc": 0.9812291306876924,
+    "macro_f1": 98.02319103240546,
+    "accuracy": 98.45583693638048
+  },
+  {
+    "model": "Spectral NFST",
+    "dataset": "BoT_IoT_1000",
+    "seed": 42,
+    "scaler": "StandardScaler",
+    "poly": 0,
+    "gamma": 0.01,
+    "parameter": 2,
+    "mcc": 0.9812291306876924,
+    "macro_f1": 98.02319103240546,
+    "accuracy": 98.45583693638048
+  },
+  {
+    "model": "Spectral NFST",
+    "dataset": "BoT_IoT_1000",
+    "seed": 42,
+    "scaler": "StandardScaler",
+    "poly": -1,
+    "gamma": 0.001,
+    "parameter": 2,
+    "mcc": 0.977466854845517,
+    "macro_f1": 97.66422806804425,
+    "accuracy": 98.14700432365659
+  }
+]

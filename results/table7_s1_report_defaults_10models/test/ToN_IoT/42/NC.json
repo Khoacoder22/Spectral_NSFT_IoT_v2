@@ -1,0 +1,15 @@
+﻿{
+  "params": "{\"metric\": \"euclidean\"}",
+  "n_train": 7333,
+  "n_eval": 1920,
+  "fit_seconds": 0.0016175000346265733,
+  "mcc": 0.34668824129403236,
+  "macro_f1": 35.5710654243986,
+  "accuracy": 38.4375,
+  "dataset": "ToN_IoT",
+  "seed": 42,
+  "model": "NC",
+  "scaler": "QuantileTransformer",
+  "poly": -1,
+  "n_test": 1920
+}

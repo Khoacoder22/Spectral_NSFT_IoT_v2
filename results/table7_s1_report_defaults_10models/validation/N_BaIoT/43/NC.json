@@ -1,0 +1,14 @@
+﻿{
+  "params": "{\"metric\": \"euclidean\"}",
+  "n_train": 800,
+  "n_eval": 1440,
+  "fit_seconds": 0.000754999986384064,
+  "mcc": 0.4167084498180886,
+  "macro_f1": 34.93882804351438,
+  "accuracy": 45.55555555555556,
+  "dataset": "N_BaIoT",
+  "seed": 43,
+  "model": "NC",
+  "scaler": "QuantileTransformer",
+  "poly": -1
+}

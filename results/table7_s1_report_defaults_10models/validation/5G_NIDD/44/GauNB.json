@@ -1,0 +1,14 @@
+﻿{
+  "params": "{\"var_smoothing\": 1e-09}",
+  "n_train": 800,
+  "n_eval": 1440,
+  "fit_seconds": 0.0005933000356890261,
+  "mcc": 0.8532585153321446,
+  "macro_f1": 85.91947960759812,
+  "accuracy": 86.59722222222223,
+  "dataset": "5G_NIDD",
+  "seed": 44,
+  "model": "GauNB",
+  "scaler": "QuantileTransformer",
+  "poly": -1
+}

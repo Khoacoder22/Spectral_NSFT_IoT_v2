@@ -1,0 +1,15 @@
+﻿{
+  "dataset": "BoT_IoT",
+  "seed": 44,
+  "model": "SGD",
+  "scaler": "QuantileTransformer",
+  "poly": -1,
+  "params": "{\"alpha\": 0.001, \"loss\": \"hinge\"}",
+  "validation_mcc": 0.959498215860177,
+  "n_train": 7729,
+  "n_test": 2024,
+  "mcc": 0.9783989155143036,
+  "macro_f1": 97.86988879042761,
+  "accuracy": 98.22134387351778,
+  "effective_nu": null
+}

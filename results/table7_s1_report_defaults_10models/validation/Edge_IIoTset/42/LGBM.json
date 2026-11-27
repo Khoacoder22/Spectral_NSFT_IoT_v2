@@ -1,0 +1,14 @@
+﻿{
+  "params": "{\"n_estimators\": 100, \"random_state\": 42, \"verbosity\": -1}",
+  "n_train": 800,
+  "n_eval": 2400,
+  "fit_seconds": 0.3964558999869041,
+  "mcc": 0.8394298737448295,
+  "macro_f1": 85.00619307504276,
+  "accuracy": 84.95833333333334,
+  "dataset": "Edge_IIoTset",
+  "seed": 42,
+  "model": "LGBM",
+  "scaler": "QuantileTransformer",
+  "poly": -1
+}

@@ -1,0 +1,15 @@
+﻿{
+  "params": "{\"solver\": \"svd\"}",
+  "n_train": 7640,
+  "n_eval": 2000,
+  "fit_seconds": 0.019916700024623424,
+  "mcc": 0.8380522226088514,
+  "macro_f1": 81.01151874867656,
+  "accuracy": 88.55,
+  "dataset": "CIC_IoT2023",
+  "seed": 42,
+  "model": "LDA",
+  "scaler": "QuantileTransformer",
+  "poly": -1,
+  "n_test": 2000
+}

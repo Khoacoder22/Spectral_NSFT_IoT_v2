@@ -1,0 +1,15 @@
+﻿{
+  "dataset": "UNSW_NB15",
+  "seed": 43,
+  "model": "GauNB",
+  "scaler": "RobustScaler",
+  "poly": 0,
+  "params": "{\"var_smoothing\": 1e-09}",
+  "validation_mcc": 0.4241571078371788,
+  "n_train": 5333,
+  "n_test": 1435,
+  "mcc": 0.4166726696476123,
+  "macro_f1": 42.34111164116828,
+  "accuracy": 47.94425087108014,
+  "effective_nu": null
+}

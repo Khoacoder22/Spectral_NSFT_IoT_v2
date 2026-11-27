@@ -1,0 +1,38 @@
+﻿[
+  {
+    "model": "nNFST",
+    "dataset": "BoT_IoT_1000",
+    "seed": 44,
+    "scaler": "QuantileTransformer",
+    "poly": -1,
+    "gamma": 0.01,
+    "parameter": 30,
+    "mcc": 0.9879838993221352,
+    "macro_f1": 98.74955070366353,
+    "accuracy": 99.0117356392835
+  },
+  {
+    "model": "nNFST",
+    "dataset": "BoT_IoT_1000",
+    "seed": 44,
+    "scaler": "QuantileTransformer",
+    "poly": 0,
+    "gamma": 0.01,
+    "parameter": 30,
+    "mcc": 0.9879838993221352,
+    "macro_f1": 98.74955070366353,
+    "accuracy": 99.0117356392835
+  },
+  {
+    "model": "nNFST",
+    "dataset": "BoT_IoT_1000",
+    "seed": 44,
+    "scaler": "QuantileTransformer",
+    "poly": -1,
+    "gamma": 0.001,
+    "parameter": 15,
+    "mcc": 0.9789878315065872,
+    "macro_f1": 98.05030013182497,
+    "accuracy": 98.27053736874613
+  }
+]

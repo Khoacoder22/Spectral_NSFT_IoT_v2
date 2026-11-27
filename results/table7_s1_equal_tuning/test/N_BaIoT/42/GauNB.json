@@ -1,0 +1,15 @@
+﻿{
+  "dataset": "N_BaIoT",
+  "seed": 42,
+  "model": "GauNB",
+  "scaler": "QuantileTransformer",
+  "poly": 0,
+  "params": "{\"var_smoothing\": 0.001}",
+  "validation_mcc": 0.7848351300001343,
+  "n_train": 6853,
+  "n_test": 1800,
+  "mcc": 0.7536208216271953,
+  "macro_f1": 73.79666976503745,
+  "accuracy": 77.16666666666666,
+  "effective_nu": null
+}

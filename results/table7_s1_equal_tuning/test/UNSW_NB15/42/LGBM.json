@@ -1,0 +1,15 @@
+﻿{
+  "dataset": "UNSW_NB15",
+  "seed": 42,
+  "model": "LGBM",
+  "scaler": "RobustScaler",
+  "poly": 0,
+  "params": "{\"n_estimators\": 100, \"num_leaves\": 15}",
+  "validation_mcc": 0.5615877241301426,
+  "n_train": 5325,
+  "n_test": 1435,
+  "mcc": 0.5571948132971704,
+  "macro_f1": 64.78543330682591,
+  "accuracy": 61.672473867595826,
+  "effective_nu": null
+}

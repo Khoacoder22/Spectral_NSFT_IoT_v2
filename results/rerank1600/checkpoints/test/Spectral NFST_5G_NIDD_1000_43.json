@@ -1,0 +1,14 @@
+﻿{
+  "model": "Spectral NFST",
+  "dataset": "5G_NIDD_1000",
+  "seed": 43,
+  "scaler": "StandardScaler",
+  "poly": -1,
+  "gamma": 0.001,
+  "parameter": 3,
+  "validation_mcc": 0.9875155372047906,
+  "mcc": 0.9968763845514955,
+  "macro_f1": 99.72235903381527,
+  "accuracy": 99.72222222222223,
+  "source": "new_test"
+}

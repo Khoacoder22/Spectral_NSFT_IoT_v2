@@ -1,0 +1,15 @@
+﻿{
+  "dataset": "BoT_IoT",
+  "seed": 44,
+  "model": "NuSVC",
+  "scaler": "QuantileTransformer",
+  "poly": -1,
+  "params": "{\"nu_fraction\": 0.25, \"gamma\": \"auto\"}",
+  "validation_mcc": 0.9573402647602749,
+  "n_train": 7729,
+  "n_test": 2024,
+  "mcc": 0.9617283250515579,
+  "macro_f1": 96.30865893064899,
+  "accuracy": 96.83794466403161,
+  "effective_nu": 0.1724137931034483
+}

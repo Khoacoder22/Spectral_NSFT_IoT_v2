@@ -1,0 +1,14 @@
+﻿{
+  "model": "nNFST",
+  "dataset": "5G_NIDD_1000",
+  "seed": 43,
+  "scaler": "StandardScaler",
+  "poly": -1,
+  "gamma": 0.001,
+  "parameter": 30,
+  "validation_mcc": 0.9898458981054082,
+  "mcc": 0.9975017317753432,
+  "macro_f1": 99.77791424214644,
+  "accuracy": 99.77777777777777,
+  "source": "new_test"
+}

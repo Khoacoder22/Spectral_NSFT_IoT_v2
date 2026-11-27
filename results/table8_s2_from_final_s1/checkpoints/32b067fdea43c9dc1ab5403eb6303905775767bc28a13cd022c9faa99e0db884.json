@@ -1,0 +1,19 @@
+﻿{
+  "dataset": "5G_NIDD",
+  "held_out": "UDPScan",
+  "seed": 44,
+  "model": "KNFST",
+  "scaler": "QuantileTransformer",
+  "poly": -1,
+  "kernel": "rbf",
+  "gamma": 0.020833333333333332,
+  "Q": null,
+  "r": null,
+  "n_train": 4896,
+  "s1_source": "table7_s1_report_defaults_10models",
+  "AUROC": 98.59375,
+  "OS_F1": 89.6176861238691,
+  "threshold": 0.0009343805831650631,
+  "NDR": 100.0,
+  "KRR": 4.375
+}

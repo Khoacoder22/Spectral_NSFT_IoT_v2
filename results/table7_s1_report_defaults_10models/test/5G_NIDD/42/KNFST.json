@@ -1,0 +1,15 @@
+﻿{
+  "params": "{\"kernel\": \"rbf\"}",
+  "n_train": 6880,
+  "n_eval": 1800,
+  "fit_seconds": 571.9028493000078,
+  "mcc": 0.9219620783085102,
+  "macro_f1": 93.05198938967692,
+  "accuracy": 93.05555555555556,
+  "dataset": "5G_NIDD",
+  "seed": 42,
+  "model": "KNFST",
+  "scaler": "QuantileTransformer",
+  "poly": -1,
+  "n_test": 1800
+}

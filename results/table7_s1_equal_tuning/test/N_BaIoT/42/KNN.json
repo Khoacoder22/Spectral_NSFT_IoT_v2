@@ -1,0 +1,15 @@
+﻿{
+  "dataset": "N_BaIoT",
+  "seed": 42,
+  "model": "KNN",
+  "scaler": "QuantileTransformer",
+  "poly": -1,
+  "params": "{\"n_neighbors\": 3, \"weights\": \"distance\"}",
+  "validation_mcc": 0.9548025059259669,
+  "n_train": 6880,
+  "n_test": 1800,
+  "mcc": 0.9894004224207988,
+  "macro_f1": 99.05550604754949,
+  "accuracy": 99.05555555555556,
+  "effective_nu": null
+}

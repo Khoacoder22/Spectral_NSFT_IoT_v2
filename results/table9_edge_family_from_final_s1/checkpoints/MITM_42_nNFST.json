@@ -1,0 +1,19 @@
+﻿{
+  "dataset": "Edge_IIoTset",
+  "held_out": "MITM",
+  "seed": 42,
+  "model": "nNFST",
+  "scaler": "QuantileTransformer",
+  "poly": -1,
+  "kernel": "l05_exponential_kernel",
+  "gamma": 0.001,
+  "r": 5,
+  "n_train": 8557,
+  "s1_source": "rerank1600_bot_iot/inputs/nnfst_s1_3scalers",
+  "origin": "reused_table8",
+  "AUROC": 34.244285714285716,
+  "OS_F1": 81.51296298844267,
+  "NDR": 33.0,
+  "KRR": 5.071428571428571,
+  "threshold": 0.004071957309187983
+}

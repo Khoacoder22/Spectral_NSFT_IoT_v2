@@ -1,0 +1,15 @@
+﻿{
+  "dataset": "Edge_IIoTset",
+  "seed": 42,
+  "model": "NuSVC",
+  "scaler": "QuantileTransformer",
+  "poly": -1,
+  "params": "{\"nu_fraction\": 0.25, \"gamma\": \"auto\"}",
+  "validation_mcc": 0.6755337287992084,
+  "n_train": 11440,
+  "n_test": 3000,
+  "mcc": 0.7432931192657115,
+  "macro_f1": 75.36393793512894,
+  "accuracy": 75.9,
+  "effective_nu": 0.24358974358974358
+}

@@ -1,0 +1,14 @@
+﻿{
+  "params": "{\"metric\": \"euclidean\"}",
+  "n_train": 800,
+  "n_eval": 1440,
+  "fit_seconds": 0.00033359997905790806,
+  "mcc": 0.7346222793165117,
+  "macro_f1": 71.39604747640867,
+  "accuracy": 75.27777777777777,
+  "dataset": "5G_NIDD",
+  "seed": 44,
+  "model": "NC",
+  "scaler": "QuantileTransformer",
+  "poly": -1
+}

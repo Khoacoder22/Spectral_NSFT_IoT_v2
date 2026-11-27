@@ -1,0 +1,15 @@
+﻿{
+  "params": "{\"kernel\": \"rbf\", \"nu\": 0.2, \"random_state\": 42}",
+  "n_train": 11440,
+  "n_eval": 3000,
+  "fit_seconds": 4.399873399990611,
+  "mcc": 0.675790989825103,
+  "macro_f1": 67.69517108406836,
+  "accuracy": 69.43333333333334,
+  "dataset": "Edge_IIoTset",
+  "seed": 42,
+  "model": "NuSVC",
+  "scaler": "QuantileTransformer",
+  "poly": -1,
+  "n_test": 3000
+}

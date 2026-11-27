@@ -1,0 +1,15 @@
+﻿{
+  "params": "{\"outlier_label\": \"most_frequent\"}",
+  "n_train": 5492,
+  "n_eval": 1435,
+  "fit_seconds": 0.000576100021135062,
+  "mcc": 0.27527894469764386,
+  "macro_f1": 32.57795752953433,
+  "accuracy": 35.47038327526133,
+  "dataset": "UNSW_NB15",
+  "seed": 43,
+  "model": "RNC",
+  "scaler": "QuantileTransformer",
+  "poly": -1,
+  "n_test": 1435
+}

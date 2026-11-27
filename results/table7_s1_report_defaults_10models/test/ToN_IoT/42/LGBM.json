@@ -1,0 +1,15 @@
+﻿{
+  "params": "{\"n_estimators\": 100, \"random_state\": 42, \"verbosity\": -1}",
+  "n_train": 7333,
+  "n_eval": 1920,
+  "fit_seconds": 1.7192015000036918,
+  "mcc": 0.9860434607706868,
+  "macro_f1": 98.64002762329433,
+  "accuracy": 98.80208333333333,
+  "dataset": "ToN_IoT",
+  "seed": 42,
+  "model": "LGBM",
+  "scaler": "QuantileTransformer",
+  "poly": -1,
+  "n_test": 1920
+}

@@ -1,0 +1,15 @@
+﻿{
+  "dataset": "Edge_IIoTset",
+  "seed": 43,
+  "model": "LDA",
+  "scaler": "QuantileTransformer",
+  "poly": -1,
+  "params": "{\"solver\": \"lsqr\", \"shrinkage\": null}",
+  "validation_mcc": 0.5306792000851223,
+  "n_train": 11440,
+  "n_test": 3000,
+  "mcc": 0.5424037749518225,
+  "macro_f1": 53.49360735045523,
+  "accuracy": 56.733333333333334,
+  "effective_nu": null
+}

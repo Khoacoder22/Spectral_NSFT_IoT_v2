@@ -1,0 +1,15 @@
+﻿{
+  "params": "{\"outlier_label\": \"most_frequent\"}",
+  "n_train": 11440,
+  "n_eval": 3000,
+  "fit_seconds": 0.0014078000094741583,
+  "mcc": 0.6109199616393678,
+  "macro_f1": 62.0498949845013,
+  "accuracy": 63.43333333333333,
+  "dataset": "Edge_IIoTset",
+  "seed": 43,
+  "model": "RNC",
+  "scaler": "QuantileTransformer",
+  "poly": -1,
+  "n_test": 3000
+}

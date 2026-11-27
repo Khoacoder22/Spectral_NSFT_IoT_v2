@@ -1,0 +1,15 @@
+﻿{
+  "dataset": "N_BaIoT",
+  "seed": 43,
+  "model": "RNC",
+  "scaler": "QuantileTransformer",
+  "poly": -1,
+  "params": "{\"radius\": 8}",
+  "validation_mcc": 0.7661004176447859,
+  "n_train": 6880,
+  "n_test": 1800,
+  "mcc": 0.7476925160570783,
+  "macro_f1": 73.29049279477925,
+  "accuracy": 76.88888888888889,
+  "effective_nu": null
+}

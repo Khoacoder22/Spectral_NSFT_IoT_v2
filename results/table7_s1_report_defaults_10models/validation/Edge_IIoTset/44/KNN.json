@@ -1,0 +1,14 @@
+﻿{
+  "params": "{\"n_neighbors\": 5}",
+  "n_train": 800,
+  "n_eval": 2400,
+  "fit_seconds": 0.00019869999960064888,
+  "mcc": 0.6130739573097339,
+  "macro_f1": 62.618840634699936,
+  "accuracy": 63.74999999999999,
+  "dataset": "Edge_IIoTset",
+  "seed": 44,
+  "model": "KNN",
+  "scaler": "QuantileTransformer",
+  "poly": -1
+}

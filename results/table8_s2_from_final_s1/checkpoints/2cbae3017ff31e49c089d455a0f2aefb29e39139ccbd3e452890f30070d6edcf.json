@@ -1,0 +1,19 @@
+﻿{
+  "dataset": "IoTID20",
+  "held_out": "DoS",
+  "seed": 43,
+  "model": "nNFST",
+  "scaler": "StandardScaler",
+  "poly": -1,
+  "kernel": "l05_exponential_kernel",
+  "gamma": 0.01,
+  "Q": null,
+  "r": 10,
+  "n_train": 1248,
+  "s1_source": "rerank1600_iotid20",
+  "AUROC": 99.49625,
+  "OS_F1": 94.46947432650434,
+  "threshold": 0.08786873000660073,
+  "NDR": 100.0,
+  "KRR": 5.5
+}

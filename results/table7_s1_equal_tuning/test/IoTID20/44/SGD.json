@@ -1,0 +1,15 @@
+﻿{
+  "dataset": "IoTID20",
+  "seed": 44,
+  "model": "SGD",
+  "scaler": "QuantileTransformer",
+  "poly": -1,
+  "params": "{\"alpha\": 1e-05, \"loss\": \"modified_huber\"}",
+  "validation_mcc": 0.9500742274486424,
+  "n_train": 2320,
+  "n_test": 600,
+  "mcc": 0.9164790158325163,
+  "macro_f1": 94.34296311098039,
+  "accuracy": 94.33333333333334,
+  "effective_nu": null
+}

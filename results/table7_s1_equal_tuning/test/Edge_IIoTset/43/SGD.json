@@ -1,0 +1,15 @@
+﻿{
+  "dataset": "Edge_IIoTset",
+  "seed": 43,
+  "model": "SGD",
+  "scaler": "QuantileTransformer",
+  "poly": -1,
+  "params": "{\"alpha\": 0.001, \"loss\": \"hinge\"}",
+  "validation_mcc": 0.5022747006330271,
+  "n_train": 11440,
+  "n_test": 3000,
+  "mcc": 0.5503273484185033,
+  "macro_f1": 51.94638413181968,
+  "accuracy": 56.63333333333333,
+  "effective_nu": null
+}

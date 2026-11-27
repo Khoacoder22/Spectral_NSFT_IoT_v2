@@ -1,0 +1,15 @@
+﻿{
+  "dataset": "IoTID20",
+  "seed": 43,
+  "model": "RNC",
+  "scaler": "StandardScaler",
+  "poly": -1,
+  "params": "{\"radius\": 4}",
+  "validation_mcc": 0.8444324300034491,
+  "n_train": 2320,
+  "n_test": 600,
+  "mcc": 0.8863453113581629,
+  "macro_f1": 92.3498072152003,
+  "accuracy": 92.33333333333333,
+  "effective_nu": null
+}

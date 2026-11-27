@@ -1,0 +1,19 @@
+﻿{
+  "dataset": "Edge_IIoTset",
+  "held_out": "DDoS_HTTP+DDoS_ICMP+DDoS_TCP+DDoS_UDP",
+  "seed": 42,
+  "model": "KNFST",
+  "scaler": "QuantileTransformer",
+  "poly": -1,
+  "kernel": "rbf",
+  "gamma": 0.023809523809523808,
+  "r": null,
+  "n_train": 6733,
+  "s1_source": "table7_s1_report_defaults_10models",
+  "origin": "new_family_test",
+  "AUROC": 74.21420454545454,
+  "OS_F1": 31.984840518829376,
+  "threshold": 4.504747333228807e-06,
+  "NDR": 58.875,
+  "KRR": 5.181818181818182
+}

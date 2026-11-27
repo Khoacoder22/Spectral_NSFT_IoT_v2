@@ -1,0 +1,19 @@
+﻿{
+  "dataset": "BoT_IoT",
+  "held_out": "theft",
+  "seed": 42,
+  "model": "nNFST",
+  "scaler": "StandardScaler",
+  "poly": -1,
+  "kernel": "l05_exponential_kernel",
+  "gamma": 0.01,
+  "Q": null,
+  "r": 30,
+  "n_train": 5504,
+  "s1_source": "rerank1600_bot_iot",
+  "AUROC": 97.53521825396825,
+  "OS_F1": 95.0287265845228,
+  "threshold": 0.019245862986523962,
+  "NDR": 95.08928571428571,
+  "KRR": 3.6111111111111107
+}

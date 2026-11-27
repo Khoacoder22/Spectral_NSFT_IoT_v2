@@ -1,0 +1,19 @@
+﻿{
+  "dataset": "Edge_IIoTset",
+  "held_out": "Vulnerability_scanner",
+  "seed": 44,
+  "model": "Spectral NFST",
+  "scaler": "QuantileTransformer",
+  "poly": -1,
+  "kernel": "l05_exponential_kernel",
+  "gamma": 0.001,
+  "Q": 5,
+  "r": null,
+  "n_train": 8560,
+  "s1_source": "table7_image_configs_recheck",
+  "AUROC": 97.47178571428572,
+  "OS_F1": 84.16608520567091,
+  "threshold": 1.6524735568473325e-05,
+  "NDR": 92.5,
+  "KRR": 5.0
+}

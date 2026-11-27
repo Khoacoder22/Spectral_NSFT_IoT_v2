@@ -1,0 +1,14 @@
+﻿{
+  "params": "{\"kernel\": \"rbf\"}",
+  "n_train": 800,
+  "n_eval": 2400,
+  "fit_seconds": 1.2098690000129864,
+  "mcc": 0.37680901440934744,
+  "macro_f1": 38.11874769501944,
+  "accuracy": 40.958333333333336,
+  "dataset": "Edge_IIoTset",
+  "seed": 44,
+  "model": "KNFST",
+  "scaler": "QuantileTransformer",
+  "poly": -1
+}

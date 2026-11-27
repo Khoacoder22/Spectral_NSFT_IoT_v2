@@ -1,0 +1,15 @@
+﻿{
+  "params": "{\"outlier_label\": \"most_frequent\"}",
+  "n_train": 7333,
+  "n_eval": 1920,
+  "fit_seconds": 0.0008840999798849225,
+  "mcc": 0.9233604767614167,
+  "macro_f1": 93.24638741627321,
+  "accuracy": 93.38541666666667,
+  "dataset": "ToN_IoT",
+  "seed": 43,
+  "model": "RNC",
+  "scaler": "QuantileTransformer",
+  "poly": -1,
+  "n_test": 1920
+}

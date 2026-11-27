@@ -1,0 +1,14 @@
+﻿{
+  "params": "{\"metric\": \"euclidean\"}",
+  "n_train": 800,
+  "n_eval": 1600,
+  "fit_seconds": 0.00030149996746331453,
+  "mcc": 0.4829874562478727,
+  "macro_f1": 51.431875570369776,
+  "accuracy": 56.00000000000001,
+  "dataset": "CIC_IoT2023",
+  "seed": 42,
+  "model": "NC",
+  "scaler": "QuantileTransformer",
+  "poly": -1
+}

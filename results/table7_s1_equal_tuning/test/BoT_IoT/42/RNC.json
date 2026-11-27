@@ -1,0 +1,15 @@
+﻿{
+  "dataset": "BoT_IoT",
+  "seed": 42,
+  "model": "RNC",
+  "scaler": "StandardScaler",
+  "poly": -1,
+  "params": "{\"radius\": 2}",
+  "validation_mcc": 0.9391113725923839,
+  "n_train": 7729,
+  "n_test": 2024,
+  "mcc": 0.9432169144547161,
+  "macro_f1": 95.09237834771447,
+  "accuracy": 95.30632411067194,
+  "effective_nu": null
+}

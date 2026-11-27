@@ -1,0 +1,19 @@
+﻿{
+  "dataset": "CIC_IoT2023",
+  "held_out": "Web",
+  "seed": 42,
+  "model": "Spectral NFST",
+  "scaler": "QuantileTransformer",
+  "poly": -1,
+  "kernel": "l05_exponential_kernel",
+  "gamma": 0.1,
+  "Q": 3,
+  "r": null,
+  "n_train": 5504,
+  "s1_source": "table7_image_configs_recheck",
+  "AUROC": 92.75416666666668,
+  "OS_F1": 80.99915741409154,
+  "threshold": 0.03305042015074131,
+  "NDR": 43.5,
+  "KRR": 6.111111111111111
+}

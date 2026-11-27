@@ -1,0 +1,15 @@
+﻿{
+  "dataset": "N_BaIoT",
+  "seed": 43,
+  "model": "CPAI-OvR",
+  "scaler": "QuantileTransformer",
+  "poly": -1,
+  "params": "{\"gamma\": 0.001, \"ridge\": 1e-05}",
+  "validation_mcc": 0.9914229244624103,
+  "n_train": 6880,
+  "n_test": 1800,
+  "mcc": 0.9981267328604155,
+  "macro_f1": 99.83333020826173,
+  "accuracy": 99.83333333333333,
+  "effective_nu": null
+}

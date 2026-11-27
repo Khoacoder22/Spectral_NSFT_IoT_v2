@@ -1,0 +1,15 @@
+﻿{
+  "dataset": "ToN_IoT",
+  "seed": 43,
+  "model": "LDA",
+  "scaler": "StandardScaler",
+  "poly": -1,
+  "params": "{\"solver\": \"lsqr\", \"shrinkage\": null}",
+  "validation_mcc": 0.8533252689439453,
+  "n_train": 7333,
+  "n_test": 1920,
+  "mcc": 0.7887858104412546,
+  "macro_f1": 77.31374644762528,
+  "accuracy": 81.92708333333333,
+  "effective_nu": null
+}

@@ -1,0 +1,15 @@
+﻿{
+  "dataset": "Edge_IIoTset",
+  "seed": 44,
+  "model": "CPAI-OvR",
+  "scaler": "QuantileTransformer",
+  "poly": -1,
+  "params": "{\"gamma\": 0.01, \"ridge\": 0.001}",
+  "validation_mcc": 0.8691516874633185,
+  "n_train": 11440,
+  "n_test": 3000,
+  "mcc": 0.8994267133802291,
+  "macro_f1": 90.61798354238694,
+  "accuracy": 90.56666666666666,
+  "effective_nu": null
+}

@@ -1,0 +1,19 @@
+﻿{
+  "dataset": "UNSW_NB15",
+  "held_out": "Fuzzers",
+  "seed": 44,
+  "model": "KNFST",
+  "scaler": "QuantileTransformer",
+  "poly": -1,
+  "kernel": "rbf",
+  "gamma": 0.022727272727272728,
+  "Q": null,
+  "r": null,
+  "n_train": 3786,
+  "s1_source": "table7_s1_report_defaults_10models",
+  "AUROC": 37.18987854251012,
+  "OS_F1": 36.401536763746776,
+  "threshold": 0.006654512616782539,
+  "NDR": 5.5,
+  "KRR": 5.182186234817814
+}

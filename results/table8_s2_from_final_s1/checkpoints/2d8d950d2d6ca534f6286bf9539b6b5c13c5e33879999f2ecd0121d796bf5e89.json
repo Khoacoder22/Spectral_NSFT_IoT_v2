@@ -1,0 +1,19 @@
+﻿{
+  "dataset": "Edge_IIoTset",
+  "held_out": "Vulnerability_scanner",
+  "seed": 44,
+  "model": "KNFST",
+  "scaler": "QuantileTransformer",
+  "poly": -1,
+  "kernel": "rbf",
+  "gamma": 0.023809523809523808,
+  "Q": null,
+  "r": null,
+  "n_train": 8560,
+  "s1_source": "table7_s1_report_defaults_10models",
+  "AUROC": 96.81160714285714,
+  "OS_F1": 48.71247502440888,
+  "threshold": 2.559473452712974e-06,
+  "NDR": 88.5,
+  "KRR": 4.25
+}

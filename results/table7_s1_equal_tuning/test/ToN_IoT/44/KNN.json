@@ -1,0 +1,15 @@
+﻿{
+  "dataset": "ToN_IoT",
+  "seed": 44,
+  "model": "KNN",
+  "scaler": "QuantileTransformer",
+  "poly": 0,
+  "params": "{\"n_neighbors\": 3, \"weights\": \"distance\"}",
+  "validation_mcc": 0.9543257193712469,
+  "n_train": 7239,
+  "n_test": 1920,
+  "mcc": 0.9738431729312396,
+  "macro_f1": 97.63565891019064,
+  "accuracy": 97.76041666666667,
+  "effective_nu": null
+}

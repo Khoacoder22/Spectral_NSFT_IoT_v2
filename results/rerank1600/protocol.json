@@ -1,0 +1,13 @@
+﻿{
+  "version": 1,
+  "top_k": 3,
+  "train_limit": 1600,
+  "inputs": {
+    "results_spectral/protocol.json": "5828cd3acab5f5f20b3e258cefda412a13d89f3b4080fe0878b3a57203787234",
+    "results_spectral/validation.csv": "68537ea3d40aa3f994e9371382e19f5228a97acc5627fb0ea69f978c64685c6a",
+    "results_spectral/test_runs.csv": "70f4fa8b0dda83e28189067bf40745807b717eadb15fa04d941cd8243953c4dd",
+    "results_nnfst/protocol.json": "d6f765487193a9d64a998c82543b8663d17201ab7418751f014db0d31872510b",
+    "results_nnfst/validation_runs.csv": "b6fad3c155fdee60a274147f6e4aa881db9aad70e9ce8a1cb7a4ddc0ae53f4a7",
+    "results_nnfst/test_runs.csv": "be7538dc8b54b8bf9b99f0bbe4d0181b28f866a167849c953f6cb9c1be2fb13e"
+  }
+}

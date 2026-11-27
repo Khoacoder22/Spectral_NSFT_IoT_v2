@@ -1,0 +1,15 @@
+﻿{
+  "params": "{\"kernel\": \"rbf\", \"nu\": 0.2, \"random_state\": 42}",
+  "n_train": 6880,
+  "n_eval": 1800,
+  "fit_seconds": 0.44215330004226416,
+  "mcc": 0.9376234440903272,
+  "macro_f1": 94.40363083138153,
+  "accuracy": 94.38888888888889,
+  "dataset": "5G_NIDD",
+  "seed": 44,
+  "model": "NuSVC",
+  "scaler": "QuantileTransformer",
+  "poly": -1,
+  "n_test": 1800
+}

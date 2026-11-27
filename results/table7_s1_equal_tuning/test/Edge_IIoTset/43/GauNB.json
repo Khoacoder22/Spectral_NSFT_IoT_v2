@@ -1,0 +1,15 @@
+﻿{
+  "dataset": "Edge_IIoTset",
+  "seed": 43,
+  "model": "GauNB",
+  "scaler": "StandardScaler",
+  "poly": 0,
+  "params": "{\"var_smoothing\": 1e-11}",
+  "validation_mcc": 0.495823223820679,
+  "n_train": 10558,
+  "n_test": 3000,
+  "mcc": 0.3705303178505963,
+  "macro_f1": 31.53909409733738,
+  "accuracy": 39.56666666666667,
+  "effective_nu": null
+}

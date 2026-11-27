@@ -1,0 +1,14 @@
+﻿{
+  "params": "{\"kernel\": \"rbf\"}",
+  "n_train": 800,
+  "n_eval": 1619,
+  "fit_seconds": 0.642333299969323,
+  "mcc": 0.9684849431348124,
+  "macro_f1": 96.91791633692621,
+  "accuracy": 97.40580605311922,
+  "dataset": "BoT_IoT",
+  "seed": 43,
+  "model": "KNFST",
+  "scaler": "QuantileTransformer",
+  "poly": -1
+}

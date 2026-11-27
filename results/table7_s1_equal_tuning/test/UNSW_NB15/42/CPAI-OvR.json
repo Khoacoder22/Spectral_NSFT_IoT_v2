@@ -1,0 +1,15 @@
+﻿{
+  "dataset": "UNSW_NB15",
+  "seed": 42,
+  "model": "CPAI-OvR",
+  "scaler": "QuantileTransformer",
+  "poly": 0,
+  "params": "{\"gamma\": 0.01, \"ridge\": 0.001}",
+  "validation_mcc": 0.5563149616970188,
+  "n_train": 5329,
+  "n_test": 1435,
+  "mcc": 0.5531201748148676,
+  "macro_f1": 64.04326255263433,
+  "accuracy": 61.393728222996515,
+  "effective_nu": null
+}

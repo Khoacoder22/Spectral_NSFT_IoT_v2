@@ -1,0 +1,15 @@
+﻿{
+  "dataset": "IoTID20",
+  "seed": 42,
+  "model": "LDA",
+  "scaler": "RobustScaler",
+  "poly": -1,
+  "params": "{\"solver\": \"lsqr\", \"shrinkage\": null}",
+  "validation_mcc": 0.9351119345455393,
+  "n_train": 2320,
+  "n_test": 600,
+  "mcc": 0.9334222099986074,
+  "macro_f1": 95.51158227751836,
+  "accuracy": 95.5,
+  "effective_nu": null
+}

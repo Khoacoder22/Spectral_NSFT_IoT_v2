@@ -1,0 +1,15 @@
+﻿{
+  "dataset": "Edge_IIoTset",
+  "seed": 44,
+  "model": "LGBM",
+  "scaler": "QuantileTransformer",
+  "poly": 0,
+  "params": "{\"n_estimators\": 200, \"num_leaves\": 31}",
+  "validation_mcc": 0.8367344538579202,
+  "n_train": 10545,
+  "n_test": 3000,
+  "mcc": 0.8413200238843405,
+  "macro_f1": 84.58502678249943,
+  "accuracy": 84.93333333333334,
+  "effective_nu": null
+}

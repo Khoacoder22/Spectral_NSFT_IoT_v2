@@ -1,0 +1,15 @@
+﻿{
+  "params": "{\"random_state\": 42}",
+  "n_train": 5492,
+  "n_eval": 1435,
+  "fit_seconds": 0.23382930003572255,
+  "mcc": 0.470948666402394,
+  "macro_f1": 45.81925678920313,
+  "accuracy": 52.613240418118465,
+  "dataset": "UNSW_NB15",
+  "seed": 43,
+  "model": "SGD",
+  "scaler": "QuantileTransformer",
+  "poly": -1,
+  "n_test": 1435
+}

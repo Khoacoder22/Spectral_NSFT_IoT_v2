@@ -1,0 +1,15 @@
+﻿{
+  "dataset": "N_BaIoT",
+  "seed": 44,
+  "model": "RNC",
+  "scaler": "StandardScaler",
+  "poly": 0,
+  "params": "{\"radius\": 2}",
+  "validation_mcc": 0.7273761151094496,
+  "n_train": 6897,
+  "n_test": 1800,
+  "mcc": 0.756184005000599,
+  "macro_f1": 75.36250267197741,
+  "accuracy": 77.72222222222223,
+  "effective_nu": null
+}

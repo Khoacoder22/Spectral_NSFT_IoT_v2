@@ -1,0 +1,14 @@
+﻿{
+  "params": "{\"n_estimators\": 100, \"random_state\": 42, \"verbosity\": -1}",
+  "n_train": 800,
+  "n_eval": 1600,
+  "fit_seconds": 0.19473069999367,
+  "mcc": 0.9563530056197892,
+  "macro_f1": 95.05529923687473,
+  "accuracy": 96.9375,
+  "dataset": "CIC_IoT2023",
+  "seed": 42,
+  "model": "LGBM",
+  "scaler": "QuantileTransformer",
+  "poly": -1
+}

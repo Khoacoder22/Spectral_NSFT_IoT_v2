@@ -1,0 +1,19 @@
+﻿{
+  "dataset": "Edge_IIoTset",
+  "held_out": "Backdoor",
+  "seed": 43,
+  "model": "KNFST",
+  "scaler": "QuantileTransformer",
+  "poly": -1,
+  "kernel": "rbf",
+  "gamma": 0.023809523809523808,
+  "Q": null,
+  "r": null,
+  "n_train": 8544,
+  "s1_source": "table7_s1_report_defaults_10models",
+  "AUROC": 89.05642857142857,
+  "OS_F1": 43.81568813678004,
+  "threshold": 7.042279781243386e-06,
+  "NDR": 28.999999999999996,
+  "KRR": 4.892857142857142
+}

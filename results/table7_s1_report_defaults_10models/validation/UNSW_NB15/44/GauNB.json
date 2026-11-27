@@ -1,0 +1,14 @@
+﻿{
+  "params": "{\"var_smoothing\": 1e-09}",
+  "n_train": 800,
+  "n_eval": 1148,
+  "fit_seconds": 0.0011082999990321696,
+  "mcc": 0.3907109218821837,
+  "macro_f1": 37.247860294871636,
+  "accuracy": 45.1219512195122,
+  "dataset": "UNSW_NB15",
+  "seed": 44,
+  "model": "GauNB",
+  "scaler": "QuantileTransformer",
+  "poly": -1
+}

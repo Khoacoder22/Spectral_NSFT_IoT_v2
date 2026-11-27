@@ -1,0 +1,14 @@
+﻿{
+  "params": "{\"var_smoothing\": 1e-09}",
+  "n_train": 800,
+  "n_eval": 1600,
+  "fit_seconds": 0.0006140000186860561,
+  "mcc": 0.8010998324590018,
+  "macro_f1": 77.14159168609315,
+  "accuracy": 85.8125,
+  "dataset": "CIC_IoT2023",
+  "seed": 43,
+  "model": "GauNB",
+  "scaler": "QuantileTransformer",
+  "poly": -1
+}

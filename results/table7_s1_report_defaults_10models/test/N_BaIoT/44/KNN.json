@@ -1,0 +1,15 @@
+﻿{
+  "params": "{\"n_neighbors\": 5}",
+  "n_train": 6880,
+  "n_eval": 1800,
+  "fit_seconds": 0.0010383999906480312,
+  "mcc": 0.9712800157142772,
+  "macro_f1": 97.44091997571184,
+  "accuracy": 97.44444444444444,
+  "dataset": "N_BaIoT",
+  "seed": 44,
+  "model": "KNN",
+  "scaler": "QuantileTransformer",
+  "poly": -1,
+  "n_test": 1800
+}

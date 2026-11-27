@@ -1,0 +1,15 @@
+﻿{
+  "dataset": "5G_NIDD",
+  "seed": 44,
+  "model": "LDA",
+  "scaler": "StandardScaler",
+  "poly": -1,
+  "params": "{\"solver\": \"lsqr\", \"shrinkage\": 0.01}",
+  "validation_mcc": 0.9428824361892202,
+  "n_train": 6880,
+  "n_test": 1800,
+  "mcc": 0.9468663212385451,
+  "macro_f1": 95.25760069294189,
+  "accuracy": 95.22222222222221,
+  "effective_nu": null
+}
