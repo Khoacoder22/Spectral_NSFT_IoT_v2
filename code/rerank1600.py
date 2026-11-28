@@ -4,7 +4,6 @@ from concurrent.futures import ProcessPoolExecutor
 from hashlib import sha256
 from pathlib import Path
 from statistics import mean, stdev
-
 import run_s1_fair as spectral
 import run_nnfst_s1_fair as nnfst
 

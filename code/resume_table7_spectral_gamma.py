@@ -18,8 +18,6 @@ OUT = r.ROOT / "results" / "table7_spectral_gamma_ext"
 # These two runner versions were compared: only the Spectral gamma grid differs.
 OLD_HASH = "5639b30f24818ce81bd831ae61c4d9231eb2067f2ef20d35d1f758cb2e670cd4"
 NEW_HASH = "aa0e77ec085f0a3eccf5ee426f769065d43b4dc4cd5e274376e9e6b79a5e11ae"
-
-
 def verify_protocol():
     old = r.read_json(OLD / "protocol.json")
     current = r.protocol_stamp(r.ROOT)

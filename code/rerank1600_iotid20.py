@@ -4,8 +4,6 @@ from pathlib import Path
 from statistics import mean, stdev
 
 import rerank1600 as runner
-
-
 spectral = runner.spectral
 REPO = Path(__file__).resolve().parents[1]
 INPUT = REPO / "results" / "rerank1600_bot_iot" / "inputs"

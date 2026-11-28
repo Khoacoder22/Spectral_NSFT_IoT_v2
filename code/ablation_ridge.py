@@ -1,16 +1,3 @@
-#!/usr/bin/env python3
-"""Ridge λ ablation study for HHH (CPAI-OvA) and HHHv2 (CPAI-OvR).
-
-For each (dataset, model) we reuse the best `(kernel, scaler, poly)` configuration
-from Scene B (picked by mean MCC across the five seeds) and sweep the ridge
-λ ∈ {1e-9, 1e-7, 1e-5, 1e-3, 1e-1}. Single seed (42) per user request.
-
-Grid: 7 datasets × 2 models × 5 λ = 70 runs.
-
-Per-run JSONs land in results/ablation_ridge/runs/<run_id>.json; the `summary.csv`
-is regenerated at the end.
-"""
-
 from __future__ import annotations
 
 import argparse

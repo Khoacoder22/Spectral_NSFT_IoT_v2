@@ -27,7 +27,7 @@ from pathlib import Path
 
 # Preload torch before scipy (macOS libomp)
 try:
-    import torch  # noqa: F401
+    import torch 
 except ImportError:
     pass
 

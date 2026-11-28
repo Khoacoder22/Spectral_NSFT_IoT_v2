@@ -41,42 +41,23 @@ BUFFERS = {"KNFST": 20, "nNFST": 12, "Spectral NFST": 9, "CPAI-OvR": 6}
 
 # Six model-specific candidates for each (scaler, poly) pair.
 GRID = {
-    "KNN": [
-        dict(n_neighbors=k, weights=w)
-        for k, w in product((3, 5, 9), ("uniform", "distance"))
-    ],
-    "LDA": [dict(solver="svd")] + [
-        dict(solver="lsqr", shrinkage=s) for s in (None, "auto", .01, .1, .3)
-    ],
-    "NuSVC": [
-        dict(nu_fraction=f, gamma=g)
-        for f, g in product((.25, .5, .8), ("scale", "auto"))
-    ],
+    "KNN": [dict(n_neighbors=k, weights=w) for k, w in product((3, 5, 9), ("uniform", "distance"))],
+    "LDA": [dict(solver="svd")] + [dict(solver="lsqr", shrinkage=s) for s in (None, "auto", .01, .1, .3)],
+    "NuSVC": [dict(nu_fraction=f, gamma=g) for f, g in product((.25, .5, .8), ("scale", "auto"))],
     "SGD": [
-        dict(alpha=a, loss=loss)
-        for a, loss in product((1e-5, 1e-4, 1e-3), ("hinge", "modified_huber"))
+        dict(alpha=a, loss=loss) for a, loss in product((1e-5, 1e-4, 1e-3), ("hinge", "modified_huber"))
     ],
-    "GauNB": [
-        dict(var_smoothing=x) for x in (1e-11, 1e-9, 1e-7, 1e-5, 1e-3, 1e-1)
-    ],
+    "GauNB": [dict(var_smoothing=x) for x in (1e-11, 1e-9, 1e-7, 1e-5, 1e-3, 1e-1)],
     "NC": [dict(shrink_threshold=x) for x in (None, .01, .05, .15, .3, .5)],
     "RNC": [dict(radius=x) for x in (.5, 1, 2, 4, 8, 16)],
     "KNFST": [dict(gamma=g) for g in (.0003, .001, .003, .01, .03, .1)],
-    "CPAI-OvR": [
-        dict(gamma=g, ridge=r)
-        for g, r in product((.001, .01, .1), (1e-5, 1e-3))
-    ],
-    "LGBM": [
-        dict(n_estimators=n, num_leaves=l)
-        for n, l in product((100, 200), (15, 31, 63))
-    ],
+    "CPAI-OvR": [dict(gamma=g, ridge=r) for g, r in product((.001, .01, .1), (1e-5, 1e-3))],
+    "LGBM": [dict(n_estimators=n, num_leaves=l) for n, l in product((100, 200), (15, 31, 63))],
     "nNFST": [
-        dict(gamma=g, r=r)
-        for g, r in ((.001, 5), (.001, 20), (.001, 30), (.01, 10), (.01, 30), (.1, 30))
+        dict(gamma=g, r=r) for g, r in ((.001, 5), (.001, 20), (.001, 30), (.01, 10), (.01, 30), (.1, 30))
     ],
     "Spectral NFST": [
-        dict(gamma=g, n_components=q)
-        for g, q in ((.001, 2), (.001, 4), (.01, 2), (.01, 3), (.1, 2), (.001, 5))
+        dict(gamma=g, n_components=q) for g, q in ((.001, 2), (.001, 4), (.01, 2), (.01, 3), (.1, 2), (.001, 5))
     ],
 }
 
@@ -85,9 +66,7 @@ def raw_split(dataset, seed, validation):
     df, _ = load_dataset(dataset, limit=1000)
     X = df.iloc[:, :-1].to_numpy(dtype=np.float64)
     y = df["Label"].to_numpy()
-    train, evaluate = train_test_split(
-        np.arange(len(y)), test_size=.2, stratify=y, random_state=seed
-    )
+    train, evaluate = train_test_split(np.arange(len(y)), test_size=.2, stratify=y, random_state=seed)
     if validation:
         train, evaluate = train_test_split(
             train, test_size=.2, stratify=y[train], random_state=seed + 101_101
@@ -203,10 +182,7 @@ def validate_fold(out, dataset, seed, models):
 
 
 def collect_validation(out):
-    records = [
-        row for path in sorted((out / "validation").rglob("*.json"))
-        for row in read_json(path)
-    ]
+    records = [row for path in sorted((out / "validation").rglob("*.json")) for row in read_json(path)]
     groups = defaultdict(list)
     for row in records:
         groups[row["dataset"], row["seed"], row["model"]].append(row)
@@ -219,9 +195,7 @@ def collect_validation(out):
 
         valid = [row for row in rows if row["mcc"] is not None]
         if valid:
-            selected[key] = max(
-                valid, key=lambda row: (row["mcc"], row["macro_f1"], row["accuracy"])
-            )
+            selected[key] = max(valid, key=lambda row: (row["mcc"], row["macro_f1"], row["accuracy"]))
 
     write_csv(out / "validation_runs.csv", records)
     write_csv(out / "selected_on_validation.csv", list(selected.values()))
@@ -250,10 +224,7 @@ def run_tests(out, keys, selected, paging):
 
         buffers = BUFFERS.get(name, 0)
         if buffers:
-            available = (
-                windows_available_commit_gib() if paging
-                else psutil.virtual_memory().available / GIB
-            )
+            available = windows_available_commit_gib() if paging else psutil.virtual_memory().available / GIB
             required = buffers * 8 * n ** 2 / GIB + (2 if paging else .5)
             if available < required:
                 pending += 1
@@ -327,27 +298,20 @@ def main():
             "run_table8_knfst_nnfst_s2.py",
         )
     ]
-    stamp["runner_sources"] = {
-        str(path): hashlib.sha256(path.read_bytes()).hexdigest() for path in deps
-    }
+    stamp["runner_sources"] = {str(path): hashlib.sha256(path.read_bytes()).hexdigest() for path in deps}
     check_protocol(out, stamp, parser, dry_run=False)
 
     if args.phase in ("validation", "both"):
-        print(f"Validation plan: {len(keys) * len(PREP) * 6} trials, including saved rows.",
-              flush=True)
+        print(f"Validation plan: {len(keys) * len(PREP) * 6} trials, including saved rows.", flush=True)
         with ProcessPoolExecutor(max_workers=args.workers) as pool:
-            futures = [
-                pool.submit(validate_fold, out, dataset, seed, models)
-                for dataset, seed in folds
-            ]
+            futures = [pool.submit(validate_fold, out, dataset, seed, models) for dataset, seed in folds]
             for future in futures:
                 future.result()
 
     selected = collect_validation(out)
     missing = set(keys) - selected.keys()
     if missing:
-        print(f"Missing selected configurations: {len(missing)}. See validation_runs.csv.",
-              flush=True)
+        print(f"Missing selected configurations: {len(missing)}. See validation_runs.csv.", flush=True)
         return 2
 
     print(f"Selected configurations for this run: {len(keys)} | {out}", flush=True)
