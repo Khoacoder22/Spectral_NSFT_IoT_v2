@@ -1,0 +1,10 @@
+﻿{
+  "dataset": "UNSW_NB15",
+  "model": "CPAI-OvR",
+  "seed": 43,
+  "n_train": 5492,
+  "n_test": 1435,
+  "fit_seconds": 1.619338799995603,
+  "predict_seconds": 0.10925810001208447,
+  "mcc": 0.5360828260838444
+}

@@ -1,0 +1,10 @@
+﻿{
+  "dataset": "Edge_IIoTset",
+  "model": "nNFST",
+  "seed": 43,
+  "n_train": 11440,
+  "n_test": 3000,
+  "fit_seconds": 562.5515314000077,
+  "predict_seconds": 9.75790519999282,
+  "mcc": 0.8314184675912407
+}

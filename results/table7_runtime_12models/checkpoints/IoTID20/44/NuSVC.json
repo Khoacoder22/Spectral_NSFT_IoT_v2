@@ -1,0 +1,10 @@
+﻿{
+  "dataset": "IoTID20",
+  "model": "NuSVC",
+  "seed": 44,
+  "n_train": 2320,
+  "n_test": 600,
+  "fit_seconds": 0.06319040000380483,
+  "predict_seconds": 0.02163299999665469,
+  "mcc": 0.9281538052462293
+}

@@ -1,0 +1,10 @@
+﻿{
+  "dataset": "Edge_IIoTset",
+  "model": "LGBM",
+  "seed": 43,
+  "n_train": 11440,
+  "n_test": 3000,
+  "fit_seconds": 1.010434299998451,
+  "predict_seconds": 0.163932700001169,
+  "mcc": 0.8831219088520064
+}

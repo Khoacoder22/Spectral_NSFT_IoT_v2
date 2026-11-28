@@ -1,0 +1,10 @@
+﻿{
+  "dataset": "5G_NIDD",
+  "model": "NuSVC",
+  "seed": 42,
+  "n_train": 6880,
+  "n_test": 1800,
+  "fit_seconds": 0.45927379999193363,
+  "predict_seconds": 0.25305200000002515,
+  "mcc": 0.9361894843976155
+}

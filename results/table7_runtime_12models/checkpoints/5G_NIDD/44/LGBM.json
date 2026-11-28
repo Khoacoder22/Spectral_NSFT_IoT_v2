@@ -1,0 +1,10 @@
+﻿{
+  "dataset": "5G_NIDD",
+  "model": "LGBM",
+  "seed": 44,
+  "n_train": 6880,
+  "n_test": 1800,
+  "fit_seconds": 1.6178002999949967,
+  "predict_seconds": 0.0650000000023283,
+  "mcc": 0.9925161974451121
+}

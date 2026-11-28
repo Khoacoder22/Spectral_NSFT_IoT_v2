@@ -1,0 +1,10 @@
+﻿{
+  "dataset": "N_BaIoT",
+  "model": "NuSVC",
+  "seed": 44,
+  "n_train": 6880,
+  "n_test": 1800,
+  "fit_seconds": 0.7697771999955876,
+  "predict_seconds": 0.4240044000034686,
+  "mcc": 0.95945762351958
+}

@@ -1,0 +1,10 @@
+﻿{
+  "dataset": "ToN_IoT",
+  "model": "LDA",
+  "seed": 42,
+  "n_train": 7333,
+  "n_test": 1920,
+  "fit_seconds": 0.009833500007516704,
+  "predict_seconds": 0.00023439999495167285,
+  "mcc": 0.8810513890702376
+}

@@ -1,0 +1,10 @@
+﻿{
+  "dataset": "IoTID20",
+  "model": "SGD",
+  "seed": 44,
+  "n_train": 2320,
+  "n_test": 600,
+  "fit_seconds": 0.015108199993846938,
+  "predict_seconds": 0.00017359999765176326,
+  "mcc": 0.9425274907860611
+}

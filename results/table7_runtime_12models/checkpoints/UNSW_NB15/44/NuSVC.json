@@ -1,0 +1,10 @@
+﻿{
+  "dataset": "UNSW_NB15",
+  "model": "NuSVC",
+  "seed": 44,
+  "n_train": 5492,
+  "n_test": 1435,
+  "fit_seconds": 0.7229573999939021,
+  "predict_seconds": 0.2682935000048019,
+  "mcc": 0.5427711407798202
+}

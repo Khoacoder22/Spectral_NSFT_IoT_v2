@@ -1,0 +1,10 @@
+﻿{
+  "dataset": "5G_NIDD",
+  "model": "GauNB",
+  "seed": 42,
+  "n_train": 6880,
+  "n_test": 1800,
+  "fit_seconds": 0.0020292999979574233,
+  "predict_seconds": 0.0013113000022713095,
+  "mcc": 0.857175426583392
+}

@@ -1,0 +1,10 @@
+﻿{
+  "dataset": "UNSW_NB15",
+  "model": "GauNB",
+  "seed": 44,
+  "n_train": 5492,
+  "n_test": 1435,
+  "fit_seconds": 0.0015437999973073602,
+  "predict_seconds": 0.0008772000146564096,
+  "mcc": 0.3962674112616307
+}

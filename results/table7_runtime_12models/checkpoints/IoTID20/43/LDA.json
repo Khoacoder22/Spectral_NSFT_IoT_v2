@@ -1,0 +1,10 @@
+﻿{
+  "dataset": "IoTID20",
+  "model": "LDA",
+  "seed": 43,
+  "n_train": 2320,
+  "n_test": 600,
+  "fit_seconds": 0.00710869999602437,
+  "predict_seconds": 0.00012620000052265823,
+  "mcc": 0.9551114361683753
+}

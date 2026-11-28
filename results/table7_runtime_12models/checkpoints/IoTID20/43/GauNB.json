@@ -1,0 +1,10 @@
+﻿{
+  "dataset": "IoTID20",
+  "model": "GauNB",
+  "seed": 43,
+  "n_train": 2320,
+  "n_test": 600,
+  "fit_seconds": 0.0013718999980483204,
+  "predict_seconds": 0.0003304999991087243,
+  "mcc": 0.7701678564265747
+}

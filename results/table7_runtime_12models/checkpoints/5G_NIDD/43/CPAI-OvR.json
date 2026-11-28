@@ -1,0 +1,10 @@
+﻿{
+  "dataset": "5G_NIDD",
+  "model": "CPAI-OvR",
+  "seed": 43,
+  "n_train": 6880,
+  "n_test": 1800,
+  "fit_seconds": 6.960351000001538,
+  "predict_seconds": 0.32325430000491906,
+  "mcc": 0.9875428630336378
+}

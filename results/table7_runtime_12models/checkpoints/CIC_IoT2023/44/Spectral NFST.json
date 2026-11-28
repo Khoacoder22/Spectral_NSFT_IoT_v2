@@ -1,0 +1,10 @@
+﻿{
+  "dataset": "CIC_IoT2023",
+  "model": "Spectral NFST",
+  "seed": 44,
+  "n_train": 7640,
+  "n_test": 2000,
+  "fit_seconds": 229.7860944999993,
+  "predict_seconds": 4.435062500007916,
+  "mcc": 0.9679574007801349
+}

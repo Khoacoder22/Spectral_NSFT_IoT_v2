@@ -1,0 +1,10 @@
+﻿{
+  "dataset": "Edge_IIoTset",
+  "model": "NuSVC",
+  "seed": 43,
+  "n_train": 11440,
+  "n_test": 3000,
+  "fit_seconds": 1.989219300012337,
+  "predict_seconds": 1.0784600999904796,
+  "mcc": 0.660191975244072
+}

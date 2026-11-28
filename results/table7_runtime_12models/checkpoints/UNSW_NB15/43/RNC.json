@@ -1,0 +1,10 @@
+﻿{
+  "dataset": "UNSW_NB15",
+  "model": "RNC",
+  "seed": 43,
+  "n_train": 5492,
+  "n_test": 1435,
+  "fit_seconds": 0.0003597000031732023,
+  "predict_seconds": 0.0755862999940291,
+  "mcc": 0.27527894469764386
+}

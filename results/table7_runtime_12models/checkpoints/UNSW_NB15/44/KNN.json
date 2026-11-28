@@ -1,0 +1,10 @@
+﻿{
+  "dataset": "UNSW_NB15",
+  "model": "KNN",
+  "seed": 44,
+  "n_train": 5492,
+  "n_test": 1435,
+  "fit_seconds": 0.00033920002169907093,
+  "predict_seconds": 0.1356130999920424,
+  "mcc": 0.44907840684913275
+}

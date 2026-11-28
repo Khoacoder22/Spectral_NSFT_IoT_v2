@@ -1,0 +1,10 @@
+﻿{
+  "dataset": "BoT_IoT",
+  "model": "LDA",
+  "seed": 43,
+  "n_train": 7729,
+  "n_test": 2024,
+  "fit_seconds": 0.013906699998187833,
+  "predict_seconds": 0.0004087999986950308,
+  "mcc": 0.963929127680714
+}

@@ -1,0 +1,10 @@
+﻿{
+  "dataset": "IoTID20",
+  "model": "LGBM",
+  "seed": 43,
+  "n_train": 2320,
+  "n_test": 600,
+  "fit_seconds": 0.2991460999910487,
+  "predict_seconds": 0.005902900011278689,
+  "mcc": 0.9800163337416781
+}

@@ -1,0 +1,10 @@
+﻿{
+  "dataset": "5G_NIDD",
+  "model": "nNFST",
+  "seed": 44,
+  "n_train": 6880,
+  "n_test": 1800,
+  "fit_seconds": 310.9088871999993,
+  "predict_seconds": 6.093535300009535,
+  "mcc": 0.9950044913498547
+}

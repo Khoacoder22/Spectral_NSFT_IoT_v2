@@ -1,0 +1,10 @@
+﻿{
+  "dataset": "ToN_IoT",
+  "model": "CPAI-OvR",
+  "seed": 43,
+  "n_train": 7333,
+  "n_test": 1920,
+  "fit_seconds": 3.3527308000047924,
+  "predict_seconds": 0.18389339999703225,
+  "mcc": 0.9787091330140386
+}

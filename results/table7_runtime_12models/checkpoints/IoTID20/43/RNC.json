@@ -1,0 +1,10 @@
+﻿{
+  "dataset": "IoTID20",
+  "model": "RNC",
+  "seed": 43,
+  "n_train": 2320,
+  "n_test": 600,
+  "fit_seconds": 0.0002778999914880842,
+  "predict_seconds": 0.015607000008458272,
+  "mcc": 0.8318070805259924
+}

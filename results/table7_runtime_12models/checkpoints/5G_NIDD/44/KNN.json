@@ -1,0 +1,10 @@
+﻿{
+  "dataset": "5G_NIDD",
+  "model": "KNN",
+  "seed": 44,
+  "n_train": 6880,
+  "n_test": 1800,
+  "fit_seconds": 0.001026900004944764,
+  "predict_seconds": 0.34532100000069477,
+  "mcc": 0.9806379390581693
+}

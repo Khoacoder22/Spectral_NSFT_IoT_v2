@@ -1,0 +1,10 @@
+﻿{
+  "dataset": "CIC_IoT2023",
+  "model": "NuSVC",
+  "seed": 43,
+  "n_train": 7640,
+  "n_test": 2000,
+  "fit_seconds": 0.9674105000012787,
+  "predict_seconds": 0.3368073000019649,
+  "mcc": 0.8668490686798942
+}

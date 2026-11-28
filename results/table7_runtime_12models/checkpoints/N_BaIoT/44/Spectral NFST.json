@@ -1,0 +1,10 @@
+﻿{
+  "dataset": "N_BaIoT",
+  "model": "Spectral NFST",
+  "seed": 44,
+  "n_train": 6880,
+  "n_test": 1800,
+  "fit_seconds": 185.00903169999947,
+  "predict_seconds": 8.879391499998746,
+  "mcc": 0.9912751263893581
+}

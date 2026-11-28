@@ -1,0 +1,10 @@
+﻿{
+  "dataset": "UNSW_NB15",
+  "model": "LGBM",
+  "seed": 43,
+  "n_train": 5492,
+  "n_test": 1435,
+  "fit_seconds": 1.0121199999994133,
+  "predict_seconds": 0.04269080000813119,
+  "mcc": 0.5554011963586994
+}

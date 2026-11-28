@@ -1,0 +1,10 @@
+﻿{
+  "dataset": "UNSW_NB15",
+  "model": "LDA",
+  "seed": 43,
+  "n_train": 5492,
+  "n_test": 1435,
+  "fit_seconds": 0.008616000006441027,
+  "predict_seconds": 0.00020400001085363328,
+  "mcc": 0.49980898767064863
+}

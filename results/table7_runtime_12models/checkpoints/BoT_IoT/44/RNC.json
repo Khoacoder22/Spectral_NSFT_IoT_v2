@@ -1,0 +1,10 @@
+﻿{
+  "dataset": "BoT_IoT",
+  "model": "RNC",
+  "seed": 44,
+  "n_train": 7729,
+  "n_test": 2024,
+  "fit_seconds": 0.00042149999353569,
+  "predict_seconds": 0.12662900000577793,
+  "mcc": 0.9569615509661978
+}

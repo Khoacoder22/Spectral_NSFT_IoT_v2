@@ -1,0 +1,10 @@
+﻿{
+  "dataset": "N_BaIoT",
+  "model": "GauNB",
+  "seed": 44,
+  "n_train": 6880,
+  "n_test": 1800,
+  "fit_seconds": 0.003983500006143004,
+  "predict_seconds": 0.009876099997200072,
+  "mcc": 0.6318608951243516
+}

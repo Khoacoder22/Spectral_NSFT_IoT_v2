@@ -1,0 +1,10 @@
+﻿{
+  "dataset": "N_BaIoT",
+  "model": "SGD",
+  "seed": 44,
+  "n_train": 6880,
+  "n_test": 1800,
+  "fit_seconds": 0.19095540000125766,
+  "predict_seconds": 0.00045279999903868884,
+  "mcc": 0.907802238557408
+}

@@ -1,0 +1,10 @@
+﻿{
+  "dataset": "UNSW_NB15",
+  "model": "SGD",
+  "seed": 44,
+  "n_train": 5492,
+  "n_test": 1435,
+  "fit_seconds": 0.14801150001585484,
+  "predict_seconds": 0.0002621999883558601,
+  "mcc": 0.5313709265270623
+}

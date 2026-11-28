@@ -1,0 +1,10 @@
+﻿{
+  "dataset": "CIC_IoT2023",
+  "model": "KNFST",
+  "seed": 43,
+  "n_train": 7640,
+  "n_test": 2000,
+  "fit_seconds": 826.798003399992,
+  "predict_seconds": 0.32080810000479687,
+  "mcc": 0.8716675421445523
+}

@@ -1,0 +1,10 @@
+﻿{
+  "dataset": "N_BaIoT",
+  "model": "LDA",
+  "seed": 43,
+  "n_train": 6880,
+  "n_test": 1800,
+  "fit_seconds": 0.044899200001964346,
+  "predict_seconds": 0.00044019999040756375,
+  "mcc": 0.8805164717714222
+}

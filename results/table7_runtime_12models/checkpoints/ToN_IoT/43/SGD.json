@@ -1,0 +1,10 @@
+﻿{
+  "dataset": "ToN_IoT",
+  "model": "SGD",
+  "seed": 43,
+  "n_train": 7333,
+  "n_test": 1920,
+  "fit_seconds": 0.10975940000207629,
+  "predict_seconds": 0.00026089999300893396,
+  "mcc": 0.8522433811906062
+}

@@ -1,0 +1,10 @@
+﻿{
+  "dataset": "ToN_IoT",
+  "model": "NuSVC",
+  "seed": 42,
+  "n_train": 7333,
+  "n_test": 1920,
+  "fit_seconds": 0.6644582000008086,
+  "predict_seconds": 0.35706900000513997,
+  "mcc": 0.8961009115391897
+}

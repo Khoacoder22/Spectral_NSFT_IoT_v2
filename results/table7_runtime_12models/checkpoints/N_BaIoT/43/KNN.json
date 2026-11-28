@@ -1,0 +1,10 @@
+﻿{
+  "dataset": "N_BaIoT",
+  "model": "KNN",
+  "seed": 43,
+  "n_train": 6880,
+  "n_test": 1800,
+  "fit_seconds": 0.0009799000108614564,
+  "predict_seconds": 0.24160629999823868,
+  "mcc": 0.9769309716069808
+}

@@ -1,0 +1,10 @@
+﻿{
+  "dataset": "N_BaIoT",
+  "model": "LGBM",
+  "seed": 42,
+  "n_train": 6880,
+  "n_test": 1800,
+  "fit_seconds": 2.7649852000031387,
+  "predict_seconds": 0.04376679999404587,
+  "mcc": 0.998128119155246
+}

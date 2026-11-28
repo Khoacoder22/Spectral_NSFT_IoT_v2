@@ -1,0 +1,10 @@
+﻿{
+  "dataset": "BoT_IoT",
+  "model": "SGD",
+  "seed": 43,
+  "n_train": 7729,
+  "n_test": 2024,
+  "fit_seconds": 0.0980044000025373,
+  "predict_seconds": 0.000334700001985766,
+  "mcc": 0.9741655676254192
+}

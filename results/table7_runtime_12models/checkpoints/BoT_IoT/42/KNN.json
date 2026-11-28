@@ -1,0 +1,10 @@
+﻿{
+  "dataset": "BoT_IoT",
+  "model": "KNN",
+  "seed": 42,
+  "n_train": 7729,
+  "n_test": 2024,
+  "fit_seconds": 0.0005275999865261838,
+  "predict_seconds": 0.3635853000014322,
+  "mcc": 0.9843720044199077
+}

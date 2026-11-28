@@ -1,0 +1,10 @@
+﻿{
+  "dataset": "CIC_IoT2023",
+  "model": "GauNB",
+  "seed": 44,
+  "n_train": 7640,
+  "n_test": 2000,
+  "fit_seconds": 0.0028781000000890344,
+  "predict_seconds": 0.0010652999917510897,
+  "mcc": 0.7853962732106924
+}

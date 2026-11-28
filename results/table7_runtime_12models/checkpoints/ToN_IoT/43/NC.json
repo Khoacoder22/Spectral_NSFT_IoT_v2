@@ -1,0 +1,10 @@
+﻿{
+  "dataset": "ToN_IoT",
+  "model": "NC",
+  "seed": 43,
+  "n_train": 7333,
+  "n_test": 1920,
+  "fit_seconds": 0.0008643999899504706,
+  "predict_seconds": 0.00033560000883881,
+  "mcc": 0.3602154132695061
+}

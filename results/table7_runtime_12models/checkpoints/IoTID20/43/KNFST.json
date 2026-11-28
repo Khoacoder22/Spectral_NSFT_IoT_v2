@@ -1,0 +1,10 @@
+﻿{
+  "dataset": "IoTID20",
+  "model": "KNFST",
+  "seed": 43,
+  "n_train": 2320,
+  "n_test": 600,
+  "fit_seconds": 29.882325000013225,
+  "predict_seconds": 0.025406399989151396,
+  "mcc": 0.8251237778507128
+}

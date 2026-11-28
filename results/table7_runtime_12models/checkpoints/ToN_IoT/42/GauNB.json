@@ -1,0 +1,10 @@
+﻿{
+  "dataset": "ToN_IoT",
+  "model": "GauNB",
+  "seed": 42,
+  "n_train": 7333,
+  "n_test": 1920,
+  "fit_seconds": 0.0023492000036640093,
+  "predict_seconds": 0.0011795999889727682,
+  "mcc": 0.49512046371534074
+}

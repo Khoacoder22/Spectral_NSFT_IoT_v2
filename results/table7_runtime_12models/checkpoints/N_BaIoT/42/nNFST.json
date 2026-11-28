@@ -1,0 +1,10 @@
+﻿{
+  "dataset": "N_BaIoT",
+  "model": "nNFST",
+  "seed": 42,
+  "n_train": 6880,
+  "n_test": 1800,
+  "fit_seconds": 166.77580009998928,
+  "predict_seconds": 8.907846100002644,
+  "mcc": 0.9981263862876103
+}

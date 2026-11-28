@@ -1,0 +1,10 @@
+﻿{
+  "dataset": "Edge_IIoTset",
+  "model": "GauNB",
+  "seed": 43,
+  "n_train": 11440,
+  "n_test": 3000,
+  "fit_seconds": 0.003750400006538257,
+  "predict_seconds": 0.0031644999980926514,
+  "mcc": 0.441096139164466
+}

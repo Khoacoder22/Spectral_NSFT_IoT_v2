@@ -1,0 +1,10 @@
+﻿{
+  "dataset": "BoT_IoT",
+  "model": "LGBM",
+  "seed": 43,
+  "n_train": 7729,
+  "n_test": 2024,
+  "fit_seconds": 0.5378303000034066,
+  "predict_seconds": 0.038538599997991696,
+  "mcc": 0.9916197753169396
+}

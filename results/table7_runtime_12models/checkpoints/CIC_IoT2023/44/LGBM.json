@@ -1,0 +1,10 @@
+﻿{
+  "dataset": "CIC_IoT2023",
+  "model": "LGBM",
+  "seed": 44,
+  "n_train": 7640,
+  "n_test": 2000,
+  "fit_seconds": 0.7480912000028184,
+  "predict_seconds": 0.03690439999627415,
+  "mcc": 0.9686811033193514
+}

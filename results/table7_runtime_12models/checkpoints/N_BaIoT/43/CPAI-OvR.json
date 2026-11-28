@@ -1,0 +1,10 @@
+﻿{
+  "dataset": "N_BaIoT",
+  "model": "CPAI-OvR",
+  "seed": 43,
+  "n_train": 6880,
+  "n_test": 1800,
+  "fit_seconds": 3.7491709000023548,
+  "predict_seconds": 0.35864399999263696,
+  "mcc": 0.9956291484634279
+}

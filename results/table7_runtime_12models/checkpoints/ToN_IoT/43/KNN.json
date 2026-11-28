@@ -1,0 +1,10 @@
+﻿{
+  "dataset": "ToN_IoT",
+  "model": "KNN",
+  "seed": 43,
+  "n_train": 7333,
+  "n_test": 1920,
+  "fit_seconds": 0.0004422000056365505,
+  "predict_seconds": 0.20167789999686647,
+  "mcc": 0.9701829396115239
+}

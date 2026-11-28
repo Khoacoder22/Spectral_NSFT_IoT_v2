@@ -1,0 +1,10 @@
+﻿{
+  "dataset": "5G_NIDD",
+  "model": "LDA",
+  "seed": 43,
+  "n_train": 6880,
+  "n_test": 1800,
+  "fit_seconds": 0.0242115000000922,
+  "predict_seconds": 0.0006147999956738204,
+  "mcc": 0.910506155292449
+}

@@ -1,0 +1,10 @@
+﻿{
+  "dataset": "BoT_IoT",
+  "model": "NuSVC",
+  "seed": 43,
+  "n_train": 7729,
+  "n_test": 2024,
+  "fit_seconds": 1.2075869000109378,
+  "predict_seconds": 0.4662034999928437,
+  "mcc": 0.9080874383099437
+}

@@ -1,0 +1,10 @@
+﻿{
+  "dataset": "CIC_IoT2023",
+  "model": "SGD",
+  "seed": 44,
+  "n_train": 7640,
+  "n_test": 2000,
+  "fit_seconds": 0.10060059999523219,
+  "predict_seconds": 0.000258100000792183,
+  "mcc": 0.8649005986460911
+}

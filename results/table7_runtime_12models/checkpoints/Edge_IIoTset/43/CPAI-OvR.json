@@ -1,0 +1,10 @@
+﻿{
+  "dataset": "Edge_IIoTset",
+  "model": "CPAI-OvR",
+  "seed": 43,
+  "n_train": 11440,
+  "n_test": 3000,
+  "fit_seconds": 10.676468799996655,
+  "predict_seconds": 0.47487099999852944,
+  "mcc": 0.8799026762929198
+}

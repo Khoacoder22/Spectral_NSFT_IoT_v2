@@ -1,0 +1,10 @@
+﻿{
+  "dataset": "CIC_IoT2023",
+  "model": "CPAI-OvR",
+  "seed": 44,
+  "n_train": 7640,
+  "n_test": 2000,
+  "fit_seconds": 3.832909800010384,
+  "predict_seconds": 0.2100145999866072,
+  "mcc": 0.9572255244060976
+}

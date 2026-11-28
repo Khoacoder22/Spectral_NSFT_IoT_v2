@@ -1,0 +1,10 @@
+﻿{
+  "dataset": "IoTID20",
+  "model": "CPAI-OvR",
+  "seed": 43,
+  "n_train": 2320,
+  "n_test": 600,
+  "fit_seconds": 0.22480090000317432,
+  "predict_seconds": 0.027978300000540912,
+  "mcc": 0.9575758110860186
+}

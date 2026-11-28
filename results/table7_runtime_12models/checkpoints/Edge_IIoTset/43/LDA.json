@@ -1,0 +1,10 @@
+﻿{
+  "dataset": "Edge_IIoTset",
+  "model": "LDA",
+  "seed": 43,
+  "n_train": 11440,
+  "n_test": 3000,
+  "fit_seconds": 0.017226099997060373,
+  "predict_seconds": 0.0005326000100467354,
+  "mcc": 0.5423932123157191
+}

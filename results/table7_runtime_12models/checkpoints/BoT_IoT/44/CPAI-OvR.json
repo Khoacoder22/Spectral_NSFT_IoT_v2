@@ -1,0 +1,10 @@
+﻿{
+  "dataset": "BoT_IoT",
+  "model": "CPAI-OvR",
+  "seed": 44,
+  "n_train": 7729,
+  "n_test": 2024,
+  "fit_seconds": 3.655143099997076,
+  "predict_seconds": 0.1460372000001371,
+  "mcc": 0.9969990039840023
+}

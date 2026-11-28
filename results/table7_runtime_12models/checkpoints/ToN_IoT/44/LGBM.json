@@ -1,0 +1,10 @@
+﻿{
+  "dataset": "ToN_IoT",
+  "model": "LGBM",
+  "seed": 44,
+  "n_train": 7333,
+  "n_test": 1920,
+  "fit_seconds": 0.435418800014304,
+  "predict_seconds": 0.04553689999738708,
+  "mcc": 0.9920941231356599
+}

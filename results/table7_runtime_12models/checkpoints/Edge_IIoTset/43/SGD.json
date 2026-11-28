@@ -1,0 +1,10 @@
+﻿{
+  "dataset": "Edge_IIoTset",
+  "model": "SGD",
+  "seed": 43,
+  "n_train": 11440,
+  "n_test": 3000,
+  "fit_seconds": 0.5187441000016406,
+  "predict_seconds": 0.00047169999743346125,
+  "mcc": 0.47375547495578624
+}
