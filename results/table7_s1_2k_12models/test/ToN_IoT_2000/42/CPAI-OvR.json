@@ -1,0 +1,16 @@
+﻿{
+  "dataset": "ToN_IoT_2000",
+  "seed": 42,
+  "model": "CPAI-OvR",
+  "scaler": "QuantileTransformer",
+  "poly": -1,
+  "params": "{\"gamma\": null, \"kernel\": \"laplacian\", \"ridge\": 1e-05}",
+  "n_train": 13836,
+  "n_eval": 3621,
+  "mcc": 0.9853507063963248,
+  "macro_f1": 98.58951826380269,
+  "accuracy": 98.75724937862469,
+  "fit_seconds": 16.975173100014217,
+  "predict_seconds": 0.6576169000181835,
+  "validation_mcc": 0.9646049491177925
+}

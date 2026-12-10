@@ -1,0 +1,16 @@
+﻿{
+  "dataset": "IoTID20_2000",
+  "seed": 42,
+  "model": "LGBM",
+  "scaler": "QuantileTransformer",
+  "poly": -1,
+  "params": "{\"n_estimators\": 100, \"random_state\": 42, \"verbosity\": -1}",
+  "n_train": 7680,
+  "n_eval": 2000,
+  "mcc": 0.9338448484341858,
+  "macro_f1": 94.72277744805683,
+  "accuracy": 94.69999999999999,
+  "fit_seconds": 1.0422258999897167,
+  "predict_seconds": 0.0360907000140287,
+  "validation_mcc": 0.8896266983830581
+}

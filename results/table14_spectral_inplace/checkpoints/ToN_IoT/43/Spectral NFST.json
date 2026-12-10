@@ -1,0 +1,10 @@
+﻿{
+  "dataset": "ToN_IoT",
+  "model": "Spectral NFST",
+  "seed": 43,
+  "n_train": 7236,
+  "n_test": 1920,
+  "fit_seconds": 346.74944519996643,
+  "predict_seconds": 0.17250580003019422,
+  "mcc": 0.5696648384654174
+}

@@ -1,0 +1,10 @@
+﻿{
+  "dataset": "Edge_IIoTset",
+  "model": "Spectral NFST",
+  "seed": 43,
+  "n_train": 11440,
+  "n_test": 3000,
+  "fit_seconds": 670.1840969999903,
+  "predict_seconds": 2.2051353999995627,
+  "mcc": 0.8146779604586574
+}

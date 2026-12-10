@@ -1,0 +1,10 @@
+﻿{
+  "dataset": "IoTID20",
+  "model": "Spectral NFST",
+  "seed": 43,
+  "n_train": 2320,
+  "n_test": 600,
+  "fit_seconds": 5.37969139998313,
+  "predict_seconds": 0.15471139998408034,
+  "mcc": 0.9677944155839219
+}

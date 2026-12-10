@@ -1,0 +1,10 @@
+﻿{
+  "dataset": "UNSW_NB15",
+  "model": "Spectral NFST",
+  "seed": 42,
+  "n_train": 5329,
+  "n_test": 1435,
+  "fit_seconds": 63.30638559994986,
+  "predict_seconds": 0.5129736000089906,
+  "mcc": 0.5406815304657413
+}

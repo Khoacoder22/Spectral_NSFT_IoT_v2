@@ -1,0 +1,115 @@
+﻿{
+  "cases": [
+    [
+      "5G_NIDD",
+      1000,
+      "MinMaxScaler",
+      -1,
+      "report"
+    ],
+    [
+      "BoT_IoT",
+      1000,
+      "MinMaxScaler",
+      -1,
+      "report"
+    ],
+    [
+      "CIC_IoT2023",
+      1000,
+      "MinMaxScaler",
+      -1,
+      "report"
+    ],
+    [
+      "Edge_IIoTset",
+      1000,
+      "QuantileTransformer",
+      -1,
+      "report"
+    ],
+    [
+      "IoTID20",
+      1000,
+      "MinMaxScaler",
+      0,
+      "transfer_from_IoTID20_2000"
+    ],
+    [
+      "N_BaIoT",
+      1000,
+      "MinMaxScaler",
+      -1,
+      "report"
+    ],
+    [
+      "ToN_IoT",
+      1000,
+      "MinMaxScaler",
+      -1,
+      "report"
+    ],
+    [
+      "UNSW_NB15",
+      1000,
+      "QuantileTransformer",
+      -1,
+      "existing_Table7_setting"
+    ],
+    [
+      "IoTID20",
+      2000,
+      "MinMaxScaler",
+      0,
+      "report"
+    ],
+    [
+      "ToN_IoT",
+      2000,
+      "MinMaxScaler",
+      -1,
+      "transfer_from_ToN_IoT_1000"
+    ]
+  ],
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "kernel": "laplacian",
+  "alpha": 0.1,
+  "ridge": 1e-05,
+  "threads": 1,
+  "validation_fit_cap": 800,
+  "runner": "d9877a450418485140bce385062c55dc7a8469e3ac2fa8b242071976cf405b31",
+  "code": {
+    "run_table7_2k_12models.py": "5ab07b3fbfe88ce825012085e6b684e7f2422654afdf7c00b722be771b2378a6",
+    "run_table7_s1_equal_tuning.py": "c3b16fad4c3dfb9c1053a04f952a4f6ad6bf5765ebcbc7a3187fb84afdd6de3a",
+    "run_s1_fair.py": "3e7ef6c5155e15102a43ee3ac86c5c11cec5707fc70c768485ef7a45d731c388",
+    "run_nnfst_paper.py": "41f393489ac38a24aa1a88cc49c7398f8ac88f1f9c0a896518327e7314e016f5",
+    "cpai/models.py": "bdfb8cbaebb9def58d49197cb673c00298eadea394423f7a94d5f3bcb5ca0ac2",
+    "cpai/kernels.py": "e909603e2fd75d8c651ee740bf558a3162be12f79d2cf0ce81a9d21fdffb43fc",
+    "cpai/gaussian_elim.py": "a0e269917a92d896b7e5a61fb13d2c504ff4042e1634d1301fafc55641a13043",
+    "cpai/preprocessing.py": "073a2d6e80fc7e222f850371b8b8ec3ad33b48a5b89718f6bbe15d74ff20f7ba",
+    "cpai/datasets.py": "44ec42016d0ac3856a288144ac7b1c9d4e827c7a99dd62fc42bd38f6aef51baa"
+  },
+  "data": {
+    "5G_NIDD_1000.csv": "ef473730a5e92ddfbb59baabc83f22233201a6daeec47e0dce55dc8b628b41da",
+    "BoT_IoT_1000.csv": "25c12e948e3f91178e232de8d220995f16f8034916cb6611bd56945849cae1b9",
+    "CIC_IoT2023_1000.csv": "a076ba254bd1bd38d8baa6d2ea0630fa505575b57a8b4981b6969bed43724824",
+    "edge_iiotset_1000.csv": "79fa264f65104b01642b6b708d9c5c91c0ba9ab638fb4a37fa1b5118a5373be6",
+    "iotid20_1000.csv": "073580fac61cf72d9411f790d33b1a30b206a8f686018626f4dec13d18c83869",
+    "N_BaIoT_1000.csv": "754b5d305b7af9d5cb61043a2bee5919c295bbf50e5f6e4596e4f2398247f8b6",
+    "ToN_IoT_1000.csv": "50db404679652c939b4a6e43e5de5117ddb31265b5ded76a8e2c88d6a5c1c7cd",
+    "UNSW_NB15_1000.csv": "0b506764e6ecd4297a7e4adae7a1734ef8a1d75085fbfe2d836ea6519aae0f44",
+    "iotid20_2000.csv": "01002ec1f87086201a1567876b94ef86c2a9044f50c330bc7b3acb5f17fd5625",
+    "ToN_IoT_2000.csv": "0df3db07bee1bfdd5c161946bb81110e1fd2d48bfd9e420d7b7f78ba15fb76ce"
+  },
+  "python": "3.10.1",
+  "versions": {
+    "numpy": "1.26.4",
+    "scipy": "1.15.3",
+    "scikit-learn": "1.0.2",
+    "pandas": "2.3.3"
+  }
+}

@@ -1,0 +1,16 @@
+﻿{
+  "dataset": "ToN_IoT_2000",
+  "seed": 43,
+  "model": "LGBM",
+  "scaler": "QuantileTransformer",
+  "poly": -1,
+  "params": "{\"n_estimators\": 100, \"random_state\": 42, \"verbosity\": -1}",
+  "n_train": 800,
+  "n_eval": 2897,
+  "mcc": 0.9788510231069536,
+  "macro_f1": 98.20614954889987,
+  "accuracy": 98.20503969623748,
+  "fit_seconds": 0.1719823999737855,
+  "predict_seconds": 0.07498420000774786,
+  "error": ""
+}

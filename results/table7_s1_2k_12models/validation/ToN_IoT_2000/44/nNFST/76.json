@@ -1,0 +1,16 @@
+﻿{
+  "dataset": "ToN_IoT_2000",
+  "seed": 44,
+  "model": "nNFST",
+  "scaler": "RobustScaler",
+  "poly": 0,
+  "params": "{\"gamma\": 0.001, \"kernel\": \"l05_exponential_kernel\", \"max_eigensize\": 0, \"r\": 10, \"relative_tol\": 1e-09}",
+  "n_train": 800,
+  "n_eval": 2897,
+  "mcc": 0.9397320164501171,
+  "macro_f1": 94.18376462193551,
+  "accuracy": 94.89126682775286,
+  "fit_seconds": 0.40057680002064444,
+  "predict_seconds": 0.5365710000041872,
+  "error": ""
+}

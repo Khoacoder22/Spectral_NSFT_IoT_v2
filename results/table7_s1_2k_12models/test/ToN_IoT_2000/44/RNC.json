@@ -1,0 +1,16 @@
+﻿{
+  "dataset": "ToN_IoT_2000",
+  "seed": 44,
+  "model": "RNC",
+  "scaler": "QuantileTransformer",
+  "poly": -1,
+  "params": "{\"outlier_label\": \"most_frequent\"}",
+  "n_train": 13836,
+  "n_eval": 3621,
+  "mcc": 0.905680612285914,
+  "macro_f1": 91.45840634224328,
+  "accuracy": 91.96354598177298,
+  "fit_seconds": 0.001052100007655099,
+  "predict_seconds": 0.7801294000237249,
+  "validation_mcc": 0.8362806575511672
+}

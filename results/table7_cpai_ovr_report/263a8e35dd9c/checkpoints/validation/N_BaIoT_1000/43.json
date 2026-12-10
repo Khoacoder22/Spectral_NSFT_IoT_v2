@@ -1,0 +1,19 @@
+﻿{
+  "model": "CPAI-OvR",
+  "dataset": "N_BaIoT_1000",
+  "seed": 43,
+  "phase": "validation",
+  "scaler": "MinMaxScaler",
+  "poly": -1,
+  "kernel": "laplacian",
+  "alpha": 0.1,
+  "ridge": 1e-05,
+  "config_source": "report",
+  "n_train": 800,
+  "n_eval": 1440,
+  "mcc": 0.9168905332743786,
+  "macro_f1": 92.17262281468224,
+  "accuracy": 92.43055555555556,
+  "fit_seconds": 0.023857700000007753,
+  "predict_seconds": 0.0314922999987175
+}

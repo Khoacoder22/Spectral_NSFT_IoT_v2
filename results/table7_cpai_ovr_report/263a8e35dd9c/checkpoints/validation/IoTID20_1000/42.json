@@ -1,0 +1,19 @@
+﻿{
+  "model": "CPAI-OvR",
+  "dataset": "IoTID20_1000",
+  "seed": 42,
+  "phase": "validation",
+  "scaler": "MinMaxScaler",
+  "poly": 0,
+  "kernel": "laplacian",
+  "alpha": 0.1,
+  "ridge": 1e-05,
+  "config_source": "transfer_from_IoTID20_2000",
+  "n_train": 800,
+  "n_eval": 480,
+  "mcc": 0.9472265751076274,
+  "macro_f1": 96.45905389717814,
+  "accuracy": 96.45833333333333,
+  "fit_seconds": 0.019113000000288594,
+  "predict_seconds": 0.007874900000388152
+}

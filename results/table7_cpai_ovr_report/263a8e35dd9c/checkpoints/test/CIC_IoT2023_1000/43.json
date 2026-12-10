@@ -1,0 +1,19 @@
+﻿{
+  "model": "CPAI-OvR",
+  "dataset": "CIC_IoT2023_1000",
+  "seed": 43,
+  "phase": "test",
+  "scaler": "MinMaxScaler",
+  "poly": -1,
+  "kernel": "laplacian",
+  "alpha": 0.1,
+  "ridge": 1e-05,
+  "config_source": "report",
+  "n_train": 7640,
+  "n_eval": 2000,
+  "mcc": 0.9429131408698604,
+  "macro_f1": 93.39886716734071,
+  "accuracy": 96.0,
+  "fit_seconds": 3.7487535000000207,
+  "predict_seconds": 0.21306010000080278
+}

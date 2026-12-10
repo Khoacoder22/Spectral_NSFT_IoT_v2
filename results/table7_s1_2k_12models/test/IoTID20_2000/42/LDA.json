@@ -1,0 +1,16 @@
+﻿{
+  "dataset": "IoTID20_2000",
+  "seed": 42,
+  "model": "LDA",
+  "scaler": "QuantileTransformer",
+  "poly": -1,
+  "params": "{\"solver\": \"svd\"}",
+  "n_train": 7680,
+  "n_eval": 2000,
+  "mcc": 0.7236749819315319,
+  "macro_f1": 78.09384386372301,
+  "accuracy": 77.7,
+  "fit_seconds": 0.028576000011526048,
+  "predict_seconds": 0.0003387999895494431,
+  "validation_mcc": 0.700138289997294
+}

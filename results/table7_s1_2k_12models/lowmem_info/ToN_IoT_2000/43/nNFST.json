@@ -1,0 +1,12 @@
+﻿{
+  "method": "disk_backed_v1",
+  "params": {
+    "gamma": 0.01,
+    "kernel": "l05_exponential_kernel",
+    "max_eigensize": 0,
+    "r": 20,
+    "relative_tol": 1e-09
+  },
+  "n_train": 13836,
+  "source": "d82362aeec64909295604e09e0f8a7aefdd7148caad834ae5ae0cfe598c6006e"
+}

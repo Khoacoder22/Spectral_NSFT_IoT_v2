@@ -1,0 +1,16 @@
+﻿{
+  "dataset": "IoTID20_2000",
+  "seed": 44,
+  "model": "KNN",
+  "scaler": "QuantileTransformer",
+  "poly": -1,
+  "params": "{\"n_neighbors\": 5}",
+  "n_train": 7680,
+  "n_eval": 2000,
+  "mcc": 0.8014489268701734,
+  "macro_f1": 84.07379276828057,
+  "accuracy": 84.0,
+  "fit_seconds": 0.001183400017907843,
+  "predict_seconds": 0.5032536000071559,
+  "validation_mcc": 0.7048721260975455
+}

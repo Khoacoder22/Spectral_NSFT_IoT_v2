@@ -1,0 +1,19 @@
+﻿{
+  "model": "CPAI-OvR",
+  "dataset": "ToN_IoT_2000",
+  "seed": 44,
+  "phase": "validation",
+  "scaler": "MinMaxScaler",
+  "poly": -1,
+  "kernel": "laplacian",
+  "alpha": 0.1,
+  "ridge": 1e-05,
+  "config_source": "transfer_from_ToN_IoT_1000",
+  "n_train": 800,
+  "n_eval": 2897,
+  "mcc": 0.9816722093626682,
+  "macro_f1": 98.47951250082556,
+  "accuracy": 98.44666896789782,
+  "fit_seconds": 0.015082200001415913,
+  "predict_seconds": 0.03015120000054594
+}

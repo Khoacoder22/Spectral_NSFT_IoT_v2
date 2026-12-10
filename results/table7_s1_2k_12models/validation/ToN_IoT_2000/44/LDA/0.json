@@ -1,0 +1,16 @@
+﻿{
+  "dataset": "ToN_IoT_2000",
+  "seed": 44,
+  "model": "LDA",
+  "scaler": "QuantileTransformer",
+  "poly": -1,
+  "params": "{\"solver\": \"svd\"}",
+  "n_train": 800,
+  "n_eval": 2897,
+  "mcc": 0.7993999692542063,
+  "macro_f1": 79.21630549921659,
+  "accuracy": 82.91335864687608,
+  "fit_seconds": 0.0013290999922901392,
+  "predict_seconds": 0.0002930999908130616,
+  "error": ""
+}

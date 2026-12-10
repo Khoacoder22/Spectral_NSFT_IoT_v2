@@ -1,0 +1,19 @@
+﻿{
+  "model": "CPAI-OvR",
+  "dataset": "Edge_IIoTset_1000",
+  "seed": 43,
+  "phase": "validation",
+  "scaler": "QuantileTransformer",
+  "poly": -1,
+  "kernel": "laplacian",
+  "alpha": 0.1,
+  "ridge": 1e-05,
+  "config_source": "report",
+  "n_train": 800,
+  "n_eval": 2400,
+  "mcc": 0.8347447856514109,
+  "macro_f1": 84.56555549362719,
+  "accuracy": 84.54166666666667,
+  "fit_seconds": 0.014867200001390302,
+  "predict_seconds": 0.025152099999104394
+}

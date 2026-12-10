@@ -1,0 +1,19 @@
+﻿{
+  "model": "CPAI-OvR",
+  "dataset": "UNSW_NB15_1000",
+  "seed": 42,
+  "phase": "validation",
+  "scaler": "QuantileTransformer",
+  "poly": -1,
+  "kernel": "laplacian",
+  "alpha": 0.1,
+  "ridge": 1e-05,
+  "config_source": "existing_Table7_setting",
+  "n_train": 800,
+  "n_eval": 1148,
+  "mcc": 0.4973693041072994,
+  "macro_f1": 56.43083878561814,
+  "accuracy": 56.62020905923345,
+  "fit_seconds": 0.01521119999961229,
+  "predict_seconds": 0.01191840000137745
+}

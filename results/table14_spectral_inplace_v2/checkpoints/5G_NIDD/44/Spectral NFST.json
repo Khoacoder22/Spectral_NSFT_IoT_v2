@@ -1,0 +1,10 @@
+﻿{
+  "dataset": "5G_NIDD",
+  "model": "Spectral NFST",
+  "seed": 44,
+  "n_train": 6880,
+  "n_test": 1800,
+  "fit_seconds": 151.64781969995238,
+  "predict_seconds": 0.8626660000300035,
+  "mcc": 0.9956301855873875
+}

@@ -417,6 +417,40 @@ class SpectralNFST:
         self.rank_tol = rank_tol
         self._gamma_used: float | None = None
 
+    def _spectral_kernel(self, X, Y=None):
+        gamma = self._gamma_used
+        if self.kernel.lower() != "l05_exponential_kernel":
+            return compute_kernel(X, Y, kernel=self.kernel, gamma=gamma)
+
+        X = np.asarray(X, dtype=np.float64)
+        symmetric = Y is None
+        Y = X if symmetric else np.asarray(Y, dtype=np.float64)
+        scale = 0.1 if gamma is None else float(gamma)
+        K = np.empty((len(X), len(Y)), dtype=np.float64)
+        block = 192
+
+        for i in range(0, len(X), block):
+            a = X[i:i + block]
+            for j in range(i if symmetric else 0, len(Y), block):
+                b = Y[j:j + block]
+                dist = np.zeros((len(a), len(b)), dtype=np.float64)
+                tmp = np.empty_like(dist)
+
+                for col in range(X.shape[1]):
+                    np.subtract(a[:, col, None], b[None, :, col], out=tmp)
+                    np.abs(tmp, out=tmp)
+                    np.sqrt(tmp, out=tmp)
+                    np.add(dist, tmp, out=dist)
+
+                np.multiply(dist, -scale, out=dist)
+                np.exp(dist, out=dist)
+                K[i:i + len(a), j:j + len(b)] = dist
+
+                if symmetric and i != j:
+                    K[j:j + len(b), i:i + len(a)] = dist.T
+
+        return K
+
     def _resolve_gamma(self, X: np.ndarray) -> float | None:
         if self.gamma == "heuristic":
             self._gamma_used = gamma_heuristic(X)
@@ -478,8 +512,7 @@ class SpectralNFST:
             self.Z_train_ = Z
             K = Z @ Z.T
         else:
-            print("🔥 SpectralNFST kernel:", self.kernel)
-            K = compute_kernel(X, kernel=self.kernel, gamma=gamma)
+            K = self._spectral_kernel(X)
 
         K = np.asarray((K + K.T) * 0.5, dtype=np.float64)
 
@@ -618,9 +651,7 @@ class SpectralNFST:
             Z_test = self.rff_sampler_.transform(X)
             similarities = self.Z_train_ @ Z_test.T  # Ma trận (N_train x N_test)
         else:
-            similarities = compute_kernel(
-                self.X_train_, X, kernel=self.kernel, gamma=self._gamma_used
-            )
+            similarities = self._spectral_kernel(self.X_train_, X)
         return np.asarray(similarities.T @ self.proj_, dtype=np.float64)
 
 

@@ -1,0 +1,10 @@
+﻿{
+  "dataset": "BoT_IoT",
+  "model": "Spectral NFST",
+  "seed": 42,
+  "n_train": 7729,
+  "n_test": 2024,
+  "fit_seconds": 135.99364270002116,
+  "predict_seconds": 0.060811799950897694,
+  "mcc": 0.6226509079329348
+}

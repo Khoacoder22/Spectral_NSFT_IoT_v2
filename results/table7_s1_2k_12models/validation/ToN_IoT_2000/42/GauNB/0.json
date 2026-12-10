@@ -1,0 +1,16 @@
+﻿{
+  "dataset": "ToN_IoT_2000",
+  "seed": 42,
+  "model": "GauNB",
+  "scaler": "QuantileTransformer",
+  "poly": -1,
+  "params": "{\"var_smoothing\": 1e-09}",
+  "n_train": 800,
+  "n_eval": 2897,
+  "mcc": 0.5401939729649317,
+  "macro_f1": 54.576233168709955,
+  "accuracy": 58.094580600621335,
+  "fit_seconds": 0.000542099995072931,
+  "predict_seconds": 0.0017638000135775656,
+  "error": ""
+}

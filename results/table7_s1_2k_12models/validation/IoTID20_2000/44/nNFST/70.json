@@ -1,0 +1,16 @@
+﻿{
+  "dataset": "IoTID20_2000",
+  "seed": 44,
+  "model": "nNFST",
+  "scaler": "RobustScaler",
+  "poly": -1,
+  "params": "{\"gamma\": 0.1, \"kernel\": \"l05_exponential_kernel\", \"max_eigensize\": 0, \"r\": 5, \"relative_tol\": 1e-09}",
+  "n_train": 800,
+  "n_eval": 1600,
+  "mcc": 0.6485135585162678,
+  "macro_f1": 71.79389696622913,
+  "accuracy": 70.875,
+  "fit_seconds": 0.5379787000128999,
+  "predict_seconds": 0.5305325999797788,
+  "error": ""
+}

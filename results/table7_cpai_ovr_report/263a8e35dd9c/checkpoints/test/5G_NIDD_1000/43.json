@@ -1,0 +1,19 @@
+﻿{
+  "model": "CPAI-OvR",
+  "dataset": "5G_NIDD_1000",
+  "seed": 43,
+  "phase": "test",
+  "scaler": "MinMaxScaler",
+  "poly": -1,
+  "kernel": "laplacian",
+  "alpha": 0.1,
+  "ridge": 1e-05,
+  "config_source": "report",
+  "n_train": 6880,
+  "n_eval": 1800,
+  "mcc": 0.9937593165372639,
+  "macro_f1": 99.44452151914346,
+  "accuracy": 99.44444444444444,
+  "fit_seconds": 3.111577899999247,
+  "predict_seconds": 0.1888134999990143
+}

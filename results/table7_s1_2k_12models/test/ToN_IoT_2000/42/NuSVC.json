@@ -1,0 +1,16 @@
+﻿{
+  "dataset": "ToN_IoT_2000",
+  "seed": 42,
+  "model": "NuSVC",
+  "scaler": "QuantileTransformer",
+  "poly": -1,
+  "params": "{\"kernel\": \"rbf\", \"nu\": 0.2, \"random_state\": 42}",
+  "n_train": 13836,
+  "n_eval": 3621,
+  "mcc": 0.8681723682179839,
+  "macro_f1": 87.65134304450011,
+  "accuracy": 88.8152444076222,
+  "fit_seconds": 5.251191599993035,
+  "predict_seconds": 2.5019969000131823,
+  "validation_mcc": 0.882349952472885
+}

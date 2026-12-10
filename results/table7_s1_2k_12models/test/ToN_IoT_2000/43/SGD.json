@@ -1,0 +1,16 @@
+﻿{
+  "dataset": "ToN_IoT_2000",
+  "seed": 43,
+  "model": "SGD",
+  "scaler": "QuantileTransformer",
+  "poly": -1,
+  "params": "{\"random_state\": 42}",
+  "n_train": 13836,
+  "n_eval": 3621,
+  "mcc": 0.8322357583234494,
+  "macro_f1": 79.5234139026745,
+  "accuracy": 85.6117094725214,
+  "fit_seconds": 0.5421765000210144,
+  "predict_seconds": 0.0009262999810744077,
+  "validation_mcc": 0.7196131348513521
+}

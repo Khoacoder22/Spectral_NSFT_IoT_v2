@@ -1,0 +1,16 @@
+﻿{
+  "dataset": "IoTID20_2000",
+  "seed": 43,
+  "model": "NC",
+  "scaler": "QuantileTransformer",
+  "poly": -1,
+  "params": "{\"metric\": \"euclidean\"}",
+  "n_train": 800,
+  "n_eval": 1600,
+  "mcc": 0.4613980297344871,
+  "macro_f1": 55.33940828729255,
+  "accuracy": 56.49999999999999,
+  "fit_seconds": 0.0002716000017244369,
+  "predict_seconds": 0.00028520001797005534,
+  "error": ""
+}

@@ -1,0 +1,19 @@
+﻿{
+  "dataset": "ToN_IoT",
+  "seed": 43,
+  "model": "Spectral NFST",
+  "scaler": "StandardScaler",
+  "poly": 0,
+  "kernel": "l05_exponential_kernel",
+  "gamma": 0.01,
+  "parameter": 3,
+  "s1_source": "table7_image_configs_recheck",
+  "origin": "remeasured",
+  "n_train": 7236,
+  "n_eval": 1920,
+  "fit_seconds": 178.17356869997457,
+  "predict_seconds": 0.846469700045418,
+  "mcc": 0.9872260522930848,
+  "accuracy": 98.90625,
+  "macro_f1": 98.7800175911934
+}

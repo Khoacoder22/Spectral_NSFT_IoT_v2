@@ -1,0 +1,8 @@
+﻿{
+  "method": "disk_backed_v1",
+  "params": {
+    "kernel": "rbf"
+  },
+  "n_train": 13836,
+  "source": "d82362aeec64909295604e09e0f8a7aefdd7148caad834ae5ae0cfe598c6006e"
+}

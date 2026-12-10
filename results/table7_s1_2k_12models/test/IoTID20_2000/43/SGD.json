@@ -1,0 +1,16 @@
+﻿{
+  "dataset": "IoTID20_2000",
+  "seed": 43,
+  "model": "SGD",
+  "scaler": "QuantileTransformer",
+  "poly": -1,
+  "params": "{\"random_state\": 42}",
+  "n_train": 7680,
+  "n_eval": 2000,
+  "mcc": 0.7146005282465807,
+  "macro_f1": 76.7014465915847,
+  "accuracy": 76.85,
+  "fit_seconds": 0.26193570002214983,
+  "predict_seconds": 0.000354900024831295,
+  "validation_mcc": 0.6777842267096466
+}

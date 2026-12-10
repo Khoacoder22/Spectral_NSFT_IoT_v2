@@ -1,0 +1,16 @@
+﻿{
+  "dataset": "IoTID20_2000",
+  "seed": 42,
+  "model": "NuSVC",
+  "scaler": "QuantileTransformer",
+  "poly": -1,
+  "params": "{\"kernel\": \"rbf\", \"nu\": 0.2, \"random_state\": 42}",
+  "n_train": 800,
+  "n_eval": 1600,
+  "mcc": 0.7053407507722723,
+  "macro_f1": 75.98037896308051,
+  "accuracy": 76.125,
+  "fit_seconds": 0.019550199998775497,
+  "predict_seconds": 0.03398310000193305,
+  "error": ""
+}

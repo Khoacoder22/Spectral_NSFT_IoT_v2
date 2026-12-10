@@ -1,0 +1,16 @@
+﻿{
+  "dataset": "IoTID20_2000",
+  "seed": 44,
+  "model": "RNC",
+  "scaler": "QuantileTransformer",
+  "poly": -1,
+  "params": "{\"outlier_label\": \"most_frequent\"}",
+  "n_train": 800,
+  "n_eval": 1600,
+  "mcc": 0.6060366954659627,
+  "macro_f1": 66.23251118553462,
+  "accuracy": 66.4375,
+  "fit_seconds": 0.00016340002184733748,
+  "predict_seconds": 0.01699679999728687,
+  "error": ""
+}

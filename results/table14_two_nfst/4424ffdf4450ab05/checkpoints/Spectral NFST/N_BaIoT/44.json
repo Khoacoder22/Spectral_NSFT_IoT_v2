@@ -1,0 +1,19 @@
+﻿{
+  "dataset": "N_BaIoT",
+  "seed": 44,
+  "model": "Spectral NFST",
+  "scaler": "QuantileTransformer",
+  "poly": -1,
+  "kernel": "l05_exponential_kernel",
+  "gamma": 0.001,
+  "parameter": 2,
+  "s1_source": "table7_image_configs_recheck",
+  "origin": "remeasured",
+  "n_train": 6880,
+  "n_eval": 1800,
+  "fit_seconds": 154.49690919998102,
+  "predict_seconds": 1.9991300000110641,
+  "mcc": 0.9912751263893581,
+  "accuracy": 99.22222222222223,
+  "macro_f1": 99.22495736731294
+}

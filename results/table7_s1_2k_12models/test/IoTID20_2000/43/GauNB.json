@@ -1,0 +1,16 @@
+﻿{
+  "dataset": "IoTID20_2000",
+  "seed": 43,
+  "model": "GauNB",
+  "scaler": "QuantileTransformer",
+  "poly": -1,
+  "params": "{\"var_smoothing\": 1e-09}",
+  "n_train": 7680,
+  "n_eval": 2000,
+  "mcc": 0.5364046684704824,
+  "macro_f1": 60.70577134475555,
+  "accuracy": 60.050000000000004,
+  "fit_seconds": 0.00387139999656938,
+  "predict_seconds": 0.004164700018009171,
+  "validation_mcc": 0.5604069853449087
+}
