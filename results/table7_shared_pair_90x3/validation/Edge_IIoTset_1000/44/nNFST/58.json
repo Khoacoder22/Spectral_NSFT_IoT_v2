@@ -1,0 +1,15 @@
+﻿{
+  "dataset": "Edge_IIoTset_1000",
+  "seed": 44,
+  "model": "nNFST",
+  "scaler": "StandardScaler",
+  "poly": -1,
+  "params": "{\"gamma\": 0.005, \"kernel\": \"l05_exponential_kernel\", \"max_eigensize\": 0, \"r\": 20, \"relative_tol\": 1e-09}",
+  "n_train": 3200,
+  "n_eval": 1540,
+  "mcc": 0.7081198196712002,
+  "macro_f1": 71.901704152615,
+  "accuracy": 72.53246753246754,
+  "fit_seconds": 14.852998600006686,
+  "predict_seconds": 1.2005070000013802
+}

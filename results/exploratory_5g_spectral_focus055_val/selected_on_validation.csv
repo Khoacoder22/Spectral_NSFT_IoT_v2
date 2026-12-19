@@ -1,0 +1,2 @@
+﻿rank,index,dataset,model,scaler,poly,kernel,mode,gamma,Q,val_mcc_mean,val_mcc_sd,total_errors,val_f1_mean,val_acc_mean,mcc_42,mcc_43,mcc_44,errors_42,errors_43,errors_44,delta_reference,delta_history,fewer_errors,better_seeds
+1,19,5G_NIDD_1000,Spectral NFST,StandardScaler,-1,l05_exponential_kernel,original,0.053,2,0.9939246943871304,1.285226498596447e-05,15,99.4595534856664,99.45887445887446,0.9939159541533513,0.9939186776397007,0.993939451368339,5,5,5,0.0004054273679537923,0.0004054273679537923,1,1

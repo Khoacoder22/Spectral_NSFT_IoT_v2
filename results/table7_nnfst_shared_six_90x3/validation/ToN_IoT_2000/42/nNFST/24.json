@@ -1,0 +1,15 @@
+﻿{
+  "dataset": "ToN_IoT_2000",
+  "seed": 42,
+  "model": "nNFST",
+  "scaler": "QuantileTransformer",
+  "poly": 0,
+  "params": "{\"gamma\": 0.01, \"kernel\": \"l05_exponential_kernel\", \"max_eigensize\": 0, \"r\": 30, \"relative_tol\": 1e-09}",
+  "n_train": 800,
+  "n_eval": 1860,
+  "mcc": 0.9601415531565026,
+  "macro_f1": 96.61654375048828,
+  "accuracy": 96.61290322580646,
+  "fit_seconds": 0.3951853000035044,
+  "predict_seconds": 0.3339189999969676
+}

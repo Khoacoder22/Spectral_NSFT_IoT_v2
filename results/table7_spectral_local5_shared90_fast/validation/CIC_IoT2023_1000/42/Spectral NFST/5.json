@@ -1,0 +1,16 @@
+﻿{
+  "dataset": "CIC_IoT2023_1000",
+  "seed": 42,
+  "model": "Spectral NFST",
+  "scaler": "QuantileTransformer",
+  "poly": -1,
+  "params": "{\"gamma\": 0.098, \"kernel\": \"l05_exponential_kernel\", \"n_components\": 4}",
+  "index": 5,
+  "n_train": 800,
+  "n_eval": 1026,
+  "mcc": 0.872093366614495,
+  "macro_f1": 85.20041832181744,
+  "accuracy": 91.03313840155946,
+  "fit_seconds": 0.2527857000095537,
+  "predict_seconds": 0.05714330000046175
+}

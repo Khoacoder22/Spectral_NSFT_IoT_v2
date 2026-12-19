@@ -1,0 +1,2 @@
+﻿dataset,model,n_seeds,mcc_mean,mcc_sample_std,macro_f1_mean,macro_f1_sample_std,accuracy_mean,accuracy_sample_std,fit_seconds_mean,fit_seconds_sample_std,predict_seconds_mean,predict_seconds_sample_std
+IoTID20_2000,Spectral NFST,3,0.8688061745766535,0.007677771947281249,89.53511446458786,0.5966587058872439,89.48333333333333,0.6027713773341723,224.65844240000783,0.5596391106609024,1.7041898666745208,0.011937606220570041

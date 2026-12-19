@@ -1,0 +1,17 @@
+﻿{
+  "dataset": "UNSW_NB15_1000",
+  "seed": 44,
+  "model": "Spectral NFST",
+  "scaler": "QuantileTransformer",
+  "poly": 0,
+  "params": "{\"gamma\": 0.072, \"kernel\": \"l05_exponential_kernel\", \"n_components\": 3}",
+  "validation_mcc": 0.5061857243445675,
+  "n_train": 5329,
+  "n_eval": 1435,
+  "mcc": 0.5087249781727685,
+  "macro_f1": 59.50258916509243,
+  "accuracy": 57.56097560975609,
+  "fit_seconds": 8.31986920000054,
+  "predict_seconds": 0.5161368999979459,
+  "solver": "Cholesky-Householder-eigh"
+}

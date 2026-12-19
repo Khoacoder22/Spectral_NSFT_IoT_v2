@@ -1,0 +1,62 @@
+﻿[
+  {
+    "dataset": "5G_NIDD_1000",
+    "model": "Spectral NFST",
+    "scaler": "StandardScaler",
+    "poly": -1,
+    "gamma": 0.06,
+    "size": 2,
+    "parameter": "Q",
+    "params": "{\"gamma\": 0.06, \"kernel\": \"l05_exponential_kernel\", \"n_components\": 2}",
+    "mean_val_mcc": 0.9931155896998684,
+    "sd_val_mcc": 0.0007134962727894318,
+    "val_42": 0.9926996720494902,
+    "val_43": 0.9927076456817759,
+    "val_44": 0.993939451368339
+  },
+  {
+    "dataset": "5G_NIDD_1000",
+    "model": "nNFST",
+    "scaler": "StandardScaler",
+    "poly": -1,
+    "gamma": 0.000425,
+    "size": 10,
+    "parameter": "r",
+    "params": "{\"gamma\": 0.000425, \"kernel\": \"l05_exponential_kernel\", \"max_eigensize\": 0, \"r\": 10, \"relative_tol\": 1e-09}",
+    "mean_val_mcc": 0.9914820871801091,
+    "sd_val_mcc": 0.0021123278820072188,
+    "val_42": 0.9902631545954933,
+    "val_43": 0.9902619137273507,
+    "val_44": 0.9939211932174834
+  },
+  {
+    "dataset": "Edge_IIoTset_1000",
+    "model": "Spectral NFST",
+    "scaler": "QuantileTransformer",
+    "poly": -1,
+    "gamma": 0.0015,
+    "size": 5,
+    "parameter": "Q",
+    "params": "{\"gamma\": 0.0015, \"kernel\": \"l05_exponential_kernel\", \"n_components\": 5}",
+    "mean_val_mcc": 0.8578310166281721,
+    "sd_val_mcc": 0.014196563636151838,
+    "val_42": 0.8427716183008691,
+    "val_43": 0.859752390677315,
+    "val_44": 0.8709690409063321
+  },
+  {
+    "dataset": "Edge_IIoTset_1000",
+    "model": "nNFST",
+    "scaler": "QuantileTransformer",
+    "poly": -1,
+    "gamma": 0.03,
+    "size": 20,
+    "parameter": "r",
+    "params": "{\"gamma\": 0.03, \"kernel\": \"l05_exponential_kernel\", \"max_eigensize\": 0, \"r\": 20, \"relative_tol\": 1e-09}",
+    "mean_val_mcc": 0.8340999992968454,
+    "sd_val_mcc": 0.027489537479081356,
+    "val_42": 0.8164708639593832,
+    "val_43": 0.8657746820408315,
+    "val_44": 0.8200544518903217
+  }
+]

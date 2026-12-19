@@ -1,0 +1,15 @@
+﻿{
+  "dataset": "N_BaIoT_1000",
+  "seed": 43,
+  "model": "nNFST",
+  "scaler": "QuantileTransformer",
+  "poly": 0,
+  "params": "{\"gamma\": 0.001, \"kernel\": \"l05_exponential_kernel\", \"max_eigensize\": 0, \"r\": 15, \"relative_tol\": 1e-09}",
+  "n_train": 800,
+  "n_eval": 924,
+  "mcc": 0.9927010281883504,
+  "macro_f1": 99.35317140826115,
+  "accuracy": 99.35064935064936,
+  "fit_seconds": 1.0899667999983649,
+  "predict_seconds": 0.7229625999971176
+}

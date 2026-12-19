@@ -1,0 +1,17 @@
+﻿{
+  "dataset": "BoT_IoT_1000",
+  "seed": 44,
+  "model": "Spectral NFST",
+  "scaler": "QuantileTransformer",
+  "poly": -1,
+  "params": "{\"gamma\": 0.0122, \"kernel\": \"l05_exponential_kernel\", \"n_components\": 2}",
+  "validation_mcc": 0.9778589482642088,
+  "n_train": 7729,
+  "n_eval": 2024,
+  "mcc": 0.9987988649329028,
+  "macro_f1": 99.87531016596218,
+  "accuracy": 99.90118577075098,
+  "fit_seconds": 5.628317299997434,
+  "predict_seconds": 0.5692424000008032,
+  "solver": "Cholesky-QR"
+}

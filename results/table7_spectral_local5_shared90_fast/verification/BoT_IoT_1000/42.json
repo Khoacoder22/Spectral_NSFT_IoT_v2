@@ -1,0 +1,12 @@
+﻿{
+  "dataset": "BoT_IoT_1000",
+  "seed": 42,
+  "model": "Spectral NFST",
+  "scaler": "QuantileTransformer",
+  "poly": -1,
+  "params": "{\"gamma\": 0.0122, \"kernel\": \"l05_exponential_kernel\", \"n_components\": 2}",
+  "fast_ok": true,
+  "solver": "Cholesky-QR",
+  "differing_labels": 0,
+  "max_distance_diff": 5.988265439071938e-14
+}

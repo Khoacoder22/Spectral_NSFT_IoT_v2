@@ -1,0 +1,5 @@
+﻿dataset,model,scaler,poly,gamma,size,parameter,params,mean_val_mcc,sd_val_mcc,val_42,val_43,val_44
+5G_NIDD_1000,Spectral NFST,StandardScaler,-1,0.06,2,Q,"{""gamma"": 0.06, ""kernel"": ""l05_exponential_kernel"", ""n_components"": 2}",0.9931155896998684,0.0007134962727894318,0.9926996720494902,0.9927076456817759,0.993939451368339
+5G_NIDD_1000,nNFST,StandardScaler,-1,0.000425,10,r,"{""gamma"": 0.000425, ""kernel"": ""l05_exponential_kernel"", ""max_eigensize"": 0, ""r"": 10, ""relative_tol"": 1e-09}",0.9914820871801091,0.0021123278820072188,0.9902631545954933,0.9902619137273507,0.9939211932174834
+Edge_IIoTset_1000,Spectral NFST,QuantileTransformer,-1,0.0015,5,Q,"{""gamma"": 0.0015, ""kernel"": ""l05_exponential_kernel"", ""n_components"": 5}",0.8578310166281721,0.014196563636151838,0.8427716183008691,0.859752390677315,0.8709690409063321
+Edge_IIoTset_1000,nNFST,QuantileTransformer,-1,0.03,20,r,"{""gamma"": 0.03, ""kernel"": ""l05_exponential_kernel"", ""max_eigensize"": 0, ""r"": 20, ""relative_tol"": 1e-09}",0.8340999992968454,0.027489537479081356,0.8164708639593832,0.8657746820408315,0.8200544518903217

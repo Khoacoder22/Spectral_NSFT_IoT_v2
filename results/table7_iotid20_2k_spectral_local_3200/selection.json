@@ -1,0 +1,47 @@
+﻿[
+  {
+    "dataset": "IoTID20_2000",
+    "seed": 42,
+    "model": "Spectral NFST",
+    "scaler": "QuantileTransformer",
+    "poly": -1,
+    "params": "{\"gamma\": 0.001, \"kernel\": \"l05_exponential_kernel\", \"n_components\": 5}",
+    "n_train": 3200,
+    "n_eval": 1600,
+    "mcc": 0.9082423316025511,
+    "macro_f1": 92.67141087777539,
+    "accuracy": 92.625,
+    "fit_seconds": 14.65058049999061,
+    "predict_seconds": 0.5755774999852292
+  },
+  {
+    "dataset": "IoTID20_2000",
+    "seed": 43,
+    "model": "Spectral NFST",
+    "scaler": "QuantileTransformer",
+    "poly": -1,
+    "params": "{\"gamma\": 0.00075, \"kernel\": \"l05_exponential_kernel\", \"n_components\": 4}",
+    "n_train": 3200,
+    "n_eval": 1600,
+    "mcc": 0.891171706592072,
+    "macro_f1": 91.2805916742774,
+    "accuracy": 91.25,
+    "fit_seconds": 14.82953109999653,
+    "predict_seconds": 0.5652623999922071
+  },
+  {
+    "dataset": "IoTID20_2000",
+    "seed": 44,
+    "model": "Spectral NFST",
+    "scaler": "QuantileTransformer",
+    "poly": -1,
+    "params": "{\"gamma\": 0.0015, \"kernel\": \"l05_exponential_kernel\", \"n_components\": 4}",
+    "n_train": 3200,
+    "n_eval": 1600,
+    "mcc": 0.9203956449636596,
+    "macro_f1": 93.65837529427384,
+    "accuracy": 93.625,
+    "fit_seconds": 14.692611499980558,
+    "predict_seconds": 0.5665402000013273
+  }
+]

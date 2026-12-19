@@ -1,0 +1,15 @@
+﻿{
+  "dataset": "Edge_IIoTset_1000",
+  "seed": 43,
+  "model": "Spectral NFST",
+  "scaler": "QuantileTransformer",
+  "poly": -1,
+  "params": "{\"gamma\": 0.001425, \"kernel\": \"l05_exponential_kernel\", \"n_components\": 4}",
+  "n_train": 3200,
+  "n_eval": 1540,
+  "mcc": 0.8299697914792241,
+  "macro_f1": 83.52827794303603,
+  "accuracy": 84.02597402597402,
+  "fit_seconds": 13.77251690000412,
+  "predict_seconds": 0.30955000000540167
+}

@@ -1,0 +1,15 @@
+﻿{
+  "dataset": "5G_NIDD_1000",
+  "seed": 42,
+  "model": "Spectral NFST",
+  "scaler": "StandardScaler",
+  "poly": -1,
+  "params": "{\"gamma\": 0.01, \"kernel\": \"l05_exponential_kernel\", \"n_components\": 2}",
+  "n_train": 3200,
+  "n_eval": 924,
+  "mcc": 0.9902632571025756,
+  "macro_f1": 99.13650713899484,
+  "accuracy": 99.13419913419914,
+  "fit_seconds": 14.311318799998844,
+  "predict_seconds": 0.21430880000116304
+}

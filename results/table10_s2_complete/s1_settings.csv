@@ -1,0 +1,25 @@
+﻿dataset,model,seeds,scaler,poly,params,source
+BoT_IoT_1000,KNFST,"42,43,44",QuantileTransformer,-1,"{""kernel"": ""rbf""}",table7_s1_report_defaults_10models/test_runs.csv
+BoT_IoT_1000,nNFST,"42,43,44",QuantileTransformer,-1,"{""gamma"": 0.01, ""kernel"": ""l05_exponential_kernel"", ""max_eigensize"": 0, ""r"": 30, ""relative_tol"": 1e-09}",table7_nnfst_shared_six_90x3/test_runs.csv
+BoT_IoT_1000,Spectral NFST,"42,43,44",QuantileTransformer,-1,"{""gamma"": 0.0122, ""kernel"": ""l05_exponential_kernel"", ""n_components"": 2}",table7_spectral_local5_shared90_fast/test_runs.csv
+IoTID20_2000,KNFST,"42,43,44",QuantileTransformer,-1,"{""kernel"": ""rbf""}",table7_s1_2k_12models/test_runs.csv
+IoTID20_2000,nNFST,"42,43,44",StandardScaler,-1,"{""gamma"": 0.01, ""kernel"": ""l05_exponential_kernel"", ""max_eigensize"": 0, ""r"": 30, ""relative_tol"": 1e-09}",table7_nnfst_shared_six_90x3/test_runs.csv
+IoTID20_2000,Spectral NFST,"42,43,44",QuantileTransformer,-1,"{""gamma"": 0.0007, ""kernel"": ""l05_exponential_kernel"", ""n_components"": 3}",table7_spectral_local5_shared90_fast/test_runs.csv
+ToN_IoT_2000,KNFST,"42,43,44",QuantileTransformer,-1,"{""kernel"": ""rbf""}",table7_s1_2k_12models/test_runs.csv
+ToN_IoT_2000,nNFST,"42,43,44",StandardScaler,0,"{""gamma"": 0.01, ""kernel"": ""l05_exponential_kernel"", ""max_eigensize"": 0, ""r"": 15, ""relative_tol"": 1e-09}",table7_nnfst_shared_six_90x3/test_runs.csv
+ToN_IoT_2000,Spectral NFST,"42,43,44",QuantileTransformer,-1,"{""gamma"": 0.00124, ""kernel"": ""l05_exponential_kernel"", ""n_components"": 2}",table7_spectral_local5_shared90_fast/test_runs.csv
+N_BaIoT_1000,KNFST,"42,43,44",QuantileTransformer,-1,"{""kernel"": ""rbf""}",table7_s1_report_defaults_10models/test_runs.csv
+N_BaIoT_1000,nNFST,"42,43,44",QuantileTransformer,0,"{""gamma"": 0.001, ""kernel"": ""l05_exponential_kernel"", ""max_eigensize"": 0, ""r"": 15, ""relative_tol"": 1e-09}",table7_nnfst_shared_six_90x3/test_runs.csv
+N_BaIoT_1000,Spectral NFST,"42,43,44",QuantileTransformer,-1,"{""gamma"": 0.001, ""kernel"": ""l05_exponential_kernel"", ""n_components"": 2}",table7_image_configs_recheck/test_runs.csv
+CIC_IoT2023_1000,KNFST,"42,43,44",QuantileTransformer,-1,"{""kernel"": ""rbf""}",table7_s1_report_defaults_10models/test_runs.csv
+CIC_IoT2023_1000,nNFST,"42,43,44",QuantileTransformer,-1,"{""gamma"": 0.01, ""kernel"": ""l05_exponential_kernel"", ""max_eigensize"": 0, ""r"": 30, ""relative_tol"": 1e-09}",table7_nnfst_shared_six_90x3/test_runs.csv
+CIC_IoT2023_1000,Spectral NFST,"42,43,44",QuantileTransformer,-1,"{""gamma"": 0.072, ""kernel"": ""l05_exponential_kernel"", ""n_components"": 3}",table7_spectral_local5_shared90_fast/test_runs.csv
+Edge_IIoTset_1000,KNFST,"42,43,44",QuantileTransformer,-1,"{""kernel"": ""rbf""}",table7_s1_report_defaults_10models/test_runs.csv
+Edge_IIoTset_1000,nNFST,"42,43,44",QuantileTransformer,-1,"{""gamma"": 0.03, ""kernel"": ""l05_exponential_kernel"", ""max_eigensize"": 0, ""r"": 20, ""relative_tol"": 1e-09}",table7_shared_pair_90x3/test_runs.csv
+Edge_IIoTset_1000,Spectral NFST,"42,43,44",QuantileTransformer,-1,"{""gamma"": 0.0015, ""kernel"": ""l05_exponential_kernel"", ""n_components"": 5}",table7_shared_pair_90x3/test_runs.csv
+5G_NIDD_1000,KNFST,"42,43,44",QuantileTransformer,-1,"{""kernel"": ""rbf""}",table7_s1_report_defaults_10models/test_runs.csv
+5G_NIDD_1000,nNFST,"42,43,44",StandardScaler,-1,"{""gamma"": 0.000425, ""kernel"": ""l05_exponential_kernel"", ""max_eigensize"": 0, ""r"": 10, ""relative_tol"": 1e-09}",table7_shared_pair_90x3/test_runs.csv
+5G_NIDD_1000,Spectral NFST,"42,43,44",StandardScaler,-1,"{""gamma"": 0.053, ""kernel"": ""l05_exponential_kernel"", ""n_components"": 2}",exploratory_5g_spectral_focus055_test/test_runs.csv
+UNSW_NB15_1000,KNFST,"42,43,44",QuantileTransformer,-1,"{""kernel"": ""rbf""}",table7_s1_report_defaults_10models/test_runs.csv
+UNSW_NB15_1000,nNFST,"42,43,44",QuantileTransformer,-1,"{""gamma"": 0.01, ""kernel"": ""l05_exponential_kernel"", ""max_eigensize"": 0, ""r"": 10, ""relative_tol"": 1e-09}",table7_nnfst_shared_six_90x3/test_runs.csv
+UNSW_NB15_1000,Spectral NFST,"42,43,44",QuantileTransformer,0,"{""gamma"": 0.072, ""kernel"": ""l05_exponential_kernel"", ""n_components"": 3}",table7_spectral_local5_shared90_fast/test_runs.csv

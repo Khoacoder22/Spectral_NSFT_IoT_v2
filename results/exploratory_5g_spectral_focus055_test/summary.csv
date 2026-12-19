@@ -1,0 +1,2 @@
+﻿dataset,model,n_seeds,mcc_mean,mcc_sample_std,macro_f1_mean,macro_f1_sample_std,accuracy_mean,accuracy_sample_std,fit_seconds_mean,fit_seconds_sample_std,predict_seconds_mean,predict_seconds_sample_std
+5G_NIDD_1000,Spectral NFST,3,0.9954202381559554,0.0009546315573282329,99.59267629941945,0.08503002765104428,99.5925925925926,0.08486251286955346,293.7019569666639,120.8866089312929,2.2449931999993473,1.1472424447699912

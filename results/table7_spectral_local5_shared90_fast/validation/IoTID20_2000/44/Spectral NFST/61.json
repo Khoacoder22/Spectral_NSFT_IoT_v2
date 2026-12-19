@@ -1,0 +1,16 @@
+﻿{
+  "dataset": "IoTID20_2000",
+  "seed": 44,
+  "model": "Spectral NFST",
+  "scaler": "QuantileTransformer",
+  "poly": -1,
+  "params": "{\"gamma\": 0.0012, \"kernel\": \"l05_exponential_kernel\", \"n_components\": 4}",
+  "index": 61,
+  "n_train": 800,
+  "n_eval": 1019,
+  "mcc": 0.8225470150162506,
+  "macro_f1": 85.7629474690909,
+  "accuracy": 85.7703631010795,
+  "fit_seconds": 0.2572440999938408,
+  "predict_seconds": 0.09220820000336971
+}

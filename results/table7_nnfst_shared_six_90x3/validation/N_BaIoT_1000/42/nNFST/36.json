@@ -1,0 +1,15 @@
+﻿{
+  "dataset": "N_BaIoT_1000",
+  "seed": 42,
+  "model": "nNFST",
+  "scaler": "StandardScaler",
+  "poly": -1,
+  "params": "{\"gamma\": 0.01, \"kernel\": \"l05_exponential_kernel\", \"max_eigensize\": 0, \"r\": 10, \"relative_tol\": 1e-09}",
+  "n_train": 800,
+  "n_eval": 924,
+  "mcc": 0.9591687191113416,
+  "macro_f1": 96.31081166886666,
+  "accuracy": 96.32034632034632,
+  "fit_seconds": 1.0798605999989377,
+  "predict_seconds": 0.7299622999998974
+}

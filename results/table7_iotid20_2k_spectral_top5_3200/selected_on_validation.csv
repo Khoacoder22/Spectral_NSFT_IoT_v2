@@ -1,0 +1,4 @@
+﻿dataset,seed,model,scaler,poly,params,n_train,n_eval,mcc,macro_f1,accuracy,fit_seconds,predict_seconds
+IoTID20_2000,42,Spectral NFST,QuantileTransformer,-1,"{""gamma"": 0.001, ""kernel"": ""l05_exponential_kernel"", ""n_components"": 3}",3200,1600,0.9091190422984494,92.72691009258199,92.6875,39.028358800002025,1.9347011999925599
+IoTID20_2000,43,Spectral NFST,StandardScaler,0,"{""gamma"": 0.01, ""kernel"": ""l05_exponential_kernel"", ""n_components"": 3}",3200,1600,0.7327683247954525,78.6109623630321,78.5625,38.46019329999399,1.8916164000111166
+IoTID20_2000,44,Spectral NFST,StandardScaler,0,"{""gamma"": 0.003, ""kernel"": ""l05_exponential_kernel"", ""n_components"": 2}",3200,1600,0.912231133059591,92.9741237139801,92.9375,33.91803169999912,1.9755329000036

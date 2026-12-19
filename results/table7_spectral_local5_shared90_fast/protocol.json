@@ -1,0 +1,2459 @@
+﻿{
+  "runner": "2e0e415d4e1a95b0418ec8545b738819604ad3d055222ef5b1d57f01a0467554",
+  "reference": "5e50800e864658d97ea3edee938174afbb39853b0067f856521690f1ccdd528d",
+  "versions": {
+    "numpy": "1.26.4",
+    "scipy": "1.15.3",
+    "sklearn": "1.0.2"
+  },
+  "sources": {
+    "cpai/models.py": "bdfb8cbaebb9def58d49197cb673c00298eadea394423f7a94d5f3bcb5ca0ac2",
+    "cpai/datasets.py": "44ec42016d0ac3856a288144ac7b1c9d4e827c7a99dd62fc42bd38f6aef51baa",
+    "cpai/kernels.py": "e909603e2fd75d8c651ee740bf558a3162be12f79d2cf0ce81a9d21fdffb43fc",
+    "cpai/gaussian_elim.py": "a0e269917a92d896b7e5a61fb13d2c504ff4042e1634d1301fafc55641a13043",
+    "cpai/preprocessing.py": "073a2d6e80fc7e222f850371b8b8ec3ad33b48a5b89718f6bbe15d74ff20f7ba",
+    "run_s1_fair.py": "3e7ef6c5155e15102a43ee3ac86c5c11cec5707fc70c768485ef7a45d731c388",
+    "run_nnfst_paper.py": "41f393489ac38a24aa1a88cc49c7398f8ac88f1f9c0a896518327e7314e016f5",
+    "run_table7_s1_equal_tuning.py": "c3b16fad4c3dfb9c1053a04f952a4f6ad6bf5765ebcbc7a3187fb84afdd6de3a",
+    "run_table7_spectral_fullgrid.py": "eec33863d2fe13e87548b9a207a57326e4017f2bc2fe46f3dfa615ca4e470a4d",
+    "run_table7_2k_12models.py": "8beffa67fe81079d2318d7181a7f4dd3abc2214ce3910bad2be2fbb85f9d70e3"
+  },
+  "data": {
+    "BoT_IoT_1000.csv": "25c12e948e3f91178e232de8d220995f16f8034916cb6611bd56945849cae1b9",
+    "iotid20_2000.csv": "01002ec1f87086201a1567876b94ef86c2a9044f50c330bc7b3acb5f17fd5625",
+    "CIC_IoT2023_1000.csv": "a076ba254bd1bd38d8baa6d2ea0630fa505575b57a8b4981b6969bed43724824",
+    "UNSW_NB15_1000.csv": "0b506764e6ecd4297a7e4adae7a1734ef8a1d75085fbfe2d836ea6519aae0f44",
+    "ToN_IoT_2000.csv": "0df3db07bee1bfdd5c161946bb81110e1fd2d48bfd9e420d7b7f78ba15fb76ce"
+  },
+  "splits": {
+    "BoT_IoT_1000": {
+      "42": [
+        "37a3224b73aee3021f9d514c57eba2fa69b1d175bc93c3539140cacd8dbd9c5d",
+        "4268275a9c7038f3319e397b0172513c52d2371b2b0850995d4af8117e916151",
+        "733f43631fbeee63317975f75ebe0897c50eae2359910fd3f29f77124486d0c8",
+        "39f12e3a6ca16b1bc5ab527df5ebf52a047478652ec8eef15f772ff1b6604e0a"
+      ],
+      "43": [
+        "bcddeca2d629a5dccb0a83a7a3c1f8c5c49cfc7ee5bbc76e9dce761554a55c63",
+        "dab7b85f6372b7443aa32fc3cb67d5baa6ccc6bcf2399e83f878c0b3ba5c6a06",
+        "c139e2ec6a59f37dc79631732bd263b3d22c268f2e9c7e71f15445efee4b5abc",
+        "489f0a88c5a88a03d069cd4ec5d8e9b0d23ea86f6f81fbad9b2e10aca10ee66d"
+      ],
+      "44": [
+        "6213abc297bc515a07c0e9fc844e461ad4987c9850cfd02a7297f99a65105120",
+        "63a2110247fc545bdb35952f5e8a6b820dd1cc94539fa48bc273c717162d3c66",
+        "b7eed3c9da638958daa23ee1de597ce205f09ad7f45dd5026cf2a6da32c8b307",
+        "caebe59692c199777e8b85d0748df1c85ff7055cacd4821fcde787492da61b2b"
+      ]
+    },
+    "IoTID20_2000": {
+      "42": [
+        "dcac138b6f55b27d67a2cfb035f84a4423d751380b5349bed7afc7a39ac11117",
+        "33fb917a17245680b33e40cb7115618f463f57d8e0e169f9f96f6fa738955734",
+        "3956ac71803b7b6673068604cb826c6a63dfdca6b5ad6d68c7eda556bad9afd0",
+        "a9d2a7a916383d9f3b7643c63384a015a9d90f518b1dfc6be620a6f98b29445e"
+      ],
+      "43": [
+        "ad0df9f4621afd74891bf925c8dc91d2740f27e9fadec4c186b39ffd7856f7e4",
+        "c74ba1c3f473642b41b960caeaf72cfd726f0e064a7cb8b907700f4c597a3c83",
+        "33c8a9746aec80c93ab15a11cf4b5fc8965a933c98d533d1375ae2300069bef7",
+        "b7f69db9881d8a65a3f9e4cf94c132f36931716e8e2bef8a78e5158f53ea9bff"
+      ],
+      "44": [
+        "6e5a8726c4b7c64c7c269694914ff12e72c11491a004630a3764dd83aecc0a81",
+        "0a954a895f7276a51cc5f56977d638b377094c1b1ed5e04d8b3b83d13c1136ef",
+        "8c283e02f4911480ba0ebcba5916a7a3718c3ed707d01a25742bc7b0f6b6f7d5",
+        "21408ec2776d64f1a64ff8cdb213263f2aef69232e3660bbcdca776dbf098efe"
+      ]
+    },
+    "CIC_IoT2023_1000": {
+      "42": [
+        "03e1022ad1c0d2209b8304aa31933b76c26fe8a9df580b4aa8d79a059c9cb752",
+        "6711fbd5defc0ef260a466cb691016f45ef982d56ef6953f354e6cc97c38e9af",
+        "49db0deb86a54dcf187e9050d44b2d090f6e900b5c55e44751eb12b3463ece7e",
+        "f0030854d99da7ab00bd59bf2be241cc8c50c65b634f0c624fc57b07f639aa70"
+      ],
+      "43": [
+        "f21df1e9b400f68c8ed12bfcf565b4cc150a3e151c3402347973d951cd1becb6",
+        "1e0a31bcba3c086d70e820b6be962e3fdd75151ecf1d0adb4922d04060443c8a",
+        "c3ff58f23b28c8da8a0efb831403c8f6d4ab137c093f2d6c74fe3d9c75aa7d6c",
+        "cf14fc120f3ecb47605fce5555135aa3be59e5dea64446bb6790ce7852222f3b"
+      ],
+      "44": [
+        "96f239897fc3213d2706dd134a9d315b77bc3fed1a5ad0a81ce37c9227f22a08",
+        "29d4336466568b638e465cedf256f2d48019f1586de6d510cac4c18f87ec6f53",
+        "f6c1961e4399eca4437ac70b5caa8b4cd9ddd38566ae9b17b123989b3248bf09",
+        "6a696b86fd9ad5939cc7e0ed1fe26445070ba56cf121fd7b8b97067eb473b94e"
+      ]
+    },
+    "UNSW_NB15_1000": {
+      "42": [
+        "a17ef56ea9b253b62613961b53adede0083e121b0e9aeaef14ce2f768119bc65",
+        "4f75548173f13b8fef19cc08f4e2c25bf25d71b0bac9cc12b3e7665c07e58e05",
+        "e225b4baff1350ddfa69f3c91619e620b4e7025885723f05a09de81517481eaf",
+        "fe02a099e5cdbc065690750dda50a9a4b003ed174da682de3defd2eda98d15fa"
+      ],
+      "43": [
+        "3d9609bdc5c7be2986a86fa004ffe58f9521fd1644d37a0486abf4fa21cf9f88",
+        "ab2b16b7376fda23aa0e1c2b9f3a68e0cd4e7ebcb8f529c52b603f82a57f99a8",
+        "3da788c0325c04450cd18222fee3d2b458f95582c417e00be10966ae83291845",
+        "7a07f3ffe1ca63ea4064a9290b6ec55b399ed3f005378a59d35d1557d06cd8f3"
+      ],
+      "44": [
+        "43aa7d32a9faa000da199b47189f9fb8684d92b1e9aa3cdf1f8fd3560a41279e",
+        "0326d6d16942cb3c164ce1f56d6cd127b77754a26971b5a6b226864f62e7fbd6",
+        "13817ce688f6213c229cb4d7ce316674f7158c147c9051e6437a0bc89c4dfb69",
+        "fb30674f2aae27a9140970eae7d4cfde05ddbfc367024eabd85927086b7dda3f"
+      ]
+    },
+    "ToN_IoT_2000": {
+      "42": [
+        "f97923156a01160a3c737e15ce7a8e9d293e86a26a126db499f6e35fd55d97d8",
+        "c7190b2ffdabfa46c7fa959ae8fd75c74b4a5926c00c1fb2ce625472dc8defd5",
+        "4ee61cf75c96e0670a31626c5867c646dce5afca83be81d1fae85920baf43fcf",
+        "e7cf49e9d2ba0b24a18ed8b65d7a297729442623e21d0b96e5dad8f41cd1aa20"
+      ],
+      "43": [
+        "b33b5756b27cd81f4980caf9a47754ed9ba3d742c47b0b9d7aa94fab5ea39201",
+        "7c076d3426a857e69e21644d2684bcabf8aee7b9f6b71557a080b3ae6d780c89",
+        "d4b42dabaaf0ce05daf3db00fd55f664e5744b3dcb4637ff50b823d2bd91837a",
+        "de764500771e8eba5625124e4c9b7e979fa11db5b3d6d5df17775e24e3870e9a"
+      ],
+      "44": [
+        "6a09713999c137724e575ab51797bf1d89fd84b560262d4dbb2c3ca706bd8db0",
+        "c0d116f64b4be42d85fb2e40ef5011262f422b3139fbf4df70487738a07ae651",
+        "03a58b6bed68226649e5ffbd8db535a0294ac85a6e4995967f4165087a54e986",
+        "f06e04b37d48fb77cbcd2adc2a3f1c3cd6e363b7b74580ac739af57a8df0c91e"
+      ]
+    }
+  },
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "cap": 800,
+  "threads": 1,
+  "scaler": "QuantileTransformer",
+  "settings": {
+    "BoT_IoT": [
+      1000,
+      0.01,
+      2,
+      -1,
+      [
+        2,
+        3,
+        4
+      ]
+    ],
+    "IoTID20": [
+      2000,
+      0.001,
+      5,
+      -1,
+      [
+        5,
+        4,
+        3
+      ]
+    ],
+    "CIC_IoT2023": [
+      1000,
+      0.1,
+      3,
+      -1,
+      [
+        3,
+        2,
+        4
+      ]
+    ],
+    "UNSW_NB15": [
+      1000,
+      0.1,
+      4,
+      0,
+      [
+        4,
+        3,
+        5
+      ]
+    ],
+    "ToN_IoT": [
+      2000,
+      0.001,
+      2,
+      -1,
+      [
+        2,
+        3,
+        4
+      ]
+    ]
+  },
+  "grids": {
+    "BoT_IoT": [
+      {
+        "gamma": 0.01,
+        "n_components": 2,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.01,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.01,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.0098,
+        "n_components": 2,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.0098,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.0098,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.0102,
+        "n_components": 2,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.0102,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.0102,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.0096,
+        "n_components": 2,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.0096,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.0096,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.0104,
+        "n_components": 2,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.0104,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.0104,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.0094,
+        "n_components": 2,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.0094,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.0094,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.0106,
+        "n_components": 2,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.0106,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.0106,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.0092,
+        "n_components": 2,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.0092,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.0092,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.0108,
+        "n_components": 2,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.0108,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.0108,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.009,
+        "n_components": 2,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.009,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.009,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.011,
+        "n_components": 2,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.011,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.011,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.0088,
+        "n_components": 2,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.0088,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.0088,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.0112,
+        "n_components": 2,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.0112,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.0112,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.0086,
+        "n_components": 2,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.0086,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.0086,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.0114,
+        "n_components": 2,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.0114,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.0114,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.0084,
+        "n_components": 2,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.0084,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.0084,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.0116,
+        "n_components": 2,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.0116,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.0116,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.0082,
+        "n_components": 2,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.0082,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.0082,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.0118,
+        "n_components": 2,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.0118,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.0118,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.008,
+        "n_components": 2,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.008,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.008,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.012,
+        "n_components": 2,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.012,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.012,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.0078,
+        "n_components": 2,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.0078,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.0078,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.0122,
+        "n_components": 2,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.0122,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.0122,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.0076,
+        "n_components": 2,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.0076,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.0076,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.0124,
+        "n_components": 2,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.0124,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.0124,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.0074,
+        "n_components": 2,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.0074,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.0074,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.0126,
+        "n_components": 2,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.0126,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.0126,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.0072,
+        "n_components": 2,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.0072,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.0072,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.0128,
+        "n_components": 2,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.0128,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.0128,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.007,
+        "n_components": 2,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.007,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.007,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      }
+    ],
+    "IoTID20": [
+      {
+        "gamma": 0.001,
+        "n_components": 5,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.001,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.001,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00098,
+        "n_components": 5,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00098,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00098,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00102,
+        "n_components": 5,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00102,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00102,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00096,
+        "n_components": 5,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00096,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00096,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00104,
+        "n_components": 5,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00104,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00104,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00094,
+        "n_components": 5,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00094,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00094,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00106,
+        "n_components": 5,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00106,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00106,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00092,
+        "n_components": 5,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00092,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00092,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00108,
+        "n_components": 5,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00108,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00108,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.0009,
+        "n_components": 5,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.0009,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.0009,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.0011,
+        "n_components": 5,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.0011,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.0011,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00088,
+        "n_components": 5,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00088,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00088,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00112,
+        "n_components": 5,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00112,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00112,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00086,
+        "n_components": 5,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00086,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00086,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00114,
+        "n_components": 5,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00114,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00114,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00084,
+        "n_components": 5,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00084,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00084,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00116,
+        "n_components": 5,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00116,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00116,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00082,
+        "n_components": 5,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00082,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00082,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00118,
+        "n_components": 5,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00118,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00118,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.0008,
+        "n_components": 5,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.0008,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.0008,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.0012,
+        "n_components": 5,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.0012,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.0012,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00078,
+        "n_components": 5,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00078,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00078,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00122,
+        "n_components": 5,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00122,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00122,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00076,
+        "n_components": 5,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00076,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00076,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00124,
+        "n_components": 5,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00124,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00124,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00074,
+        "n_components": 5,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00074,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00074,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00126,
+        "n_components": 5,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00126,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00126,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00072,
+        "n_components": 5,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00072,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00072,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00128,
+        "n_components": 5,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00128,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00128,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.0007,
+        "n_components": 5,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.0007,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.0007,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      }
+    ],
+    "CIC_IoT2023": [
+      {
+        "gamma": 0.1,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.1,
+        "n_components": 2,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.1,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.098,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.098,
+        "n_components": 2,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.098,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.102,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.102,
+        "n_components": 2,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.102,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.096,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.096,
+        "n_components": 2,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.096,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.104,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.104,
+        "n_components": 2,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.104,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.094,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.094,
+        "n_components": 2,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.094,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.106,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.106,
+        "n_components": 2,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.106,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.092,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.092,
+        "n_components": 2,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.092,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.108,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.108,
+        "n_components": 2,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.108,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.09,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.09,
+        "n_components": 2,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.09,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.11,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.11,
+        "n_components": 2,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.11,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.088,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.088,
+        "n_components": 2,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.088,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.112,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.112,
+        "n_components": 2,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.112,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.086,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.086,
+        "n_components": 2,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.086,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.114,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.114,
+        "n_components": 2,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.114,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.084,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.084,
+        "n_components": 2,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.084,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.116,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.116,
+        "n_components": 2,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.116,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.082,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.082,
+        "n_components": 2,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.082,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.118,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.118,
+        "n_components": 2,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.118,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.08,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.08,
+        "n_components": 2,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.08,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.12,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.12,
+        "n_components": 2,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.12,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.078,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.078,
+        "n_components": 2,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.078,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.122,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.122,
+        "n_components": 2,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.122,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.076,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.076,
+        "n_components": 2,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.076,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.124,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.124,
+        "n_components": 2,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.124,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.074,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.074,
+        "n_components": 2,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.074,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.126,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.126,
+        "n_components": 2,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.126,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.072,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.072,
+        "n_components": 2,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.072,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.128,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.128,
+        "n_components": 2,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.128,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.07,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.07,
+        "n_components": 2,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.07,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      }
+    ],
+    "UNSW_NB15": [
+      {
+        "gamma": 0.1,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.1,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.1,
+        "n_components": 5,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.098,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.098,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.098,
+        "n_components": 5,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.102,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.102,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.102,
+        "n_components": 5,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.096,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.096,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.096,
+        "n_components": 5,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.104,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.104,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.104,
+        "n_components": 5,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.094,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.094,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.094,
+        "n_components": 5,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.106,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.106,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.106,
+        "n_components": 5,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.092,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.092,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.092,
+        "n_components": 5,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.108,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.108,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.108,
+        "n_components": 5,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.09,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.09,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.09,
+        "n_components": 5,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.11,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.11,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.11,
+        "n_components": 5,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.088,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.088,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.088,
+        "n_components": 5,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.112,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.112,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.112,
+        "n_components": 5,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.086,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.086,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.086,
+        "n_components": 5,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.114,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.114,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.114,
+        "n_components": 5,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.084,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.084,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.084,
+        "n_components": 5,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.116,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.116,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.116,
+        "n_components": 5,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.082,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.082,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.082,
+        "n_components": 5,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.118,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.118,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.118,
+        "n_components": 5,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.08,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.08,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.08,
+        "n_components": 5,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.12,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.12,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.12,
+        "n_components": 5,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.078,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.078,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.078,
+        "n_components": 5,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.122,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.122,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.122,
+        "n_components": 5,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.076,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.076,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.076,
+        "n_components": 5,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.124,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.124,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.124,
+        "n_components": 5,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.074,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.074,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.074,
+        "n_components": 5,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.126,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.126,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.126,
+        "n_components": 5,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.072,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.072,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.072,
+        "n_components": 5,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.128,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.128,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.128,
+        "n_components": 5,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.07,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.07,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.07,
+        "n_components": 5,
+        "kernel": "l05_exponential_kernel"
+      }
+    ],
+    "ToN_IoT": [
+      {
+        "gamma": 0.001,
+        "n_components": 2,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.001,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.001,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00098,
+        "n_components": 2,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00098,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00098,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00102,
+        "n_components": 2,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00102,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00102,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00096,
+        "n_components": 2,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00096,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00096,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00104,
+        "n_components": 2,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00104,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00104,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00094,
+        "n_components": 2,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00094,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00094,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00106,
+        "n_components": 2,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00106,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00106,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00092,
+        "n_components": 2,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00092,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00092,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00108,
+        "n_components": 2,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00108,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00108,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.0009,
+        "n_components": 2,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.0009,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.0009,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.0011,
+        "n_components": 2,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.0011,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.0011,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00088,
+        "n_components": 2,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00088,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00088,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00112,
+        "n_components": 2,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00112,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00112,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00086,
+        "n_components": 2,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00086,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00086,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00114,
+        "n_components": 2,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00114,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00114,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00084,
+        "n_components": 2,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00084,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00084,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00116,
+        "n_components": 2,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00116,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00116,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00082,
+        "n_components": 2,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00082,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00082,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00118,
+        "n_components": 2,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00118,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00118,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.0008,
+        "n_components": 2,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.0008,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.0008,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.0012,
+        "n_components": 2,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.0012,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.0012,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00078,
+        "n_components": 2,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00078,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00078,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00122,
+        "n_components": 2,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00122,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00122,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00076,
+        "n_components": 2,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00076,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00076,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00124,
+        "n_components": 2,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00124,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00124,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00074,
+        "n_components": 2,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00074,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00074,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00126,
+        "n_components": 2,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00126,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00126,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00072,
+        "n_components": 2,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00072,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00072,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00128,
+        "n_components": 2,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00128,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.00128,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.0007,
+        "n_components": 2,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.0007,
+        "n_components": 3,
+        "kernel": "l05_exponential_kernel"
+      },
+      {
+        "gamma": 0.0007,
+        "n_components": 4,
+        "kernel": "l05_exponential_kernel"
+      }
+    ]
+  },
+  "selection": "Mean validation MCC desc, sample SD asc, then grid index.",
+  "solver": "Original validation; direct projection on full fits only after validation gate."
+}

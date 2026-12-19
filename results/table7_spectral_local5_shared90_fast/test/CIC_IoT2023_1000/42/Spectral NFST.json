@@ -1,0 +1,17 @@
+﻿{
+  "dataset": "CIC_IoT2023_1000",
+  "seed": 42,
+  "model": "Spectral NFST",
+  "scaler": "QuantileTransformer",
+  "poly": -1,
+  "params": "{\"gamma\": 0.072, \"kernel\": \"l05_exponential_kernel\", \"n_components\": 3}",
+  "validation_mcc": 0.8958917342150805,
+  "n_train": 7640,
+  "n_eval": 2000,
+  "mcc": 0.9686122495192607,
+  "macro_f1": 96.31519037586888,
+  "accuracy": 97.8,
+  "fit_seconds": 7.790452000001096,
+  "predict_seconds": 1.020280199998524,
+  "solver": "Cholesky-QR"
+}

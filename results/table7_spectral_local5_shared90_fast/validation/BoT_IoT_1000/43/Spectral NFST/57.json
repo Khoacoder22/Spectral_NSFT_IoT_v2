@@ -1,0 +1,16 @@
+﻿{
+  "dataset": "BoT_IoT_1000",
+  "seed": 43,
+  "model": "Spectral NFST",
+  "scaler": "QuantileTransformer",
+  "poly": -1,
+  "params": "{\"gamma\": 0.008, \"kernel\": \"l05_exponential_kernel\", \"n_components\": 2}",
+  "index": 57,
+  "n_train": 800,
+  "n_eval": 1042,
+  "mcc": 0.9895048719051126,
+  "macro_f1": 98.94948237696225,
+  "accuracy": 99.1362763915547,
+  "fit_seconds": 0.22047630000452045,
+  "predict_seconds": 0.030508399999234825
+}

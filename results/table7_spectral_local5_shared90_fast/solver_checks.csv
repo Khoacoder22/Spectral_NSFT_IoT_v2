@@ -1,0 +1,16 @@
+﻿dataset,seed,model,scaler,poly,params,fast_ok,solver,differing_labels,max_distance_diff
+BoT_IoT_1000,42,Spectral NFST,QuantileTransformer,-1,"{""gamma"": 0.0122, ""kernel"": ""l05_exponential_kernel"", ""n_components"": 2}",True,Cholesky-QR,0,5.988265439071938e-14
+BoT_IoT_1000,43,Spectral NFST,QuantileTransformer,-1,"{""gamma"": 0.0122, ""kernel"": ""l05_exponential_kernel"", ""n_components"": 2}",True,Cholesky-QR,0,5.843242556480277e-14
+BoT_IoT_1000,44,Spectral NFST,QuantileTransformer,-1,"{""gamma"": 0.0122, ""kernel"": ""l05_exponential_kernel"", ""n_components"": 2}",True,Cholesky-QR,0,2.853134395408574e-13
+IoTID20_2000,42,Spectral NFST,QuantileTransformer,-1,"{""gamma"": 0.0007, ""kernel"": ""l05_exponential_kernel"", ""n_components"": 3}",True,Cholesky-QR,0,5.418547555091635e-13
+IoTID20_2000,43,Spectral NFST,QuantileTransformer,-1,"{""gamma"": 0.0007, ""kernel"": ""l05_exponential_kernel"", ""n_components"": 3}",True,Cholesky-QR,0,3.904892902084622e-12
+IoTID20_2000,44,Spectral NFST,QuantileTransformer,-1,"{""gamma"": 0.0007, ""kernel"": ""l05_exponential_kernel"", ""n_components"": 3}",True,Cholesky-QR,0,2.9389147365721513e-12
+CIC_IoT2023_1000,42,Spectral NFST,QuantileTransformer,-1,"{""gamma"": 0.072, ""kernel"": ""l05_exponential_kernel"", ""n_components"": 3}",True,Cholesky-QR,0,1.3813394872386198e-11
+CIC_IoT2023_1000,43,Spectral NFST,QuantileTransformer,-1,"{""gamma"": 0.072, ""kernel"": ""l05_exponential_kernel"", ""n_components"": 3}",True,Cholesky-QR,0,1.3219647598816664e-11
+CIC_IoT2023_1000,44,Spectral NFST,QuantileTransformer,-1,"{""gamma"": 0.072, ""kernel"": ""l05_exponential_kernel"", ""n_components"": 3}",True,Cholesky-QR,0,2.0954593615840622e-10
+UNSW_NB15_1000,42,Spectral NFST,QuantileTransformer,0,"{""gamma"": 0.072, ""kernel"": ""l05_exponential_kernel"", ""n_components"": 3}",True,Cholesky-Householder-eigh,0,1.403155369672504e-12
+UNSW_NB15_1000,43,Spectral NFST,QuantileTransformer,0,"{""gamma"": 0.072, ""kernel"": ""l05_exponential_kernel"", ""n_components"": 3}",True,Cholesky-Householder-eigh,0,8.975042931069765e-13
+UNSW_NB15_1000,44,Spectral NFST,QuantileTransformer,0,"{""gamma"": 0.072, ""kernel"": ""l05_exponential_kernel"", ""n_components"": 3}",True,Cholesky-Householder-eigh,0,1.2992940057188207e-12
+ToN_IoT_2000,42,Spectral NFST,QuantileTransformer,-1,"{""gamma"": 0.00124, ""kernel"": ""l05_exponential_kernel"", ""n_components"": 2}",True,Cholesky-QR,0,3.520697622327873e-12
+ToN_IoT_2000,43,Spectral NFST,QuantileTransformer,-1,"{""gamma"": 0.00124, ""kernel"": ""l05_exponential_kernel"", ""n_components"": 2}",True,Cholesky-QR,0,1.2675131777495352e-11
+ToN_IoT_2000,44,Spectral NFST,QuantileTransformer,-1,"{""gamma"": 0.00124, ""kernel"": ""l05_exponential_kernel"", ""n_components"": 2}",True,Cholesky-QR,0,2.2373977670575584e-11

@@ -1,0 +1,284 @@
+﻿{
+  "runner": "34a37842fe0c0ad186c432c772ef0b59f9fd7f5bdd2adc2b7d0a9e9c77603a3c",
+  "code": {
+    "run_table7_2k_12models.py": "8beffa67fe81079d2318d7181a7f4dd3abc2214ce3910bad2be2fbb85f9d70e3",
+    "run_s1_fair.py": "3e7ef6c5155e15102a43ee3ac86c5c11cec5707fc70c768485ef7a45d731c388",
+    "run_table8_from_final_s1.py": "3c856c6d33ef89b476e53ffeec7e886011888929dc5d4cb43f5415d3896123f5",
+    "run_table8_s2_3models.py": "2312266827e835f0b4d49bfaab34afa0a356dfef9476536838e48ad0abbf16bf",
+    "run_table8_knfst_nnfst_s2.py": "b1ff43e6cb09979b8496be3b813bdb643098505d62d227f4a89d098f8f20e413",
+    "run_table9_edge_family.py": "fd9412334e36724088fcafe043d06df671bfe4bfe5c77c7634b0720be24eee6f",
+    "nnfst_paper.py": "e64bc67015604aaddb680173dce6654558f1d4c21613799ab69495775774699a",
+    "spectral_nfst_experiments.py": "19e617b85c9a855e4d0dcab96f20ae8e6c895ceed3e5b5e35568239f5ab44daf",
+    "cpai/preprocessing.py": "073a2d6e80fc7e222f850371b8b8ec3ad33b48a5b89718f6bbe15d74ff20f7ba",
+    "cpai/gaussian_elim.py": "a0e269917a92d896b7e5a61fb13d2c504ff4042e1634d1301fafc55641a13043",
+    "cpai/datasets.py": "44ec42016d0ac3856a288144ac7b1c9d4e827c7a99dd62fc42bd38f6aef51baa",
+    "cpai/kernels.py": "e909603e2fd75d8c651ee740bf558a3162be12f79d2cf0ce81a9d21fdffb43fc",
+    "cpai/models.py": "bdfb8cbaebb9def58d49197cb673c00298eadea394423f7a94d5f3bcb5ca0ac2"
+  },
+  "versions": [
+    "1.26.4",
+    "1.15.3",
+    "1.0.2"
+  ],
+  "datasets": {
+    "BoT_IoT_1000.csv": "25c12e948e3f91178e232de8d220995f16f8034916cb6611bd56945849cae1b9",
+    "iotid20_2000.csv": "01002ec1f87086201a1567876b94ef86c2a9044f50c330bc7b3acb5f17fd5625",
+    "ToN_IoT_2000.csv": "0df3db07bee1bfdd5c161946bb81110e1fd2d48bfd9e420d7b7f78ba15fb76ce",
+    "N_BaIoT_1000.csv": "754b5d305b7af9d5cb61043a2bee5919c295bbf50e5f6e4596e4f2398247f8b6",
+    "CIC_IoT2023_1000.csv": "a076ba254bd1bd38d8baa6d2ea0630fa505575b57a8b4981b6969bed43724824",
+    "edge_iiotset_1000.csv": "79fa264f65104b01642b6b708d9c5c91c0ba9ab638fb4a37fa1b5118a5373be6",
+    "5G_NIDD_1000.csv": "ef473730a5e92ddfbb59baabc83f22233201a6daeec47e0dce55dc8b628b41da",
+    "UNSW_NB15_1000.csv": "0b506764e6ecd4297a7e4adae7a1734ef8a1d75085fbfe2d836ea6519aae0f44"
+  },
+  "configs": {
+    "BoT_IoT": {
+      "nNFST": {
+        "scaler": "QuantileTransformer",
+        "poly": -1,
+        "params": {
+          "gamma": 0.01,
+          "kernel": "l05_exponential_kernel",
+          "max_eigensize": 0,
+          "r": 30,
+          "relative_tol": 1e-09
+        },
+        "s1_source": "table7_nnfst_shared_six_90x3",
+        "s1_dataset": "BoT_IoT_1000"
+      },
+      "Spectral NFST": {
+        "scaler": "QuantileTransformer",
+        "poly": -1,
+        "params": {
+          "gamma": 0.0122,
+          "kernel": "l05_exponential_kernel",
+          "n_components": 2
+        },
+        "s1_source": "table7_spectral_local5_shared90_fast",
+        "s1_dataset": "BoT_IoT_1000"
+      }
+    },
+    "IoTID20": {
+      "nNFST": {
+        "scaler": "StandardScaler",
+        "poly": -1,
+        "params": {
+          "gamma": 0.01,
+          "kernel": "l05_exponential_kernel",
+          "max_eigensize": 0,
+          "r": 30,
+          "relative_tol": 1e-09
+        },
+        "s1_source": "table7_nnfst_shared_six_90x3",
+        "s1_dataset": "IoTID20_2000"
+      },
+      "Spectral NFST": {
+        "scaler": "QuantileTransformer",
+        "poly": -1,
+        "params": {
+          "gamma": 0.0007,
+          "kernel": "l05_exponential_kernel",
+          "n_components": 3
+        },
+        "s1_source": "table7_spectral_local5_shared90_fast",
+        "s1_dataset": "IoTID20_2000"
+      }
+    },
+    "ToN_IoT": {
+      "nNFST": {
+        "scaler": "StandardScaler",
+        "poly": 0,
+        "params": {
+          "gamma": 0.01,
+          "kernel": "l05_exponential_kernel",
+          "max_eigensize": 0,
+          "r": 15,
+          "relative_tol": 1e-09
+        },
+        "s1_source": "table7_nnfst_shared_six_90x3",
+        "s1_dataset": "ToN_IoT_2000"
+      },
+      "Spectral NFST": {
+        "scaler": "QuantileTransformer",
+        "poly": -1,
+        "params": {
+          "gamma": 0.00124,
+          "kernel": "l05_exponential_kernel",
+          "n_components": 2
+        },
+        "s1_source": "table7_spectral_local5_shared90_fast",
+        "s1_dataset": "ToN_IoT_2000"
+      }
+    },
+    "N_BaIoT": {
+      "nNFST": {
+        "scaler": "QuantileTransformer",
+        "poly": 0,
+        "params": {
+          "gamma": 0.001,
+          "kernel": "l05_exponential_kernel",
+          "max_eigensize": 0,
+          "r": 15,
+          "relative_tol": 1e-09
+        },
+        "s1_source": "table7_nnfst_shared_six_90x3",
+        "s1_dataset": "N_BaIoT_1000"
+      },
+      "Spectral NFST": {
+        "scaler": "QuantileTransformer",
+        "poly": -1,
+        "params": {
+          "gamma": 0.001,
+          "n_components": 2,
+          "kernel": "l05_exponential_kernel"
+        },
+        "s1_source": "table7_image_configs_recheck",
+        "s1_dataset": "N_BaIoT"
+      }
+    },
+    "CIC_IoT2023": {
+      "nNFST": {
+        "scaler": "QuantileTransformer",
+        "poly": -1,
+        "params": {
+          "gamma": 0.01,
+          "kernel": "l05_exponential_kernel",
+          "max_eigensize": 0,
+          "r": 30,
+          "relative_tol": 1e-09
+        },
+        "s1_source": "table7_nnfst_shared_six_90x3",
+        "s1_dataset": "CIC_IoT2023_1000"
+      },
+      "Spectral NFST": {
+        "scaler": "QuantileTransformer",
+        "poly": -1,
+        "params": {
+          "gamma": 0.072,
+          "kernel": "l05_exponential_kernel",
+          "n_components": 3
+        },
+        "s1_source": "table7_spectral_local5_shared90_fast",
+        "s1_dataset": "CIC_IoT2023_1000"
+      }
+    },
+    "Edge_IIoTset": {
+      "nNFST": {
+        "scaler": "QuantileTransformer",
+        "poly": -1,
+        "params": {
+          "gamma": 0.03,
+          "kernel": "l05_exponential_kernel",
+          "max_eigensize": 0,
+          "r": 20,
+          "relative_tol": 1e-09
+        },
+        "s1_source": "table7_shared_pair_90x3",
+        "s1_dataset": "Edge_IIoTset_1000"
+      },
+      "Spectral NFST": {
+        "scaler": "QuantileTransformer",
+        "poly": -1,
+        "params": {
+          "gamma": 0.0015,
+          "kernel": "l05_exponential_kernel",
+          "n_components": 5
+        },
+        "s1_source": "table7_shared_pair_90x3",
+        "s1_dataset": "Edge_IIoTset_1000"
+      }
+    },
+    "5G_NIDD": {
+      "nNFST": {
+        "scaler": "StandardScaler",
+        "poly": -1,
+        "params": {
+          "gamma": 0.000425,
+          "kernel": "l05_exponential_kernel",
+          "max_eigensize": 0,
+          "r": 10,
+          "relative_tol": 1e-09
+        },
+        "s1_source": "table7_shared_pair_90x3",
+        "s1_dataset": "5G_NIDD_1000"
+      },
+      "Spectral NFST": {
+        "scaler": "StandardScaler",
+        "poly": -1,
+        "params": {
+          "gamma": 0.053,
+          "kernel": "l05_exponential_kernel",
+          "n_components": 2
+        },
+        "s1_source": "exploratory_5g_spectral_focus055_test",
+        "s1_dataset": "5G_NIDD_1000"
+      }
+    },
+    "UNSW_NB15": {
+      "nNFST": {
+        "scaler": "QuantileTransformer",
+        "poly": -1,
+        "params": {
+          "gamma": 0.01,
+          "kernel": "l05_exponential_kernel",
+          "max_eigensize": 0,
+          "r": 10,
+          "relative_tol": 1e-09
+        },
+        "s1_source": "table7_nnfst_shared_six_90x3",
+        "s1_dataset": "UNSW_NB15_1000"
+      },
+      "Spectral NFST": {
+        "scaler": "QuantileTransformer",
+        "poly": 0,
+        "params": {
+          "gamma": 0.072,
+          "kernel": "l05_exponential_kernel",
+          "n_components": 3
+        },
+        "s1_source": "table7_spectral_local5_shared90_fast",
+        "s1_dataset": "UNSW_NB15_1000"
+      }
+    }
+  },
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "threads": 1,
+  "target_fpr": 0.05,
+  "families": [
+    [
+      "Backdoor",
+      "Password",
+      "Ransomware"
+    ],
+    [
+      "DDoS_HTTP",
+      "DDoS_ICMP",
+      "DDoS_TCP",
+      "DDoS_UDP"
+    ],
+    [
+      "Fingerprinting",
+      "Port_Scanning",
+      "Vulnerability_scanner"
+    ],
+    [
+      "MITM"
+    ],
+    [
+      "SQL_injection",
+      "Uploading",
+      "XSS"
+    ]
+  ],
+  "threshold": "score > quantile(known calibration, 0.95)",
+  "source_hashes": {
+    "table7_nnfst_shared_six_90x3": "02ceb48c1dbce3cfa84ea9251dbd814aadd9b49bb897be55b2dc83fb48d6a895",
+    "table7_spectral_local5_shared90_fast": "7e66563e35c97be31dde1f43b2e2ae38f60a410830c818ccd37352e643d78702",
+    "table7_image_configs_recheck": "98bf1d54ee4e44fa6b1fb7629976cc647a8e2172c6848f121eeea7f5ce18e793",
+    "table7_shared_pair_90x3": "969adc1a9122077361a3b10c9f9d1a4f3e1f38958f45ccfb8c69ec920f33c235",
+    "exploratory_5g_spectral_focus055_test": "146a76cebea93a6979618cccdf499f277a9966329a9d28a047d6926cbb9622e2"
+  }
+}

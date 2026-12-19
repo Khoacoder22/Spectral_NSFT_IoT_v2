@@ -1,0 +1,16 @@
+﻿{
+  "dataset": "IoTID20_2000",
+  "seed": 43,
+  "model": "Spectral NFST",
+  "scaler": "StandardScaler",
+  "poly": 0,
+  "params": "{\"gamma\": 0.01, \"kernel\": \"l05_exponential_kernel\", \"n_components\": 3}",
+  "validation_mcc": 0.7327683247954525,
+  "n_train": 7680,
+  "n_eval": 2000,
+  "mcc": 0.6057000934425757,
+  "macro_f1": 68.83892904374693,
+  "accuracy": 68.35,
+  "fit_seconds": 576.816455600012,
+  "predict_seconds": 5.770442200009711
+}

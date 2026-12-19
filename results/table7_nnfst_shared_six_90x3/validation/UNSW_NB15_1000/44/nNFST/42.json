@@ -1,0 +1,15 @@
+﻿{
+  "dataset": "UNSW_NB15_1000",
+  "seed": 44,
+  "model": "nNFST",
+  "scaler": "StandardScaler",
+  "poly": -1,
+  "params": "{\"gamma\": 0.1, \"kernel\": \"l05_exponential_kernel\", \"max_eigensize\": 0, \"r\": 15, \"relative_tol\": 1e-09}",
+  "n_train": 800,
+  "n_eval": 731,
+  "mcc": 0.4850075099390514,
+  "macro_f1": 52.590090508033605,
+  "accuracy": 54.44596443228454,
+  "fit_seconds": 0.3917730999964988,
+  "predict_seconds": 0.14123109999491135
+}

@@ -1,0 +1,15 @@
+﻿{
+  "dataset": "UNSW_NB15_1000",
+  "seed": 44,
+  "model": "Spectral NFST",
+  "scaler": "QuantileTransformer",
+  "poly": 0,
+  "params": "{\"gamma\": 0.006, \"kernel\": \"l05_exponential_kernel\", \"n_components\": 3}",
+  "n_train": 3200,
+  "n_eval": 1148,
+  "mcc": 0.48462506193376115,
+  "macro_f1": 58.75326686335417,
+  "accuracy": 55.400696864111495,
+  "fit_seconds": 13.426841000007698,
+  "predict_seconds": 0.24972050002543256
+}

@@ -1,0 +1,15 @@
+﻿{
+  "dataset": "BoT_IoT_1000",
+  "seed": 42,
+  "model": "nNFST",
+  "scaler": "RobustScaler",
+  "poly": -1,
+  "params": "{\"gamma\": 0.001, \"kernel\": \"l05_exponential_kernel\", \"max_eigensize\": 0, \"r\": 10, \"relative_tol\": 1e-09}",
+  "n_train": 800,
+  "n_eval": 1042,
+  "mcc": 0.9615793751970548,
+  "macro_f1": 96.1374548166628,
+  "accuracy": 96.83301343570058,
+  "fit_seconds": 0.5795599000011862,
+  "predict_seconds": 0.18499209999936284
+}

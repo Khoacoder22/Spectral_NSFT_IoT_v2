@@ -1,0 +1,16 @@
+﻿{
+  "dataset": "ToN_IoT_2000",
+  "seed": 42,
+  "model": "Spectral NFST",
+  "scaler": "QuantileTransformer",
+  "poly": -1,
+  "params": "{\"gamma\": 0.00122, \"kernel\": \"l05_exponential_kernel\", \"n_components\": 2}",
+  "index": 66,
+  "n_train": 800,
+  "n_eval": 1860,
+  "mcc": 0.968962760152239,
+  "macro_f1": 97.1329755019579,
+  "accuracy": 97.36559139784946,
+  "fit_seconds": 0.22816189999866765,
+  "predict_seconds": 0.08847529999911785
+}

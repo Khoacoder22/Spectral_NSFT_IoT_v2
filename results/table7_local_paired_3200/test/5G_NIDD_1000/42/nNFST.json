@@ -1,0 +1,16 @@
+﻿{
+  "dataset": "5G_NIDD_1000",
+  "seed": 42,
+  "model": "nNFST",
+  "scaler": "StandardScaler",
+  "poly": -1,
+  "params": "{\"gamma\": 0.005, \"kernel\": \"l05_exponential_kernel\", \"max_eigensize\": 0, \"r\": 20, \"relative_tol\": 1e-09}",
+  "validation_mcc": 0.9929762921662791,
+  "n_train": 6880,
+  "n_eval": 1800,
+  "mcc": 0.9943787979818287,
+  "macro_f1": 99.49999065590688,
+  "accuracy": 99.5,
+  "fit_seconds": 146.88134719998925,
+  "predict_seconds": 3.7827049999905284
+}

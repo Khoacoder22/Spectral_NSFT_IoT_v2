@@ -1,0 +1,51 @@
+﻿{
+  "repo": "D:\\Research-new\\Spectral-NFST",
+  "repo_code": {
+    "nnfst_competitor16_pipeline.py": "8d7b36c7365423d0b0ea0e973687db8610a50d31427547c2f7a8d803103207ac",
+    "run_nnfst_paper.py": "41f393489ac38a24aa1a88cc49c7398f8ac88f1f9c0a896518327e7314e016f5",
+    "cpai/models.py": "bdfb8cbaebb9def58d49197cb673c00298eadea394423f7a94d5f3bcb5ca0ac2",
+    "cpai/preprocessing.py": "073a2d6e80fc7e222f850371b8b8ec3ad33b48a5b89718f6bbe15d74ff20f7ba",
+    "cpai/datasets.py": "44ec42016d0ac3856a288144ac7b1c9d4e827c7a99dd62fc42bd38f6aef51baa",
+    "cpai/kernels.py": "e909603e2fd75d8c651ee740bf558a3162be12f79d2cf0ce81a9d21fdffb43fc",
+    "cpai/gaussian_elim.py": "a0e269917a92d896b7e5a61fb13d2c504ff4042e1634d1301fafc55641a13043",
+    "run_table7_2k_12models.py": "8beffa67fe81079d2318d7181a7f4dd3abc2214ce3910bad2be2fbb85f9d70e3",
+    "run_table7_s1_equal_tuning.py": "c3b16fad4c3dfb9c1053a04f952a4f6ad6bf5765ebcbc7a3187fb84afdd6de3a",
+    "run_table7_spectral_fullgrid.py": "eec33863d2fe13e87548b9a207a57326e4017f2bc2fe46f3dfa615ca4e470a4d",
+    "run_nnfst_s1_fair.py": "d0bfa23d0c840ed4ac6bedc43b3a84d99e3ae65674f776df596581d620552e58",
+    "run_s1_fair.py": "3e7ef6c5155e15102a43ee3ac86c5c11cec5707fc70c768485ef7a45d731c388"
+  },
+  "datasets": {
+    "5G_NIDD_1000.csv": "ef473730a5e92ddfbb59baabc83f22233201a6daeec47e0dce55dc8b628b41da",
+    "edge_iiotset_1000.csv": "79fa264f65104b01642b6b708d9c5c91c0ba9ab638fb4a37fa1b5118a5373be6"
+  },
+  "purpose": "Exploratory follow-up. Highest mean validation MCC over three seeds. Ties prefer poly=-1.",
+  "selected": [
+    {
+      "dataset": "5G_NIDD",
+      "rank": 1,
+      "scaler": "QuantileTransformer",
+      "poly": -1,
+      "gamma": 0.1,
+      "Q": 2,
+      "validation_mcc_mean": 0.9864760159617693,
+      "val_42": 0.9890957709251375,
+      "val_43": 0.9867289214117491,
+      "val_44": 0.9836033555484214
+    },
+    {
+      "dataset": "Edge_IIoTset",
+      "rank": 1,
+      "scaler": "QuantileTransformer",
+      "poly": -1,
+      "gamma": 0.03,
+      "Q": 4,
+      "validation_mcc_mean": 0.8449768303435157,
+      "val_42": 0.8431011920321507,
+      "val_43": 0.8530073924929022,
+      "val_44": 0.838821906505494
+    }
+  ],
+  "source_hash": "2ba290bd29383c3e0c528d751d31b54e9078e5002055aef298dd7557ddbab8ff",
+  "validation_model_sha256": "474a684220d68d7d26eb321bd135a1e4505ecbd0417cd0e2cbb5f943e593825b",
+  "launcher": "360b25f514a1e5c0b8a222527a68ff61c8546222764045f80a36b6c92b97873b"
+}

@@ -1,0 +1,12 @@
+﻿{
+  "dataset": "UNSW_NB15_1000",
+  "seed": 43,
+  "model": "Spectral NFST",
+  "scaler": "QuantileTransformer",
+  "poly": 0,
+  "params": "{\"gamma\": 0.072, \"kernel\": \"l05_exponential_kernel\", \"n_components\": 3}",
+  "fast_ok": true,
+  "solver": "Cholesky-Householder-eigh",
+  "differing_labels": 0,
+  "max_distance_diff": 8.975042931069765e-13
+}
