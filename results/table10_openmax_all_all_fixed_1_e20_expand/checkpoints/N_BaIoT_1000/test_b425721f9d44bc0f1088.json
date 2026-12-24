@@ -1,0 +1,170 @@
+﻿{
+  "index": 0,
+  "scaler": "StandardScaler",
+  "lr": 0.0001,
+  "batch": 20,
+  "epochs": 20,
+  "val_mcc_mean": null,
+  "val_mcc_sd": null,
+  "model": "OpenMax",
+  "stage": "base",
+  "score": "p_unknown",
+  "native_rule": "unknown_or_low_confidence",
+  "alpha_rank": 4,
+  "tail_size": 20,
+  "distance": "eucos",
+  "tail_policy": "expand",
+  "adjusted_classes": 0,
+  "kernel": 20,
+  "channels": 10,
+  "hidden": 500,
+  "n_classes": 8,
+  "poly": -1,
+  "n_train": 4896,
+  "n_features": 115,
+  "n_cal": 1280,
+  "n_test": 1800,
+  "n_unknown": 200,
+  "n_known": 1600,
+  "target_krr_pct": 5.0,
+  "fit_seconds": 8.982158500002697,
+  "cnn_seconds": 8.920316400006413,
+  "weibull_seconds": 0.06184209999628365,
+  "calibration_seconds": 0.017215200001373887,
+  "predict_seconds": 0.024143499962519854,
+  "AUROC": 44.160312499999996,
+  "OS_F1": 77.52247251614676,
+  "threshold": 0.9998308460547349,
+  "NDR": 0.0,
+  "KRR": 4.625,
+  "rejected_known": 74,
+  "rejected_unknown": 0,
+  "cal_reject_pct": 4.375,
+  "cal_ties": 13,
+  "native_confidence_cutoff": 0.9,
+  "native_OS_F1": 72.86968943700217,
+  "native_NDR": 5.5,
+  "native_KRR": 19.5,
+  "tail_audit": [
+    {
+      "label": "0Normal",
+      "n_train": 640,
+      "n_correct": 640,
+      "source": "correct",
+      "size": 20,
+      "adjusted": false,
+      "params": [
+        1.094878636637281,
+        9.00106083082763,
+        1.0,
+        1.0,
+        0.41435582332784815
+      ]
+    },
+    {
+      "label": "ack",
+      "n_train": 608,
+      "n_correct": 601,
+      "source": "correct",
+      "size": 20,
+      "adjusted": false,
+      "params": [
+        1.0540007455145621,
+        26.880303900284524,
+        1.0,
+        1.0,
+        0.18597531751082894
+      ]
+    },
+    {
+      "label": "combo",
+      "n_train": 608,
+      "n_correct": 608,
+      "source": "correct",
+      "size": 20,
+      "adjusted": false,
+      "params": [
+        1.0582708084297712,
+        36.40039748155058,
+        1.0,
+        1.0,
+        0.06249384004571355
+      ]
+    },
+    {
+      "label": "scan",
+      "n_train": 608,
+      "n_correct": 604,
+      "source": "correct",
+      "size": 20,
+      "adjusted": false,
+      "params": [
+        1.0070627357801338,
+        145.5161848359726,
+        1.0,
+        1.0,
+        0.2998782712673207
+      ]
+    },
+    {
+      "label": "syn",
+      "n_train": 608,
+      "n_correct": 608,
+      "source": "correct",
+      "size": 20,
+      "adjusted": false,
+      "params": [
+        1.0762719098707252,
+        33.68426691803986,
+        1.0,
+        1.0,
+        0.2773140690692159
+      ]
+    },
+    {
+      "label": "tcp",
+      "n_train": 608,
+      "n_correct": 608,
+      "source": "correct",
+      "size": 20,
+      "adjusted": false,
+      "params": [
+        1.0000000005867966,
+        1099342942.4270124,
+        1.0,
+        1.0,
+        7.784581697704707e-09
+      ]
+    },
+    {
+      "label": "udp",
+      "n_train": 608,
+      "n_correct": 257,
+      "source": "correct",
+      "size": 20,
+      "adjusted": false,
+      "params": [
+        1.0212789873638968,
+        71.97012777668019,
+        1.0,
+        1.0,
+        0.1683166373457271
+      ]
+    },
+    {
+      "label": "udpplain",
+      "n_train": 608,
+      "n_correct": 608,
+      "source": "correct",
+      "size": 20,
+      "adjusted": false,
+      "params": [
+        1.0139722579253467,
+        137.56011345174727,
+        1.0,
+        1.0,
+        0.18674358609991265
+      ]
+    }
+  ]
+}

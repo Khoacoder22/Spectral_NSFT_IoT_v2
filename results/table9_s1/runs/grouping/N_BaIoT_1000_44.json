@@ -1,0 +1,38 @@
+{
+  "dataset": "N_BaIoT_1000",
+  "seed": 44,
+  "params": {
+    "gamma": 0.001,
+    "kernel": "l05_exponential_kernel",
+    "n_components": 2
+  },
+  "ntrain": 6880,
+  "ntest": 1800,
+  "rcond": 2.503831255649925e-09,
+  "reference": 99.22495736731294,
+  "metrics": {
+    "MaxST": {
+      "f1": 99.22495736731294,
+      "null_dim": 17,
+      "extra": 0,
+      "null_error": 5.011569128068462e-25,
+      "max_scatter": 5.011569128068462e-25
+    },
+    "Random": {
+      "f1": 99.44495154325976,
+      "null_dim": 13,
+      "extra": 4,
+      "cutoff_ratio": 0.7924164406485446,
+      "largest_selected_scatter": 1.150384615770789e-12,
+      "null_error": 3.4283565853403716e-23,
+      "max_scatter": 1.1503846168619165e-12
+    },
+    "k-means": {
+      "f1": 99.22495736731294,
+      "null_dim": 17,
+      "extra": 0,
+      "null_error": 1.5289077179915313e-19,
+      "max_scatter": 1.5289077179915313e-19
+    }
+  }
+}

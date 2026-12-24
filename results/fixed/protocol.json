@@ -1,0 +1,33 @@
+﻿{
+  "dataset": "N_BaIoT",
+  "model": "Spectral NFST",
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "mode": "fixed",
+  "grid": [
+    [
+      "QuantileTransformer",
+      -1,
+      {
+        "kernel": "l05_exponential_kernel",
+        "gamma": 0.001,
+        "n_components": 2
+      }
+    ]
+  ],
+  "outer_test_fraction": 0.2,
+  "inner_val_fraction": 0.2,
+  "offset": 101101,
+  "pool": "intersection of outer training row IDs",
+  "pool_size": 4618,
+  "n_train": 800,
+  "n_eval": 924,
+  "test_scored": false,
+  "data_sha256": "754b5d305b7af9d5cb61043a2bee5919c295bbf50e5f6e4596e4f2398247f8b6",
+  "reference_sha256": "5e50800e864658d97ea3edee938174afbb39853b0067f856521690f1ccdd528d",
+  "script_sha256": "563a4fc1e9f081739c97b9413983ff80ea1b3aad251dbc7709127998189fd939",
+  "selection": "fixed"
+}

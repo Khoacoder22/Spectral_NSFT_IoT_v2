@@ -1,0 +1,260 @@
+﻿{
+  "index": 0,
+  "scaler": "StandardScaler",
+  "lr": 0.0001,
+  "batch": 20,
+  "epochs": 20,
+  "val_mcc_mean": null,
+  "val_mcc_sd": null,
+  "model": "OpenMax",
+  "stage": "base",
+  "score": "p_unknown",
+  "native_rule": "unknown_or_low_confidence",
+  "alpha_rank": 4,
+  "tail_size": 20,
+  "distance": "eucos",
+  "tail_policy": "expand",
+  "adjusted_classes": 0,
+  "kernel": 20,
+  "channels": 10,
+  "hidden": 500,
+  "n_classes": 14,
+  "poly": -1,
+  "n_train": 8550,
+  "n_features": 42,
+  "n_cal": 2240,
+  "n_test": 3000,
+  "n_unknown": 200,
+  "n_known": 2800,
+  "target_krr_pct": 5.0,
+  "fit_seconds": 7.682172900007572,
+  "cnn_seconds": 7.650442300015129,
+  "weibull_seconds": 0.031730599992442876,
+  "calibration_seconds": 0.010982899984810501,
+  "predict_seconds": 0.014159500016830862,
+  "AUROC": 44.033392857142864,
+  "OS_F1": 60.144655943515836,
+  "threshold": 0.3858515834389706,
+  "NDR": 11.0,
+  "KRR": 3.4642857142857144,
+  "rejected_known": 97,
+  "rejected_unknown": 22,
+  "cal_reject_pct": 3.3482142857142856,
+  "cal_ties": 151,
+  "native_confidence_cutoff": 0.9,
+  "native_OS_F1": 34.91132205315085,
+  "native_NDR": 36.5,
+  "native_KRR": 66.0,
+  "tail_audit": [
+    {
+      "label": "0Normal",
+      "n_train": 640,
+      "n_correct": 254,
+      "source": "correct",
+      "size": 20,
+      "adjusted": false,
+      "params": [
+        1.0461276237014145,
+        37.84088780897667,
+        1.0,
+        1.0,
+        0.3567886265854309
+      ]
+    },
+    {
+      "label": "Backdoor",
+      "n_train": 614,
+      "n_correct": 483,
+      "source": "correct",
+      "size": 20,
+      "adjusted": false,
+      "params": [
+        1.0963944971037531,
+        10.405253887420745,
+        1.0,
+        1.0,
+        0.06130489321608336
+      ]
+    },
+    {
+      "label": "DDoS_HTTP",
+      "n_train": 608,
+      "n_correct": 433,
+      "source": "correct",
+      "size": 20,
+      "adjusted": false,
+      "params": [
+        1.0019391469568637,
+        460.3480459868069,
+        1.0,
+        1.0,
+        0.20641725531993305
+      ]
+    },
+    {
+      "label": "DDoS_ICMP",
+      "n_train": 608,
+      "n_correct": 580,
+      "source": "correct",
+      "size": 20,
+      "adjusted": false,
+      "params": [
+        1.1900898317187911,
+        12.294765132533174,
+        1.0,
+        1.0,
+        0.28371316015166753
+      ]
+    },
+    {
+      "label": "DDoS_UDP",
+      "n_train": 608,
+      "n_correct": 605,
+      "source": "correct",
+      "size": 20,
+      "adjusted": false,
+      "params": [
+        1.1313562871596892,
+        22.82510449904634,
+        1.0,
+        1.0,
+        0.51595712878463
+      ]
+    },
+    {
+      "label": "Fingerprinting",
+      "n_train": 608,
+      "n_correct": 514,
+      "source": "correct",
+      "size": 20,
+      "adjusted": false,
+      "params": [
+        1.016590263539012,
+        93.82750725790797,
+        1.0,
+        1.0,
+        0.47795685162293644
+      ]
+    },
+    {
+      "label": "MITM",
+      "n_train": 608,
+      "n_correct": 608,
+      "source": "correct",
+      "size": 20,
+      "adjusted": false,
+      "params": [
+        1.007967213506766,
+        346.45237776387813,
+        1.0,
+        1.0,
+        0.36917066626759654
+      ]
+    },
+    {
+      "label": "Password",
+      "n_train": 608,
+      "n_correct": 147,
+      "source": "correct",
+      "size": 20,
+      "adjusted": false,
+      "params": [
+        1.041481569274741,
+        62.95225005776289,
+        1.0,
+        1.0,
+        0.2943058295705833
+      ]
+    },
+    {
+      "label": "Port_Scanning",
+      "n_train": 608,
+      "n_correct": 603,
+      "source": "correct",
+      "size": 20,
+      "adjusted": false,
+      "params": [
+        1.0024789290491267,
+        204.34022654392894,
+        1.0,
+        1.0,
+        0.34454058796493703
+      ]
+    },
+    {
+      "label": "Ransomware",
+      "n_train": 608,
+      "n_correct": 418,
+      "source": "correct",
+      "size": 20,
+      "adjusted": false,
+      "params": [
+        1.2269306065205137,
+        14.57516851370536,
+        1.0,
+        1.0,
+        0.17251623195241916
+      ]
+    },
+    {
+      "label": "SQL_injection",
+      "n_train": 608,
+      "n_correct": 252,
+      "source": "correct",
+      "size": 20,
+      "adjusted": false,
+      "params": [
+        1.0094330005697207,
+        211.26900786383493,
+        1.0,
+        1.0,
+        0.22000157243944457
+      ]
+    },
+    {
+      "label": "Uploading",
+      "n_train": 608,
+      "n_correct": 206,
+      "source": "correct",
+      "size": 20,
+      "adjusted": false,
+      "params": [
+        1.1064507354643922,
+        21.214026957787787,
+        1.0,
+        1.0,
+        0.26627985273789534
+      ]
+    },
+    {
+      "label": "Vulnerability_scanner",
+      "n_train": 608,
+      "n_correct": 491,
+      "source": "correct",
+      "size": 20,
+      "adjusted": false,
+      "params": [
+        1.0353129200922824,
+        57.135136494213036,
+        1.0,
+        1.0,
+        0.1695630603016235
+      ]
+    },
+    {
+      "label": "XSS",
+      "n_train": 608,
+      "n_correct": 385,
+      "source": "correct",
+      "size": 20,
+      "adjusted": false,
+      "params": [
+        1.16600002532376,
+        23.430412298516273,
+        1.0,
+        1.0,
+        0.40627178693922367
+      ]
+    }
+  ]
+}

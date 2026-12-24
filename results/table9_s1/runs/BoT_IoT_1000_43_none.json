@@ -1,0 +1,1 @@
+{"dataset": "BoT_IoT_1000", "seed": 43, "params": {"gamma": 0.0122, "kernel": "l05_exponential_kernel", "n_components": 1}, "macro_f1": 99.07405886408478, "train": 7729, "test": 2024, "diag": {"null_dim": 5, "extra": 0}}

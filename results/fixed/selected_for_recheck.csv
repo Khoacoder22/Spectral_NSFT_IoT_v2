@@ -1,0 +1,4 @@
+﻿dataset,seed,model,scaler,poly,params,n_train,n_eval,index,mcc,macro_f1,accuracy,fit_seconds,predict_seconds
+N_BaIoT,42,Spectral NFST,QuantileTransformer,-1,"{""gamma"": 0.001, ""kernel"": ""l05_exponential_kernel"", ""n_components"": 2}",800,924,0,0.986628821116976,98.80778393292306,98.80952380952381,0.31300219999684487,0.1302505999992718
+N_BaIoT,43,Spectral NFST,QuantileTransformer,-1,"{""gamma"": 0.001, ""kernel"": ""l05_exponential_kernel"", ""n_components"": 2}",800,924,0,0.989058660282465,99.03040820258482,99.02597402597402,0.31288150000182213,0.1371106000005966
+N_BaIoT,44,Spectral NFST,QuantileTransformer,-1,"{""gamma"": 0.001, ""kernel"": ""l05_exponential_kernel"", ""n_components"": 2}",800,924,0,0.9902710610880427,99.13466579716929,99.13419913419914,0.3173629000011715,0.13605610000377055

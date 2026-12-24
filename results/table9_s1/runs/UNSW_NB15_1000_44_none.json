@@ -1,0 +1,1 @@
+{"dataset": "UNSW_NB15_1000", "seed": 44, "params": {"gamma": 0.074, "kernel": "l05_exponential_kernel", "n_components": 1}, "macro_f1": 54.05657910146087, "train": 5329, "test": 1435, "diag": {"null_dim": 3, "extra": 4, "cutoff_ratio": 0.8962527422047569, "largest_selected_scatter": 1.3303481977490214e-05}}

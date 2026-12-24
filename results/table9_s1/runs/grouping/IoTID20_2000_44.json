@@ -1,0 +1,42 @@
+{
+  "dataset": "IoTID20_2000",
+  "seed": 44,
+  "params": {
+    "gamma": 0.0007,
+    "kernel": "l05_exponential_kernel",
+    "n_components": 3
+  },
+  "ntrain": 7680,
+  "ntest": 2000,
+  "rcond": 1.438305042275463e-12,
+  "reference": 91.38015988422457,
+  "metrics": {
+    "MaxST": {
+      "f1": 92.43368124686826,
+      "null_dim": 13,
+      "extra": 1,
+      "cutoff_ratio": 0.5017509984288407,
+      "largest_selected_scatter": 6.631162643012106e-16,
+      "null_error": 3.821237187859627e-22,
+      "max_scatter": 6.631162324939924e-16
+    },
+    "Random": {
+      "f1": 83.2040813954432,
+      "null_dim": 12,
+      "extra": 2,
+      "cutoff_ratio": 0.5771398929747464,
+      "largest_selected_scatter": 3.278205143215442e-15,
+      "null_error": 2.2441802550692953e-18,
+      "max_scatter": 3.2782260256430498e-15
+    },
+    "k-means": {
+      "f1": 92.33355507756838,
+      "null_dim": 13,
+      "extra": 1,
+      "cutoff_ratio": 0.4979499446482456,
+      "largest_selected_scatter": 6.638181718958885e-16,
+      "null_error": 1.2420732020820985e-18,
+      "max_scatter": 6.638483216130451e-16
+    }
+  }
+}

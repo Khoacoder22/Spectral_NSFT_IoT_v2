@@ -1,0 +1,1 @@
+{"dataset": "ToN_IoT_2000", "seed": 43, "params": {"n_components": 2, "gamma": 0.00124, "kernel": "l05_exponential_kernel"}, "ntrain": 13836, "ntest": 3621, "reference": 99.5936990367526, "rank": 13481, "metrics": {"MaxST": {"f1": 99.5936990367526}, "Random": {"f1": 99.46841198996624}, "k-means": {"f1": 99.51931850478951}, "None": {"f1": 99.4377983699672}}}

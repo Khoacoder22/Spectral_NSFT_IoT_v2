@@ -1,0 +1,36 @@
+{
+  "dataset": "5G_NIDD_1000",
+  "seed": 43,
+  "params": {
+    "gamma": 0.053,
+    "kernel": "l05_exponential_kernel",
+    "n_components": 2
+  },
+  "ntrain": 6880,
+  "ntest": 1800,
+  "rcond": 3.35842833857256e-08,
+  "reference": 99.66707503351758,
+  "metrics": {
+    "MaxST": {
+      "f1": 99.66707503351758,
+      "null_dim": 17,
+      "extra": 0,
+      "null_error": 1.7455519749491046e-26,
+      "max_scatter": 1.7455519749491046e-26
+    },
+    "Random": {
+      "f1": 99.72235660319242,
+      "null_dim": 17,
+      "extra": 0,
+      "null_error": 9.570008696020842e-23,
+      "max_scatter": 9.570008696020842e-23
+    },
+    "k-means": {
+      "f1": 99.72235660319242,
+      "null_dim": 17,
+      "extra": 0,
+      "null_error": 2.9241286347078516e-25,
+      "max_scatter": 2.9241286347078516e-25
+    }
+  }
+}

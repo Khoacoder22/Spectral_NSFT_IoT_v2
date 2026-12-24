@@ -1,0 +1,1 @@
+{"dataset": "Edge_IIoTset_1000", "seed": 44, "params": {"n_components": 5, "gamma": 0.0015, "kernel": "l05_exponential_kernel"}, "ntrain": 11440, "ntest": 3000, "reference": 82.62527796844526, "rank": 10530, "metrics": {"MaxST": {"f1": 82.62527796844526}, "Random": {"f1": 53.122746643143756}, "k-means": {"f1": 80.67830479936708}, "None": {"f1": 50.14960816192716}}}

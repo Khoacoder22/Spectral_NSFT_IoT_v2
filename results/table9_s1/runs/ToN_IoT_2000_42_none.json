@@ -1,0 +1,1 @@
+{"dataset": "ToN_IoT_2000", "seed": 42, "params": {"gamma": 0.00124, "kernel": "l05_exponential_kernel", "n_components": 1}, "macro_f1": 99.28066257128127, "train": 13836, "test": 3621, "diag": {"null_dim": 7, "extra": 0}}

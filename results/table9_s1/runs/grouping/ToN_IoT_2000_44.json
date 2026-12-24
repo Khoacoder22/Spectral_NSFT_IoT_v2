@@ -1,0 +1,38 @@
+{
+  "dataset": "ToN_IoT_2000",
+  "seed": 44,
+  "params": {
+    "gamma": 0.00124,
+    "kernel": "l05_exponential_kernel",
+    "n_components": 2
+  },
+  "ntrain": 13836,
+  "ntest": 3621,
+  "rcond": 7.163364900819255e-14,
+  "reference": 98.7936691353887,
+  "metrics": {
+    "MaxST": {
+      "f1": 99.29134597116074,
+      "null_dim": 15,
+      "extra": 0,
+      "null_error": 8.671999280546909e-23,
+      "max_scatter": 8.671999280546909e-23
+    },
+    "Random": {
+      "f1": 99.32530964293346,
+      "null_dim": 12,
+      "extra": 3,
+      "cutoff_ratio": 0.5206375120924575,
+      "largest_selected_scatter": 2.1755917120127267e-17,
+      "null_error": 2.2112568207988227e-21,
+      "max_scatter": 2.1755930636159594e-17
+    },
+    "k-means": {
+      "f1": 99.27091959210405,
+      "null_dim": 15,
+      "extra": 0,
+      "null_error": 2.5085406718983853e-17,
+      "max_scatter": 2.5085406718983853e-17
+    }
+  }
+}

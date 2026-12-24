@@ -1,0 +1,155 @@
+﻿{
+  "index": 0,
+  "scaler": "StandardScaler",
+  "lr": 0.0001,
+  "batch": 20,
+  "epochs": 20,
+  "val_mcc_mean": null,
+  "val_mcc_sd": null,
+  "model": "OpenMax",
+  "stage": "base",
+  "score": "p_unknown",
+  "native_rule": "unknown_or_low_confidence",
+  "alpha_rank": 4,
+  "tail_size": 20,
+  "distance": "eucos",
+  "tail_policy": "strict",
+  "adjusted_classes": 0,
+  "kernel": 20,
+  "channels": 10,
+  "hidden": 500,
+  "n_classes": 7,
+  "poly": -1,
+  "n_train": 9852,
+  "n_features": 41,
+  "n_cal": 2577,
+  "n_test": 3621,
+  "n_unknown": 400,
+  "n_known": 3221,
+  "target_krr_pct": 5.0,
+  "fit_seconds": 8.35172119998606,
+  "cnn_seconds": 8.319125499983784,
+  "weibull_seconds": 0.03259570000227541,
+  "calibration_seconds": 0.011186300020199269,
+  "predict_seconds": 0.015556300000753254,
+  "AUROC": 75.2210493635517,
+  "OS_F1": 64.53921504078272,
+  "threshold": 0.11511809973563501,
+  "NDR": 0.25,
+  "KRR": 3.9118286246507297,
+  "rejected_known": 126,
+  "rejected_unknown": 1,
+  "cal_reject_pct": 5.005820721769499,
+  "cal_ties": 0,
+  "native_confidence_cutoff": 0.9,
+  "native_OS_F1": 58.10343682334306,
+  "native_NDR": 45.0,
+  "native_KRR": 36.19993790748215,
+  "tail_audit": [
+    {
+      "label": "0Normal",
+      "n_train": 1280,
+      "n_correct": 1029,
+      "source": "correct",
+      "size": 20,
+      "adjusted": false,
+      "params": [
+        1.0691552599523493,
+        16.591493380875836,
+        1.0,
+        1.0,
+        0.5332145121786573
+      ]
+    },
+    {
+      "label": "BruteForce",
+      "n_train": 725,
+      "n_correct": 95,
+      "source": "correct",
+      "size": 20,
+      "adjusted": false,
+      "params": [
+        1.0080214825217608,
+        268.2438019247231,
+        1.0,
+        1.0,
+        0.08532930230680165
+      ]
+    },
+    {
+      "label": "DDoS",
+      "n_train": 1216,
+      "n_correct": 1125,
+      "source": "correct",
+      "size": 20,
+      "adjusted": false,
+      "params": [
+        1.254344004936665,
+        6.608167553185693,
+        1.0,
+        1.0,
+        0.40421257101214125
+      ]
+    },
+    {
+      "label": "MITM",
+      "n_train": 639,
+      "n_correct": 526,
+      "source": "correct",
+      "size": 20,
+      "adjusted": false,
+      "params": [
+        1.057802921011003,
+        17.214856405534455,
+        1.0,
+        1.0,
+        0.4002243835457353
+      ]
+    },
+    {
+      "label": "Malware",
+      "n_train": 2432,
+      "n_correct": 2431,
+      "source": "correct",
+      "size": 20,
+      "adjusted": false,
+      "params": [
+        1.0220811541274535,
+        120.49137519983643,
+        1.0,
+        1.0,
+        0.6696765075569853
+      ]
+    },
+    {
+      "label": "Scan",
+      "n_train": 1128,
+      "n_correct": 1128,
+      "source": "correct",
+      "size": 20,
+      "adjusted": false,
+      "params": [
+        1.0236299108195608,
+        66.8619028027739,
+        1.0,
+        1.0,
+        0.1916352178891556
+      ]
+    },
+    {
+      "label": "WebAttack",
+      "n_train": 2432,
+      "n_correct": 2352,
+      "source": "correct",
+      "size": 20,
+      "adjusted": false,
+      "params": [
+        1.0109455360065775,
+        278.19661640050333,
+        1.0,
+        1.0,
+        0.36891037197476295
+      ]
+    }
+  ]
+}

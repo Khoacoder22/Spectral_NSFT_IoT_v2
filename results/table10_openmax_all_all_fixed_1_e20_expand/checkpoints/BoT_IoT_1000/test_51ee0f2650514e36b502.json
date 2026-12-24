@@ -1,0 +1,125 @@
+﻿{
+  "index": 0,
+  "scaler": "StandardScaler",
+  "lr": 0.0001,
+  "batch": 20,
+  "epochs": 20,
+  "val_mcc_mean": null,
+  "val_mcc_sd": null,
+  "model": "OpenMax",
+  "stage": "base",
+  "score": "p_unknown",
+  "native_rule": "unknown_or_low_confidence",
+  "alpha_rank": 4,
+  "tail_size": 20,
+  "distance": "eucos",
+  "tail_policy": "strict",
+  "adjusted_classes": 0,
+  "kernel": 20,
+  "channels": 10,
+  "hidden": 500,
+  "n_classes": 5,
+  "poly": -1,
+  "n_train": 4967,
+  "n_features": 22,
+  "n_cal": 1299,
+  "n_test": 2024,
+  "n_unknown": 400,
+  "n_known": 1624,
+  "target_krr_pct": 5.0,
+  "fit_seconds": 6.319056100037415,
+  "cnn_seconds": 6.306865699996706,
+  "weibull_seconds": 0.012190400040708482,
+  "calibration_seconds": 0.005593099980615079,
+  "predict_seconds": 0.007862199970986694,
+  "AUROC": 88.06403940886699,
+  "OS_F1": 83.77144062232374,
+  "threshold": 0.013113852460729726,
+  "NDR": 46.0,
+  "KRR": 5.357142857142857,
+  "rejected_known": 87,
+  "rejected_unknown": 184,
+  "cal_reject_pct": 5.003849114703618,
+  "cal_ties": 0,
+  "native_confidence_cutoff": 0.9,
+  "native_OS_F1": 84.14578577526046,
+  "native_NDR": 48.5,
+  "native_KRR": 5.4802955665024635,
+  "tail_audit": [
+    {
+      "label": "0Normal",
+      "n_train": 640,
+      "n_correct": 635,
+      "source": "correct",
+      "size": 20,
+      "adjusted": false,
+      "params": [
+        1.1809699906112596,
+        7.461360220127611,
+        1.0,
+        1.0,
+        0.3278649250266771
+      ]
+    },
+    {
+      "label": "HTTP",
+      "n_train": 1216,
+      "n_correct": 1213,
+      "source": "correct",
+      "size": 20,
+      "adjusted": false,
+      "params": [
+        1.0376509579199944,
+        50.36539737923512,
+        1.0,
+        1.0,
+        0.2841889287077598
+      ]
+    },
+    {
+      "label": "TCP",
+      "n_train": 1216,
+      "n_correct": 1207,
+      "source": "correct",
+      "size": 20,
+      "adjusted": false,
+      "params": [
+        1.0501896957871668,
+        35.207650314419666,
+        1.0,
+        1.0,
+        0.31111838610555137
+      ]
+    },
+    {
+      "label": "scan",
+      "n_train": 1216,
+      "n_correct": 1210,
+      "source": "correct",
+      "size": 20,
+      "adjusted": false,
+      "params": [
+        1.0659492993246393,
+        18.283124825116673,
+        1.0,
+        1.0,
+        0.5875311039896141
+      ]
+    },
+    {
+      "label": "theft",
+      "n_train": 679,
+      "n_correct": 679,
+      "source": "correct",
+      "size": 20,
+      "adjusted": false,
+      "params": [
+        1.2494372737082435,
+        8.856163016178929,
+        1.0,
+        1.0,
+        0.2782165323034337
+      ]
+    }
+  ]
+}

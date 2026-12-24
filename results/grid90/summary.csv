@@ -1,0 +1,2 @@
+﻿dataset,model,index,n_train,n_eval,scaler,poly,gamma,q,n_seeds,mcc_mean,macro_f1_mean,accuracy_mean,fit_seconds_mean,predict_seconds_mean,mcc_sd
+N_BaIoT,Spectral NFST,3,800,924,QuantileTransformer,-1,0.001,5,3,0.9898730483151775,99.10006019709627,99.0981240981241,0.5607577666693638,0.3168686333325847,0.0006882374561455399

@@ -131,11 +131,50 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--plan", action="store_true")
     parser.add_argument("--allow-paging", action="store_true")
+    parser.add_argument("--nbaiot-924", action="store_true")
     args = parser.parse_args()
     repo = Path.cwd()
     if not (repo / "code" / "run_table7_spectral_fullgrid.py").is_file():
         parser.error("Run from the Spectral-NFST repository root.")
     sys.path.insert(0, str(repo / "code"))
+    if args.nbaiot_924:
+        import run_table7_s1_equal_tuning as s1
+        from run_adaptive_maxst_s1 import split_data
+        from threadpoolctl import threadpool_limits
+
+        df, _ = s1.load_dataset("N_BaIoT", limit=1000)
+        scaler, poly, gamma, (q,) = CONFIGS["N_BaIoT"]
+
+        params = {"gamma": gamma, "n_components": q}
+        rows = []
+
+        with threadpool_limits(limits=1):
+            for seed in SEEDS:
+                raw = split_data(df, seed, "validation")
+
+                if len(raw[3]) != 924:
+                    raise ValueError("Expected 924 validation samples")
+
+                if args.plan:
+                    print(seed, "validation=924", "q=", q)
+                    continue
+
+                data = s1.prepare(
+                    raw, scaler, poly, seed, validation=True
+                )
+
+                if (len(data[1]), len(data[3])) != (800, 924):
+                    raise ValueError("Expected 800 fit and 924 validation")
+
+                score = s1.fit_score(MODEL, params, data, seed)
+                rows.append(score)
+                print(seed, "fit=800 val=924", score)
+
+        if rows:
+            for key in s1.METRICS:
+                print(key, round(mean(row[key] for row in rows), 6))
+
+        return 0
     import run_table7_spectral_fullgrid as runner
 
     results = repo / "results"

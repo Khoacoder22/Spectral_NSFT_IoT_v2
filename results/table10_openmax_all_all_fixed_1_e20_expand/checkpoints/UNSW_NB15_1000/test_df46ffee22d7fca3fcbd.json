@@ -1,0 +1,155 @@
+﻿{
+  "index": 0,
+  "scaler": "StandardScaler",
+  "lr": 0.0001,
+  "batch": 20,
+  "epochs": 20,
+  "val_mcc_mean": null,
+  "val_mcc_sd": null,
+  "model": "OpenMax",
+  "stage": "base",
+  "score": "p_unknown",
+  "native_rule": "unknown_or_low_confidence",
+  "alpha_rank": 4,
+  "tail_size": 20,
+  "distance": "eucos",
+  "tail_policy": "expand",
+  "adjusted_classes": 0,
+  "kernel": 20,
+  "channels": 10,
+  "hidden": 500,
+  "n_classes": 7,
+  "poly": -1,
+  "n_train": 3786,
+  "n_features": 44,
+  "n_cal": 988,
+  "n_test": 1435,
+  "n_unknown": 200,
+  "n_known": 1235,
+  "target_krr_pct": 5.0,
+  "fit_seconds": 3.5205789000028744,
+  "cnn_seconds": 3.5047399000031874,
+  "weibull_seconds": 0.015838999999687076,
+  "calibration_seconds": 0.00524339999537915,
+  "predict_seconds": 0.007097199966665357,
+  "AUROC": 72.15991902834008,
+  "OS_F1": 41.66730232672064,
+  "threshold": 0.2483904392909946,
+  "NDR": 17.0,
+  "KRR": 5.263157894736842,
+  "rejected_known": 65,
+  "rejected_unknown": 34,
+  "cal_reject_pct": 5.060728744939271,
+  "cal_ties": 0,
+  "native_confidence_cutoff": 0.9,
+  "native_OS_F1": 26.119766676908498,
+  "native_NDR": 98.0,
+  "native_KRR": 77.65182186234819,
+  "tail_audit": [
+    {
+      "label": "0Normal",
+      "n_train": 640,
+      "n_correct": 634,
+      "source": "correct",
+      "size": 20,
+      "adjusted": false,
+      "params": [
+        1.1085986337623537,
+        10.734494554374455,
+        1.0,
+        1.0,
+        0.2858089347988928
+      ]
+    },
+    {
+      "label": "Analysis",
+      "n_train": 608,
+      "n_correct": 335,
+      "source": "correct",
+      "size": 20,
+      "adjusted": false,
+      "params": [
+        1.0615465856390178,
+        21.41788442990094,
+        1.0,
+        1.0,
+        0.44228589708551813
+      ]
+    },
+    {
+      "label": "Backdoor",
+      "n_train": 608,
+      "n_correct": 372,
+      "source": "correct",
+      "size": 20,
+      "adjusted": false,
+      "params": [
+        1.1585035871753637,
+        12.891020188030616,
+        1.0,
+        1.0,
+        0.6457341990108592
+      ]
+    },
+    {
+      "label": "Exploits",
+      "n_train": 609,
+      "n_correct": 356,
+      "source": "correct",
+      "size": 20,
+      "adjusted": false,
+      "params": [
+        1.0960373774329233,
+        12.083494593223,
+        1.0,
+        1.0,
+        0.7516143131088527
+      ]
+    },
+    {
+      "label": "Fuzzers",
+      "n_train": 608,
+      "n_correct": 121,
+      "source": "correct",
+      "size": 20,
+      "adjusted": false,
+      "params": [
+        1.1442256297838218,
+        14.257107480161876,
+        1.0,
+        1.0,
+        0.37861388652383227
+      ]
+    },
+    {
+      "label": "Reconnaissance",
+      "n_train": 608,
+      "n_correct": 505,
+      "source": "correct",
+      "size": 20,
+      "adjusted": false,
+      "params": [
+        1.1194971395377784,
+        13.56708463616565,
+        1.0,
+        1.0,
+        0.4302496145526489
+      ]
+    },
+    {
+      "label": "Worms",
+      "n_train": 105,
+      "n_correct": 50,
+      "source": "correct",
+      "size": 20,
+      "adjusted": false,
+      "params": [
+        1.0926252899652398,
+        16.714318607506286,
+        1.0,
+        1.0,
+        0.2956234425237686
+      ]
+    }
+  ]
+}

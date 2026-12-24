@@ -1,0 +1,170 @@
+﻿{
+  "index": 0,
+  "scaler": "StandardScaler",
+  "lr": 0.0001,
+  "batch": 20,
+  "epochs": 20,
+  "val_mcc_mean": null,
+  "val_mcc_sd": null,
+  "model": "OpenMax",
+  "stage": "base",
+  "score": "p_unknown",
+  "native_rule": "unknown_or_low_confidence",
+  "alpha_rank": 4,
+  "tail_size": 20,
+  "distance": "eucos",
+  "tail_policy": "expand",
+  "adjusted_classes": 0,
+  "kernel": 20,
+  "channels": 10,
+  "hidden": 500,
+  "n_classes": 8,
+  "poly": -1,
+  "n_train": 4896,
+  "n_features": 48,
+  "n_cal": 1280,
+  "n_test": 1800,
+  "n_unknown": 200,
+  "n_known": 1600,
+  "target_krr_pct": 5.0,
+  "fit_seconds": 4.762074600032065,
+  "cnn_seconds": 4.740603899990674,
+  "weibull_seconds": 0.021470700041390955,
+  "calibration_seconds": 0.00751019996823743,
+  "predict_seconds": 0.009707599994726479,
+  "AUROC": 73.015625,
+  "OS_F1": 87.58568284800728,
+  "threshold": 0.01178806642845539,
+  "NDR": 38.5,
+  "KRR": 5.9375,
+  "rejected_known": 95,
+  "rejected_unknown": 77,
+  "cal_reject_pct": 5.0,
+  "cal_ties": 0,
+  "native_confidence_cutoff": 0.9,
+  "native_OS_F1": 86.24590527770492,
+  "native_NDR": 24.5,
+  "native_KRR": 5.25,
+  "tail_audit": [
+    {
+      "label": "0Normal",
+      "n_train": 640,
+      "n_correct": 628,
+      "source": "correct",
+      "size": 20,
+      "adjusted": false,
+      "params": [
+        1.1125829980475515,
+        16.105783461311322,
+        1.0,
+        1.0,
+        0.3990038676023017
+      ]
+    },
+    {
+      "label": "ICMPFlood",
+      "n_train": 608,
+      "n_correct": 608,
+      "source": "correct",
+      "size": 20,
+      "adjusted": false,
+      "params": [
+        1.000691575749173,
+        2584.2834082596687,
+        1.0,
+        1.0,
+        0.010374237695256729
+      ]
+    },
+    {
+      "label": "SYNFlood",
+      "n_train": 608,
+      "n_correct": 608,
+      "source": "correct",
+      "size": 20,
+      "adjusted": false,
+      "params": [
+        1.0211913801243082,
+        102.70848127165257,
+        1.0,
+        1.0,
+        0.34500448109157306
+      ]
+    },
+    {
+      "label": "SYNScan",
+      "n_train": 608,
+      "n_correct": 608,
+      "source": "correct",
+      "size": 20,
+      "adjusted": false,
+      "params": [
+        1.0531750343168684,
+        49.2758441431066,
+        1.0,
+        1.0,
+        0.2673256574531714
+      ]
+    },
+    {
+      "label": "SlowrateDoS",
+      "n_train": 608,
+      "n_correct": 608,
+      "source": "correct",
+      "size": 20,
+      "adjusted": false,
+      "params": [
+        1.0469791225627427,
+        34.451419006498654,
+        1.0,
+        1.0,
+        0.2548951530217711
+      ]
+    },
+    {
+      "label": "TCPConnectScan",
+      "n_train": 608,
+      "n_correct": 608,
+      "source": "correct",
+      "size": 20,
+      "adjusted": false,
+      "params": [
+        1.008857117879437,
+        127.56941889938874,
+        1.0,
+        1.0,
+        0.060237091398223995
+      ]
+    },
+    {
+      "label": "UDPFlood",
+      "n_train": 608,
+      "n_correct": 608,
+      "source": "correct",
+      "size": 20,
+      "adjusted": false,
+      "params": [
+        1.0263205594495246,
+        70.62125886593428,
+        1.0,
+        1.0,
+        0.2755986448347595
+      ]
+    },
+    {
+      "label": "UDPScan",
+      "n_train": 608,
+      "n_correct": 608,
+      "source": "correct",
+      "size": 20,
+      "adjusted": false,
+      "params": [
+        1.0005110320218191,
+        3211.171683868584,
+        1.0,
+        1.0,
+        0.19534412217245178
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+{"dataset": "Edge_IIoTset_1000", "seed": 44, "params": {"gamma": 0.0015, "kernel": "l05_exponential_kernel", "n_components": 1}, "macro_f1": 43.99842088526178, "train": 11440, "test": 3000, "diag": {"null_dim": 5, "extra": 9, "cutoff_ratio": 0.9295097542316191, "largest_selected_scatter": 3.460735285233278e-12}}

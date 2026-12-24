@@ -1,0 +1,1 @@
+{"dataset": "CIC_IoT2023_1000", "seed": 44, "params": {"gamma": 0.072, "kernel": "l05_exponential_kernel", "n_components": 1}, "macro_f1": 96.31870427624607, "train": 7640, "test": 2000, "diag": {"null_dim": 5, "extra": 0}}

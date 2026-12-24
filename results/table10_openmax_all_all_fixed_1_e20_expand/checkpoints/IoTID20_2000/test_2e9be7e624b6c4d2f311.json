@@ -1,0 +1,110 @@
+﻿{
+  "index": 0,
+  "scaler": "StandardScaler",
+  "lr": 0.0001,
+  "batch": 20,
+  "epochs": 20,
+  "val_mcc_mean": null,
+  "val_mcc_sd": null,
+  "model": "OpenMax",
+  "stage": "base",
+  "score": "p_unknown",
+  "native_rule": "unknown_or_low_confidence",
+  "alpha_rank": 4,
+  "tail_size": 20,
+  "distance": "eucos",
+  "tail_policy": "strict",
+  "adjusted_classes": 0,
+  "kernel": 20,
+  "channels": 10,
+  "hidden": 500,
+  "n_classes": 4,
+  "poly": -1,
+  "n_train": 4928,
+  "n_features": 79,
+  "n_cal": 1280,
+  "n_test": 2000,
+  "n_unknown": 400,
+  "n_known": 1600,
+  "target_krr_pct": 5.0,
+  "fit_seconds": 15.818067500018515,
+  "cnn_seconds": 15.722113900003023,
+  "weibull_seconds": 0.09595360001549125,
+  "calibration_seconds": 0.028326299972832203,
+  "predict_seconds": 0.041406999982427806,
+  "AUROC": 77.26546875,
+  "OS_F1": 66.02924214158146,
+  "threshold": 0.013291389118680783,
+  "NDR": 9.0,
+  "KRR": 5.8125,
+  "rejected_known": 93,
+  "rejected_unknown": 36,
+  "cal_reject_pct": 5.0,
+  "cal_ties": 0,
+  "native_confidence_cutoff": 0.9,
+  "native_OS_F1": 68.79691785604835,
+  "native_NDR": 82.75,
+  "native_KRR": 31.125000000000004,
+  "tail_audit": [
+    {
+      "label": "0Normal",
+      "n_train": 1280,
+      "n_correct": 1193,
+      "source": "correct",
+      "size": 20,
+      "adjusted": false,
+      "params": [
+        1.0355876930490635,
+        72.20275470822872,
+        1.0,
+        1.0,
+        0.3664676850319361
+      ]
+    },
+    {
+      "label": "DoS",
+      "n_train": 1216,
+      "n_correct": 1216,
+      "source": "correct",
+      "size": 20,
+      "adjusted": false,
+      "params": [
+        1.0595462077339532,
+        21.542106152616025,
+        1.0,
+        1.0,
+        0.1516892779726624
+      ]
+    },
+    {
+      "label": "Mirai",
+      "n_train": 1216,
+      "n_correct": 959,
+      "source": "correct",
+      "size": 20,
+      "adjusted": false,
+      "params": [
+        1.117438429675975,
+        14.03887430253486,
+        1.0,
+        1.0,
+        0.5253210200655032
+      ]
+    },
+    {
+      "label": "Scan",
+      "n_train": 1216,
+      "n_correct": 1068,
+      "source": "correct",
+      "size": 20,
+      "adjusted": false,
+      "params": [
+        1.0175416396351518,
+        68.39008308928553,
+        1.0,
+        1.0,
+        0.2645148011395463
+      ]
+    }
+  ]
+}

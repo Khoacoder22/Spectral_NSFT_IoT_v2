@@ -1,0 +1,42 @@
+{
+  "dataset": "UNSW_NB15_1000",
+  "seed": 43,
+  "params": {
+    "gamma": 0.074,
+    "kernel": "l05_exponential_kernel",
+    "n_components": 2
+  },
+  "ntrain": 5331,
+  "ntest": 1435,
+  "rcond": 9.521180169683343e-07,
+  "reference": 62.30372781230017,
+  "metrics": {
+    "MaxST": {
+      "f1": 62.30372781230017,
+      "null_dim": 11,
+      "extra": 4,
+      "cutoff_ratio": 0.9605672863464273,
+      "largest_selected_scatter": 1.3783637131575639e-05,
+      "null_error": 1.9825492032643096e-27,
+      "max_scatter": 1.3783637131579402e-05
+    },
+    "Random": {
+      "f1": 52.682624685725266,
+      "null_dim": 6,
+      "extra": 9,
+      "cutoff_ratio": 0.8639814624873817,
+      "largest_selected_scatter": 1.9441728779701757e-05,
+      "null_error": 3.1228416704154896e-25,
+      "max_scatter": 1.9441728779695312e-05
+    },
+    "k-means": {
+      "f1": 62.30372781230017,
+      "null_dim": 11,
+      "extra": 4,
+      "cutoff_ratio": 0.9605672863464239,
+      "largest_selected_scatter": 1.378363713157563e-05,
+      "null_error": 1.476283909961768e-24,
+      "max_scatter": 1.3783637131579283e-05
+    }
+  }
+}

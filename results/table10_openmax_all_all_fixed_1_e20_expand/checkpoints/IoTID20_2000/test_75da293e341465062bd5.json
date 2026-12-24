@@ -1,0 +1,110 @@
+﻿{
+  "index": 0,
+  "scaler": "StandardScaler",
+  "lr": 0.0001,
+  "batch": 20,
+  "epochs": 20,
+  "val_mcc_mean": null,
+  "val_mcc_sd": null,
+  "model": "OpenMax",
+  "stage": "base",
+  "score": "p_unknown",
+  "native_rule": "unknown_or_low_confidence",
+  "alpha_rank": 4,
+  "tail_size": 20,
+  "distance": "eucos",
+  "tail_policy": "strict",
+  "adjusted_classes": 0,
+  "kernel": 20,
+  "channels": 10,
+  "hidden": 500,
+  "n_classes": 4,
+  "poly": -1,
+  "n_train": 4928,
+  "n_features": 79,
+  "n_cal": 1280,
+  "n_test": 2000,
+  "n_unknown": 400,
+  "n_known": 1600,
+  "target_krr_pct": 5.0,
+  "fit_seconds": 16.06180550000863,
+  "cnn_seconds": 15.96251789998496,
+  "weibull_seconds": 0.09928760002367198,
+  "calibration_seconds": 0.029050899960566312,
+  "predict_seconds": 0.04426480003166944,
+  "AUROC": 82.32000000000001,
+  "OS_F1": 66.66716495916701,
+  "threshold": 0.018801391419836333,
+  "NDR": 8.5,
+  "KRR": 5.25,
+  "rejected_known": 84,
+  "rejected_unknown": 34,
+  "cal_reject_pct": 5.0,
+  "cal_ties": 0,
+  "native_confidence_cutoff": 0.9,
+  "native_OS_F1": 67.92510477851175,
+  "native_NDR": 74.25,
+  "native_KRR": 31.1875,
+  "tail_audit": [
+    {
+      "label": "0Normal",
+      "n_train": 1280,
+      "n_correct": 1190,
+      "source": "correct",
+      "size": 20,
+      "adjusted": false,
+      "params": [
+        1.1139382540635099,
+        37.81585441222965,
+        1.0,
+        1.0,
+        0.3970300701094217
+      ]
+    },
+    {
+      "label": "DoS",
+      "n_train": 1216,
+      "n_correct": 1216,
+      "source": "correct",
+      "size": 20,
+      "adjusted": false,
+      "params": [
+        1.1037346203008,
+        14.612284584913189,
+        1.0,
+        1.0,
+        0.17944021285328204
+      ]
+    },
+    {
+      "label": "MITM ARP Spoofing",
+      "n_train": 1216,
+      "n_correct": 1085,
+      "source": "correct",
+      "size": 20,
+      "adjusted": false,
+      "params": [
+        1.0300196073510524,
+        56.85039918554202,
+        1.0,
+        1.0,
+        0.19518248212531256
+      ]
+    },
+    {
+      "label": "Mirai",
+      "n_train": 1216,
+      "n_correct": 978,
+      "source": "correct",
+      "size": 20,
+      "adjusted": false,
+      "params": [
+        1.070143622895938,
+        20.29376489643122,
+        1.0,
+        1.0,
+        0.4691615552199342
+      ]
+    }
+  ]
+}

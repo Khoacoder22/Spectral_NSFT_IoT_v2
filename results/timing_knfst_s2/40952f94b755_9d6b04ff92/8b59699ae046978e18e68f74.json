@@ -1,0 +1,1 @@
+{"fit_seconds": 615.8672129999613, "calibration_seconds": 0.6115000999998301, "predict_seconds": 0.7303605999913998, "max_metric_delta_pp": 0.0, "AUROC": 96.20321428571428, "OS_F1": 49.35243368569953, "NDR": 87.5, "KRR": 5.392857142857143}

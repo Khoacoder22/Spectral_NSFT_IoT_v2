@@ -1,0 +1,28 @@
+﻿{
+  "dataset": "UNSW_NB15_1000",
+  "model": "Spectral NFST",
+  "protocol": "class",
+  "scaler": "QuantileTransformer",
+  "poly": 0,
+  "kernel": "l05_exponential_kernel",
+  "gamma": 0.074,
+  "Q": 2,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "attacks": [
+    "Analysis",
+    "Backdoor",
+    "Exploits",
+    "Fuzzers",
+    "Reconnaissance",
+    "Shellcode",
+    "Worms"
+  ],
+  "target_krr_pct": 5.0,
+  "data_hash": "0b506764e6ecd4297a7e4adae7a1734ef8a1d75085fbfe2d836ea6519aae0f44",
+  "source_hash": "40952f94b7556a4ed93c6e76ec3e751b1f1604c0035b6a01ec571e51c1eaf95c",
+  "script_hash": "1780f6af4b6a632f4267fe12ca0717996844549ee9c81da53514c2f76ff33262"
+}

@@ -1,0 +1,9 @@
+﻿dataset,model,selection,held_out,outer_seed,index,scaler,lr,batch,epochs,val_mcc_mean,val_mcc_sd
+BoT_IoT_1000,OpenMax,fixed,,,0,StandardScaler,0.0001,20,20,,
+IoTID20_2000,OpenMax,fixed,,,0,StandardScaler,0.0001,20,20,,
+ToN_IoT_2000,OpenMax,fixed,,,0,StandardScaler,0.0001,20,20,,
+N_BaIoT_1000,OpenMax,fixed,,,0,StandardScaler,0.0001,20,20,,
+CIC_IoT2023_1000,OpenMax,fixed,,,0,StandardScaler,0.0001,20,20,,
+Edge_IIoTset_1000,OpenMax,fixed,,,0,StandardScaler,0.0001,20,20,,
+5G_NIDD_1000,OpenMax,fixed,,,0,StandardScaler,0.0001,20,20,,
+UNSW_NB15_1000,OpenMax,fixed,,,0,StandardScaler,0.0001,20,20,,

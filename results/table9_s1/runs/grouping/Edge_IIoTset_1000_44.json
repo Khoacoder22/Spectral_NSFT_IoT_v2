@@ -1,0 +1,42 @@
+{
+  "dataset": "Edge_IIoTset_1000",
+  "seed": 44,
+  "params": {
+    "gamma": 0.0015,
+    "kernel": "l05_exponential_kernel",
+    "n_components": 5
+  },
+  "ntrain": 11440,
+  "ntest": 3000,
+  "rcond": 2.085796900206006e-12,
+  "reference": 82.62527796844526,
+  "metrics": {
+    "MaxST": {
+      "f1": 80.15774289831408,
+      "null_dim": 61,
+      "extra": 13,
+      "cutoff_ratio": 0.8655815794635625,
+      "largest_selected_scatter": 4.404946556221141e-12,
+      "null_error": 7.789488183706997e-21,
+      "max_scatter": 4.4049465541167484e-12
+    },
+    "Random": {
+      "f1": 53.43284374192309,
+      "null_dim": 37,
+      "extra": 37,
+      "cutoff_ratio": 0.99728459392537,
+      "largest_selected_scatter": 3.700304011405481e-11,
+      "null_error": 1.588998084151819e-20,
+      "max_scatter": 3.700304011668645e-11
+    },
+    "k-means": {
+      "f1": 80.32519206962037,
+      "null_dim": 61,
+      "extra": 13,
+      "cutoff_ratio": 0.8712480103634798,
+      "largest_selected_scatter": 4.43156656307488e-12,
+      "null_error": 1.7719603328791928e-18,
+      "max_scatter": 4.4315665607414725e-12
+    }
+  }
+}

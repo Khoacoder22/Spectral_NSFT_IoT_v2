@@ -1,0 +1,1 @@
+{"dataset": "N_BaIoT_1000", "seed": 44, "params": {"gamma": 0.001, "kernel": "l05_exponential_kernel", "n_components": 1}, "macro_f1": 99.44495154325976, "train": 6880, "test": 1800, "diag": {"null_dim": 8, "extra": 0}}

@@ -1,0 +1,1 @@
+{"dataset": "IoTID20_2000", "seed": 42, "params": {"n_components": 3, "gamma": 0.0007, "kernel": "l05_exponential_kernel"}, "ntrain": 7680, "ntest": 2000, "reference": 89.63186609647742, "rank": 7677, "metrics": {"MaxST": {"f1": 89.63186609647742}, "Random": {"f1": 78.44871352819474}, "k-means": {"f1": 91.73176916120211}, "None": {"f1": 75.72415893982483}}}

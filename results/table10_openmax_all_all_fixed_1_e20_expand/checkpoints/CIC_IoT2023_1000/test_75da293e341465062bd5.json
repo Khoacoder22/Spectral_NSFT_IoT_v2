@@ -1,0 +1,125 @@
+﻿{
+  "index": 0,
+  "scaler": "StandardScaler",
+  "lr": 0.0001,
+  "batch": 20,
+  "epochs": 20,
+  "val_mcc_mean": null,
+  "val_mcc_sd": null,
+  "model": "OpenMax",
+  "stage": "base",
+  "score": "p_unknown",
+  "native_rule": "unknown_or_low_confidence",
+  "alpha_rank": 4,
+  "tail_size": 20,
+  "distance": "eucos",
+  "tail_policy": "expand",
+  "adjusted_classes": 0,
+  "kernel": 20,
+  "channels": 10,
+  "hidden": 500,
+  "n_classes": 5,
+  "poly": -1,
+  "n_train": 5504,
+  "n_features": 46,
+  "n_cal": 1440,
+  "n_test": 2000,
+  "n_unknown": 200,
+  "n_known": 1800,
+  "target_krr_pct": 5.0,
+  "fit_seconds": 5.091449600004125,
+  "cnn_seconds": 5.068788299977314,
+  "weibull_seconds": 0.02266130002681166,
+  "calibration_seconds": 0.007025600003544241,
+  "predict_seconds": 0.009599999990314245,
+  "AUROC": 82.28694444444446,
+  "OS_F1": 73.86280585446224,
+  "threshold": 0.010930516226676991,
+  "NDR": 45.0,
+  "KRR": 5.833333333333333,
+  "rejected_known": 105,
+  "rejected_unknown": 90,
+  "cal_reject_pct": 5.0,
+  "cal_ties": 0,
+  "native_confidence_cutoff": 0.9,
+  "native_OS_F1": 66.04074748523438,
+  "native_NDR": 74.0,
+  "native_KRR": 19.444444444444446,
+  "tail_audit": [
+    {
+      "label": "0Normal",
+      "n_train": 640,
+      "n_correct": 581,
+      "source": "correct",
+      "size": 20,
+      "adjusted": false,
+      "params": [
+        1.0721362664872751,
+        17.723760807729615,
+        1.0,
+        1.0,
+        0.15918793665698847
+      ]
+    },
+    {
+      "label": "DDoS/DoS",
+      "n_train": 3040,
+      "n_correct": 3040,
+      "source": "correct",
+      "size": 20,
+      "adjusted": false,
+      "params": [
+        1.0605351715644145,
+        16.59057572516131,
+        1.0,
+        1.0,
+        0.17601454631349459
+      ]
+    },
+    {
+      "label": "Mirai",
+      "n_train": 608,
+      "n_correct": 608,
+      "source": "correct",
+      "size": 20,
+      "adjusted": false,
+      "params": [
+        1.0458439563676356,
+        36.99316381042902,
+        1.0,
+        1.0,
+        0.04509437908646513
+      ]
+    },
+    {
+      "label": "Spoofing",
+      "n_train": 608,
+      "n_correct": 509,
+      "source": "correct",
+      "size": 20,
+      "adjusted": false,
+      "params": [
+        1.1477160883950002,
+        15.827857253170086,
+        1.0,
+        1.0,
+        0.42791913423783695
+      ]
+    },
+    {
+      "label": "Web",
+      "n_train": 608,
+      "n_correct": 557,
+      "source": "correct",
+      "size": 20,
+      "adjusted": false,
+      "params": [
+        1.0698756856524905,
+        25.47867147827239,
+        1.0,
+        1.0,
+        0.19976038213686675
+      ]
+    }
+  ]
+}

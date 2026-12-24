@@ -1,0 +1,20 @@
+\begin{table*}[!htbp]
+\centering
+\caption{Effect of the sub-grouping strategy on Spectral NFST in S1. Test macro-F1 (\%) is averaged over seeds 42, 43 and 44. All strategies use the same kernel, preprocessing and SVD-based projection procedure within each dataset. The listed $q$ applies to Random, $k$-means and MaxST.}
+\label{tab:ablation_grouping}
+\footnotesize
+\setlength{\tabcolsep}{2pt}
+\renewcommand{\arraystretch}{1.12}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}l*{8}{r}@{}}
+\toprule
+Sub-grouping & BoT-IoT & IoTID20 & ToN-IoT & N-BaIoT & CIC-IoT2023 & Edge-IIoTset & 5G-NIDD & UNSW-NB15 \\
+\midrule
+$q$ & 2 & 3 & 2 & 2 & 3 & 5 & 2 & 2 \\
+\midrule
+None ($q=1$) & 99.45 & 74.98 & 99.37 & 99.67 & 95.79 & 50.44 & 99.61 & 54.93 \\
+Random & 99.45 & 80.51 & 99.33 & 99.72 & 95.98 & 57.33 & 99.61 & 50.71 \\
+$k$-means & 99.54 & 91.86 & 99.25 & 99.59 & 95.56 & 82.49 & 99.59 & 60.48 \\
+\textbf{MaxST (ours)} & 99.51 & 90.15 & 99.23 & 99.59 & 95.88 & 80.76 & 99.59 & 60.46 \\
+\bottomrule
+\end{tabular*}
+\end{table*}

@@ -1,0 +1,42 @@
+\begin{table*}[!htbp]
+\centering
+\caption{Mean fitting and test-set prediction times for open-set recognition (S2).}
+\label{tab:s2_fit_predict}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.12}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}l*{10}{r}@{}}
+\toprule
+& \multicolumn{2}{c}{KNFST}
+& \multicolumn{2}{c}{nNFST}
+& \multicolumn{2}{c}{DOC}
+& \multicolumn{2}{c}{OpenMax}
+& \multicolumn{2}{c}{\textbf{Spectral NFST}} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}\cmidrule(lr){8-9}\cmidrule(lr){10-11}
+Dataset & Fit (s) & Test (ms) & Fit (s) & Test (ms) & Fit (s) & Test (ms)
+        & Fit (s) & Test (ms) & Fit (s) & Test (ms) \\
+\midrule
+\multicolumn{11}{@{}l}{\textit{(a) One attack class withheld at a time}} \\
+BoT-IoT & 391.98 & 195.36 & 56.51 & 1371.38 & 6.14 & 4.67 & 6.11 & 7.85 & 59.79 & 371.33 \\
+IoTID20 & 330.81 & 214.90 & 60.32 & 4378.60 & 15.68 & 37.98 & 14.89 & 38.00 & 55.42 & 1088.38 \\
+ToN-IoT & 2038.96 & 876.35 & 567.37 & 11144.44 & 18.28 & 27.36 & 8.23 & 15.22 & 716.40 & 4721.46 \\
+N-BaIoT & 462.88 & 327.74 & 126.62 & 9595.98 & 9.00 & 23.12 & 9.10 & 25.20 & 140.27 & 4502.13 \\
+CIC-IoT2023 & 297.59 & 217.00 & 132.96 & 4422.54 & 4.59 & 8.18 & 4.63 & 9.59 & 171.04 & 2179.37 \\
+Edge-IIoTset & 847.71 & 788.35 & 267.19 & 6893.12 & 7.50 & 11.44 & 7.68 & 15.84 & 323.71 & 2007.45 \\
+5G-NIDD & 690.53 & 348.66 & 55.10 & 2599.03 & 4.63 & 8.18 & 4.78 & 10.10 & 53.75 & 629.02 \\
+UNSW-NB15 & 138.36 & 111.98 & 23.85 & 1501.60 & 3.44 & 6.18 & 3.54 & 7.19 & 22.16 & 366.69 \\
+\midrule
+\multicolumn{11}{@{}l}{\textit{(b) Whole attack families withheld}} \\
+Edge-IIoTset & 490.27 & 590.46 & 185.54 & 6724.53 & 6.56 & 11.35 & 6.73 & 15.42 & 313.79 & 2167.03 \\
+\bottomrule
+\end{tabular*}
+\par\smallskip
+\begin{minipage}{\textwidth}
+\footnotesize\raggedright
+Times are averaged over seeds 42, 43 and 44 and the withheld classes or families.
+Fit time is in seconds. Test time is in milliseconds for the entire test split.
+OpenMax fitting includes CNN training and Weibull fitting.
+Both columns exclude preprocessing and threshold calibration.
+Missing KNFST times were remeasured using the original splits and settings.
+\end{minipage}
+\end{table*}

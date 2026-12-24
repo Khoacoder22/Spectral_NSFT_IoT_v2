@@ -1,0 +1,1 @@
+{"dataset": "IoTID20_2000", "seed": 42, "params": {"gamma": 0.0007, "kernel": "l05_exponential_kernel", "n_components": 1}, "macro_f1": 78.3714354984497, "train": 7680, "test": 2000, "diag": {"null_dim": 3, "extra": 1, "cutoff_ratio": 0.8654657415390632, "largest_selected_scatter": 2.3014277942013257e-15}}

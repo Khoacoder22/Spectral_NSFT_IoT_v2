@@ -1,0 +1,36 @@
+{
+  "dataset": "CIC_IoT2023_1000",
+  "seed": 43,
+  "params": {
+    "gamma": 0.072,
+    "kernel": "l05_exponential_kernel",
+    "n_components": 3
+  },
+  "ntrain": 7640,
+  "ntest": 2000,
+  "rcond": 7.402993272406594e-08,
+  "reference": 95.18206970665902,
+  "metrics": {
+    "MaxST": {
+      "f1": 95.18206970665902,
+      "null_dim": 17,
+      "extra": 0,
+      "null_error": 9.166544459368713e-28,
+      "max_scatter": 9.166544459368713e-28
+    },
+    "Random": {
+      "f1": 95.67637686543168,
+      "null_dim": 17,
+      "extra": 0,
+      "null_error": 8.679149996966169e-23,
+      "max_scatter": 8.679149996966169e-23
+    },
+    "k-means": {
+      "f1": 95.26785872929072,
+      "null_dim": 17,
+      "extra": 0,
+      "null_error": 3.172496575735946e-28,
+      "max_scatter": 3.172496575735946e-28
+    }
+  }
+}

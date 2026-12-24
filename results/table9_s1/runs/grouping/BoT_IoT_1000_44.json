@@ -1,0 +1,36 @@
+{
+  "dataset": "BoT_IoT_1000",
+  "seed": 44,
+  "params": {
+    "gamma": 0.0122,
+    "kernel": "l05_exponential_kernel",
+    "n_components": 2
+  },
+  "ntrain": 7729,
+  "ntest": 2024,
+  "rcond": 2.1896572775380865e-08,
+  "reference": 99.87531016596218,
+  "metrics": {
+    "MaxST": {
+      "f1": 99.87531016596218,
+      "null_dim": 11,
+      "extra": 0,
+      "null_error": 3.28925453711815e-27,
+      "max_scatter": 3.28925453711815e-27
+    },
+    "Random": {
+      "f1": 99.81273330211748,
+      "null_dim": 11,
+      "extra": 0,
+      "null_error": 1.3765111053929274e-22,
+      "max_scatter": 1.3765111053929274e-22
+    },
+    "k-means": {
+      "f1": 99.87531016596218,
+      "null_dim": 11,
+      "extra": 0,
+      "null_error": 2.3900222460512003e-27,
+      "max_scatter": 2.3900222460512003e-27
+    }
+  }
+}
