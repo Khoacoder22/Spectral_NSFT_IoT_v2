@@ -21,7 +21,7 @@ import psutil
 
 from cpai.datasets import load_dataset
 from cpai.models import SpectralNFST
-from nnfst_paper import NNFSTPaper
+from nNFST import NNFSTPaper
 from run_table8_knfst_nnfst_s2 import (
     BENIGN_LABELS, BEST_PARAMS_FILE, OUTPUT_FILE, choose_knfst_gamma,
     fit_knfst, known_validation_labels, metrics_at_calibrated_threshold,

@@ -1,11 +1,3 @@
-#!/usr/bin/env python3
-"""Single-run CLI: train one (dataset, kernel, scaler, poly, model) combo and append to output CSV.
-
-Usage:
-    python3 train_evaluate.py --dataset BoT_IoT --model HHHv2 --kernel rbf \
-        --scaler QuantileTransformer --poly -1 --output results/runs/out.csv
-"""
-
 from __future__ import annotations
 
 import argparse

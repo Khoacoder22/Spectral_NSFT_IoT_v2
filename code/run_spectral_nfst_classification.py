@@ -1,6 +1,3 @@
-#!/usr/bin/env python3
-"""CLI 1/2: closed-set multiclass classification with Spectral NFST."""
-
 from __future__ import annotations
 
 import argparse

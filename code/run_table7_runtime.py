@@ -15,7 +15,7 @@ for key in (
 import run_table7_spectral_fullgrid as defaults
 import run_table8_from_final_s1 as final_s1
 from cpai.models import SpectralNFST
-from nnfst_paper import NNFSTPaper
+from nNFST import NNFSTPaper
 from run_nnfst_paper import load_prepared
 from run_s1_fair import read_json, write_csv, write_json
 from threadpoolctl import threadpool_limits

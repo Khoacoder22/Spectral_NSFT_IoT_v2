@@ -1,15 +1,3 @@
-"""OpenMax for S2. Save as code/OpenMax.py in the Spectral-NFST project.
-
-    python -u code/OpenMax.py --selection fixed --plan
-    python -u code/OpenMax.py --selection fixed
-
-Fixed runs default to the expand policy and write to a separate directory.
-Try the correct training predictions first. If the fit fails, allow a wider
-tail and then all training examples of that known class. No calibration or
-test examples are used for recovery. See source and adjusted in weibull_fits.csv.
-Use --tail-policy strict with a separate --out to disallow this fallback.
-"""
-
 from __future__ import annotations
 
 import argparse

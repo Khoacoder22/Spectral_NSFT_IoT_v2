@@ -30,7 +30,7 @@ from cpai.datasets import load_dataset
 from cpai.gaussian_elim import form_independent
 from cpai.models import HHHv2, SpectralNFST
 from cpai.preprocessing import _remove_outliers_lof, _scaler
-from nnfst_paper import NNFSTPaper
+from nNFST import NNFSTPaper
 from run_nnfst_paper import sample_training
 from run_table8_knfst_nnfst_s2 import fit_knfst, predict_knfst
 

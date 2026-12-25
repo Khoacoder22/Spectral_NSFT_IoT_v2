@@ -1,13 +1,3 @@
-"""Table 7 S1, N-BaIoT only. Recompute validation on the nNFST inner splits.
-
-From the project root:
-    python recheck_table7_nbaiot_924.py --plan
-    python recheck_table7_nbaiot_924.py
-    python recheck_table7_nbaiot_924.py --grid90
-
-Default: evaluate the original fixed setting. --grid90 separately ranks all
-90 Spectral candidates. No test scoring or changes to previous experiments.
-"""
 import argparse
 import json
 import math

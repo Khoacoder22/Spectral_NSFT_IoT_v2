@@ -1,20 +1,3 @@
-"""Shared experiment functions for Spectral NFST.
-
-This module contains orchestration only. The Spectral NFST mathematics remains
-in ``cpai.models.SpectralNFST``. Two public functions deliberately separate
-the two research questions:
-
-``run_spectral_nfst_classification``
-    Closed-set multiclass classification. Every class may appear in training.
-
-``run_spectral_nfst_multinovelty``
-    Multiclass novelty detection. One or more selected classes are removed from
-    training and represented by label -1 in the mixed known/unknown test set.
-
-The novelty function accepts a fixed threshold or calibrates it on held-out
-known samples. It never tunes the threshold on test labels.
-"""
-
 from __future__ import annotations
 
 import json
@@ -37,8 +20,6 @@ from cpai.preprocessing import _remove_outliers_lof, _scaler
 from cpai.gaussian_elim import form_independent
 from train_evaluate import append_row, run_one
 
-
-# Ten registered CSV variants. ToN-IoT and IoTID20 each have two variants.
 DATASET_VARIANTS = (
     ("BoT_IoT", 1000),
     ("CIC_IoT2023", 1000),

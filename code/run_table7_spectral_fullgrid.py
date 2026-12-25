@@ -9,7 +9,7 @@ from time import perf_counter
 import run_table7_s1_equal_tuning as s1
 from cpai.baselines import _PARAMS, build_baseline
 from cpai.models import HHHv2
-from nnfst_paper import NNFSTPaper
+from nNFST import NNFSTPaper
 from run_s1_fair import check_protocol, protocol_stamp, read_json, write_csv, write_json
 
 SEEDS = (42, 43, 44)

@@ -1,25 +1,3 @@
-#!/usr/bin/env python3
-"""Scene B: full-grid multiseed runner for HHH + HHHv2 on all registered datasets.
-
-Grid dimensions per dataset:
-  * models:   HHH, HHHv2
-  * kernels:  None, linear, poly, rbf, sigmoid, abel, laplacian, sobolev
-  * scalers:  QuantileTransformer, StandardScaler, MinMaxScaler
-  * polys:    [-1, 0, 2] if dataset has <30 columns else [-1, 0]
-  * seeds:    [42, 43, 44, 45, 46]  (5 seeds)
-
-One JSON per (dataset, model, kernel, scaler, poly, seed) under results/scene_b/runs/.
-The presence of a JSON file means the run is done — re-running the script skips it.
-
-Writes are atomic (write to .tmp then rename) so a crash cannot leave half-written files.
-
-Usage:
-    python3 code/scene_b_runner.py                  # all datasets
-    python3 code/scene_b_runner.py --datasets BoT_IoT IoTID20
-    python3 code/scene_b_runner.py --workers 4      # override default (2)
-    python3 code/scene_b_runner.py --dry-run        # print what WOULD run
-"""
-
 from __future__ import annotations
 
 import argparse

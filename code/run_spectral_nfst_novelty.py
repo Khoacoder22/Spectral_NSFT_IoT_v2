@@ -1,8 +1,4 @@
-#!/usr/bin/env python3
-"""CLI 2/2: multiclass multi-novelty detection with Spectral NFST."""
-
 from __future__ import annotations
-
 import argparse
 import sys
 from pathlib import Path

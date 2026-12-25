@@ -16,7 +16,7 @@ sys.path.insert(0, str(CODE))
 from cpai.datasets import load_dataset
 from cpai.kernels import compute_kernel
 from cpai.models import _learn_knfst
-from nnfst_paper import NNFSTPaper
+from nNFST import NNFSTPaper
 from spectral_nfst_experiments import _prepare_multinovelty_data
 
 

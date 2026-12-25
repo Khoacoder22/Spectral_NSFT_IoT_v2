@@ -4,7 +4,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'code'))
 import numpy as np
 from sklearn.datasets import make_blobs
 from sklearn.metrics import matthews_corrcoef
-from nnfst_paper import NNFSTPaper
+from nNFST import NNFSTPaper
 
 
 def test_components_separate_clusters_and_class():

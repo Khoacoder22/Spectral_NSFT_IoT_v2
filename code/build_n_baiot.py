@@ -1,18 +1,4 @@
-#!/usr/bin/env python3
-"""Build the balanced N-BaIoT CSV from the UCI per-device files.
-
-Mirrors the notebook's Import_dataset + Preprocess_data (cell 5) + Get_sample_ratio_by_column:
-    1. Walk 9 devices × 11 files each (benign + 5 mirai subtypes + 5 gafgyt subtypes)
-    2. Tag each row with 'Names Atk' (benign → 'Benign', else attack subtype: ack, scan, syn, udp,
-       udpplain, combo, junk, tcp)
-    3. Subsample each attack subtype to `limit` rows (random_state=42); subsample benign to `limit`
-    4. Write to data/N_BaIoT_{limit}.csv with 'Names Atk' as the label column.
-
-Usage: python3 code/build_n_baiot.py [--raw-dir DIR] [--limit 1000] [--output FILE]
-"""
-
 from __future__ import annotations
-
 import argparse
 import sys
 from pathlib import Path
@@ -41,13 +27,9 @@ SEED = 42
 
 
 def _find_device_dir(raw_dir: Path, device_name: str) -> Path | None:
-    """UCI extraction can produce either flat files ({id}.benign.csv) or per-device subdirs
-    ({device_name}/benign_traffic.csv, {device_name}/mirai_attacks/ack.csv, etc.).
-    Return the containing directory to search in."""
     cand = raw_dir / device_name
     if cand.is_dir():
         return cand
-    # Flat layout: files are in raw_dir/
     return raw_dir
 
 

@@ -103,7 +103,7 @@ def validation_configs(dataset, seed, scalers, r_values, gammas):
 
 
 def score(config, arrays):
-    from nnfst_paper import NNFSTPaper
+    from nNFST import NNFSTPaper
 
     model = NNFSTPaper(r=config['r'], gamma=config['gamma'], kernel=config['kernel'],
                        relative_tol=config['relative_tol'], max_eigensize=0)

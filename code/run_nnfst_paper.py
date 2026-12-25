@@ -1,13 +1,3 @@
-"""Run paper-method nNFST reimplementation using EXISTING Spectral-NFST loaders.
-
-Place this and nnfst_paper.py under PROJECT_ROOT/code, then invoke:
-    python -u code/run_nnfst_paper.py --dataset N_BaIoT --limit 1000 --seeds 42 --max-train 400
-    python -u code/run_nnfst_paper.py --all --max-train 600 --r 5 --gamma 0.1
-
-Caution: --max-train N (N>0) runs a SUBSAMPLED PILOT, not comparable to the
-existing full-training 15 competitor baselines. Full 34,000-row kernel
-reproduction requires high RAM and prohibitive O(N^3) eigendecomposition.
-"""
 from __future__ import annotations
 
 import argparse
@@ -23,7 +13,7 @@ import pandas as pd
 from sklearn.metrics import accuracy_score, f1_score, matthews_corrcoef
 from sklearn.model_selection import train_test_split
 
-from nnfst_paper import NNFSTPaper
+from nNFST import NNFSTPaper
 
 ROOT = Path(__file__).resolve().parent.parent
 OUTPUT_DIR = ROOT / 'results' / 'nnfst_paper_reimplementation'

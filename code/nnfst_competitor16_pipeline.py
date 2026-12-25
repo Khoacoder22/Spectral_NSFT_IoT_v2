@@ -1,16 +1,3 @@
-#!/usr/bin/env python3
-"""Tune and evaluate an independent nNFST implementation as a competitor.
-
-Luồng chương trình:
-1. Chia dữ liệu thành outer-train và outer-test.
-2. Chia outer-train thành inner-train và validation để chọn tham số.
-3. Fit lại nNFST trên toàn bộ outer-train với tham số đã chọn.
-4. Đánh giá trên outer-test.
-5. Tổng hợp nNFST cùng 16 mô hình hiện có thành bảng 17 mô hình.
-
-Đây là bản cài đặt độc lập, chưa được xác nhận bằng mã chính thức của tác giả.
-Kết quả được lưu riêng, không ghi đè CSV của SpectralNFST hay 15 đối thủ.
-"""
 from __future__ import annotations
 
 import argparse
@@ -31,7 +18,7 @@ from sklearn.preprocessing import LabelEncoder, PolynomialFeatures
 
 from cpai.gaussian_elim import form_independent
 from cpai.preprocessing import _remove_outliers_lof, _scaler
-from nnfst_paper import NNFSTPaper
+from nNFST import NNFSTPaper
 from run_nnfst_paper import DATASETS, load_prepared, sample_training
 
 # ---------------------------------------------------------------------------

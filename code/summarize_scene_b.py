@@ -1,11 +1,3 @@
-#!/usr/bin/env python3
-"""Aggregate Scene B per-run JSONs into a single CSV for easy analysis.
-
-Reads results/scene_b/runs/*.json, writes results/scene_b/summary.csv with one row per run.
-Core metric columns + timings + peak RSS. Does NOT include y_score arrays or the confusion
-matrix — those stay in the per-run JSON.
-"""
-
 from __future__ import annotations
 
 import csv

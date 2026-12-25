@@ -27,7 +27,7 @@ from sklearn.model_selection import train_test_split
 from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import OrdinalEncoder, QuantileTransformer, StandardScaler, RobustScaler
 
-from nnfst_paper import NNFSTPaper
+from nNFST import NNFSTPaper
 
 ROOT = Path(__file__).resolve().parent.parent
 RESULTS = ROOT / 'results' / 'nnfst_paper_reimplementation' / 'mnd'

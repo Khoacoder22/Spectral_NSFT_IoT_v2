@@ -1,14 +1,3 @@
-#!/usr/bin/env python3
-"""Continue the existing SpectralNFST full grid without changing the model.
-
-Run this script from the project root after stopping the old runner.
-Examples:
-    py code/run_l05_grid_resume_parallel_safe.py --dry-run
-    py code/run_l05_grid_resume_parallel_safe.py --workers 1 --blas-threads 4 --max-jobs 1
-    py code/run_l05_grid_resume_parallel_safe.py --workers 2 --blas-threads 2
-
-The original code/tune_spectral_nfst.py and cpai/SpectralNFST are NOT modified.
-"""
 from __future__ import annotations
 
 import argparse
