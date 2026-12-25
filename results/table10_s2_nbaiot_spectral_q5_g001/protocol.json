@@ -1,0 +1,31 @@
+﻿{
+  "dataset": "N_BaIoT_1000",
+  "model": "Spectral NFST",
+  "protocol": "class",
+  "scaler": "QuantileTransformer",
+  "poly": -1,
+  "kernel": "l05_exponential_kernel",
+  "gamma": 0.001,
+  "Q": 5,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "attacks": [
+    "ack",
+    "combo",
+    "junk",
+    "scan",
+    "syn",
+    "tcp",
+    "udp",
+    "udpplain"
+  ],
+  "target_krr_pct": 5.0,
+  "data_hash": "754b5d305b7af9d5cb61043a2bee5919c295bbf50e5f6e4596e4f2398247f8b6",
+  "source_hash": "40952f94b7556a4ed93c6e76ec3e751b1f1604c0035b6a01ec571e51c1eaf95c",
+  "script_hash": "507304ee15843859c564628850732ec213e6f746df8eb9561954debc2b96c803",
+  "s1_source": "results/grid90/selected_for_recheck.csv",
+  "s1_hash": "849121ddd9c7d86365f119459cfbca7e192c1017534bb3fe53ee61b90217c3d3"
+}

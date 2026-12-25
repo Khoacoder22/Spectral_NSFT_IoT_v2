@@ -1,0 +1,63 @@
+﻿{
+  "solver": "cpai.models.SpectralNFST.fit (in-memory SVD + eigh)",
+  "jobs": [
+    {
+      "dataset": "CIC_IoT2023_1000",
+      "seed": 44,
+      "q": 3,
+      "gamma": 0.072,
+      "kernel": "l05_exponential_kernel",
+      "scaler": "QuantileTransformer",
+      "poly": -1,
+      "n_train": 7640,
+      "n_test": 2000,
+      "table7_f1": 96.32016874932026,
+      "split_sha256": "c8def5f18c1869e40450aaabf9f12d8821e7a2223f62d63433d947d134b68f0e"
+    },
+    {
+      "dataset": "CIC_IoT2023_1000",
+      "seed": 42,
+      "q": 3,
+      "gamma": 0.072,
+      "kernel": "l05_exponential_kernel",
+      "scaler": "QuantileTransformer",
+      "poly": -1,
+      "n_train": 7640,
+      "n_test": 2000,
+      "table7_f1": 96.31519037586888,
+      "split_sha256": "e7d346f87519ae7e3f683ed136f0014c76a1e4d42b356d6ccfaa2138b74aadff"
+    },
+    {
+      "dataset": "CIC_IoT2023_1000",
+      "seed": 43,
+      "q": 3,
+      "gamma": 0.072,
+      "kernel": "l05_exponential_kernel",
+      "scaler": "QuantileTransformer",
+      "poly": -1,
+      "n_train": 7640,
+      "n_test": 2000,
+      "table7_f1": 95.18206970665902,
+      "split_sha256": "265fd55ac8c2b340fe6953547e20a7c3a04e4a7a715c0738c8a5b28ecdcf9a05"
+    }
+  ],
+  "threads": 1,
+  "versions": [
+    "3.10.1",
+    "1.26.4",
+    "1.15.3",
+    "1.0.2"
+  ],
+  "sources": {
+    "run_table9_svd.py": "e856c9096fbd372e8223e3aae808a59e141a64b68c67c0d6ab63037406250bfc",
+    "run.py": "c0df124ed3ab628c8eb13185bc517c695c20592138855827d90727f1ff86242d",
+    "mapped.py": "2c2d63427bc4850441b774eea74ff95c0aad93c9783fc308c0ff33bde396278d",
+    "models.py": "fcb6bff20dd48b3561f5ccbecac94ea39abe008a8f8b4d09d45a8dd0273456b3",
+    "datasets.py": "724bb6e11abddafe98cb65db6b921ee4162a57b983ae9dd2cc47bb6596f4045a",
+    "preprocessing.py": "51a7c0a96d8a5cb5ef5e57243a43b95907c125ba54c7581fd35c30c63759b78c",
+    "gaussian_elim.py": "85cb85d0f4276fba70b984088fd6d9e09747dfd4f2cec6edc8e49317de9fb8a8",
+    "run_table7_2k_12models.py": "8beffa67fe81079d2318d7181a7f4dd3abc2214ce3910bad2be2fbb85f9d70e3",
+    "run_table7_s1_equal_tuning.py": "360529e510a52c8bfe83bc7aeacce31b1e2977b9a484e65d4e388541b13cc207"
+  },
+  "script": "9b935e44304adb847bc0ec1b5c11e18e6c325e9a12cba405472e381b1eb0fc84"
+}
