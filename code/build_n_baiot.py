@@ -36,8 +36,8 @@ def _find_device_dir(raw_dir: Path, device_name: str) -> Path | None:
 def _read_benign(raw_dir: Path, device_name: str, device_id: int) -> pd.DataFrame | None:
     """Try a few known filename patterns for benign traffic."""
     candidates = [
-        raw_dir / f"{device_id}.benign.csv",               # flat layout
-        raw_dir / device_name / "benign_traffic.csv",       # per-device layout
+        raw_dir / f"{device_id}.benign.csv",              
+        raw_dir / device_name / "benign_traffic.csv",       
     ]
     for p in candidates:
         if p.exists():
@@ -47,8 +47,8 @@ def _read_benign(raw_dir: Path, device_name: str, device_id: int) -> pd.DataFram
 
 def _read_attack(raw_dir: Path, device_name: str, device_id: int, bot: str, atk: str) -> pd.DataFrame | None:
     candidates = [
-        raw_dir / f"{device_id}.{bot}.{atk}.csv",               # flat
-        raw_dir / device_name / f"{bot}_attacks" / f"{atk}.csv", # per-device
+        raw_dir / f"{device_id}.{bot}.{atk}.csv",               
+        raw_dir / device_name / f"{bot}_attacks" / f"{atk}.csv", 
     ]
     for p in candidates:
         if p.exists():
