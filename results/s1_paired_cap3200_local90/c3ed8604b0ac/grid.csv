@@ -1,0 +1,1081 @@
+﻿dataset,model,config_id,q,r,scaler,poly,filter,kernel,gamma_center,gamma_percent,gamma,previous_S1_choice,validation_train_cap,seed_1,seed_2,seed_3
+BoT_IoT_1000,Spectral NFST,1,2,,QuantileTransformer,-1,off,l05_exponential_kernel,0.0122,90,0.01098,0,3200,42,43,44
+BoT_IoT_1000,Spectral NFST,2,2,,QuantileTransformer,-1,off,l05_exponential_kernel,0.0122,95,0.01159,0,3200,42,43,44
+BoT_IoT_1000,Spectral NFST,3,2,,QuantileTransformer,-1,off,l05_exponential_kernel,0.0122,100,0.0122,1,3200,42,43,44
+BoT_IoT_1000,Spectral NFST,4,2,,QuantileTransformer,-1,off,l05_exponential_kernel,0.0122,105,0.01281,0,3200,42,43,44
+BoT_IoT_1000,Spectral NFST,5,2,,QuantileTransformer,-1,off,l05_exponential_kernel,0.0122,110,0.01342,0,3200,42,43,44
+BoT_IoT_1000,Spectral NFST,6,2,,StandardScaler,-1,off,l05_exponential_kernel,0.0122,90,0.01098,0,3200,42,43,44
+BoT_IoT_1000,Spectral NFST,7,2,,StandardScaler,-1,off,l05_exponential_kernel,0.0122,95,0.01159,0,3200,42,43,44
+BoT_IoT_1000,Spectral NFST,8,2,,StandardScaler,-1,off,l05_exponential_kernel,0.0122,100,0.0122,0,3200,42,43,44
+BoT_IoT_1000,Spectral NFST,9,2,,StandardScaler,-1,off,l05_exponential_kernel,0.0122,105,0.01281,0,3200,42,43,44
+BoT_IoT_1000,Spectral NFST,10,2,,StandardScaler,-1,off,l05_exponential_kernel,0.0122,110,0.01342,0,3200,42,43,44
+BoT_IoT_1000,Spectral NFST,11,3,,QuantileTransformer,-1,off,l05_exponential_kernel,0.0122,90,0.01098,0,3200,42,43,44
+BoT_IoT_1000,Spectral NFST,12,3,,QuantileTransformer,-1,off,l05_exponential_kernel,0.0122,95,0.01159,0,3200,42,43,44
+BoT_IoT_1000,Spectral NFST,13,3,,QuantileTransformer,-1,off,l05_exponential_kernel,0.0122,100,0.0122,0,3200,42,43,44
+BoT_IoT_1000,Spectral NFST,14,3,,QuantileTransformer,-1,off,l05_exponential_kernel,0.0122,105,0.01281,0,3200,42,43,44
+BoT_IoT_1000,Spectral NFST,15,3,,QuantileTransformer,-1,off,l05_exponential_kernel,0.0122,110,0.01342,0,3200,42,43,44
+BoT_IoT_1000,Spectral NFST,16,3,,StandardScaler,-1,off,l05_exponential_kernel,0.0122,90,0.01098,0,3200,42,43,44
+BoT_IoT_1000,Spectral NFST,17,3,,StandardScaler,-1,off,l05_exponential_kernel,0.0122,95,0.01159,0,3200,42,43,44
+BoT_IoT_1000,Spectral NFST,18,3,,StandardScaler,-1,off,l05_exponential_kernel,0.0122,100,0.0122,0,3200,42,43,44
+BoT_IoT_1000,Spectral NFST,19,3,,StandardScaler,-1,off,l05_exponential_kernel,0.0122,105,0.01281,0,3200,42,43,44
+BoT_IoT_1000,Spectral NFST,20,3,,StandardScaler,-1,off,l05_exponential_kernel,0.0122,110,0.01342,0,3200,42,43,44
+BoT_IoT_1000,Spectral NFST,21,4,,QuantileTransformer,-1,off,l05_exponential_kernel,0.0122,90,0.01098,0,3200,42,43,44
+BoT_IoT_1000,Spectral NFST,22,4,,QuantileTransformer,-1,off,l05_exponential_kernel,0.0122,95,0.01159,0,3200,42,43,44
+BoT_IoT_1000,Spectral NFST,23,4,,QuantileTransformer,-1,off,l05_exponential_kernel,0.0122,100,0.0122,0,3200,42,43,44
+BoT_IoT_1000,Spectral NFST,24,4,,QuantileTransformer,-1,off,l05_exponential_kernel,0.0122,105,0.01281,0,3200,42,43,44
+BoT_IoT_1000,Spectral NFST,25,4,,QuantileTransformer,-1,off,l05_exponential_kernel,0.0122,110,0.01342,0,3200,42,43,44
+BoT_IoT_1000,Spectral NFST,26,4,,StandardScaler,-1,off,l05_exponential_kernel,0.0122,90,0.01098,0,3200,42,43,44
+BoT_IoT_1000,Spectral NFST,27,4,,StandardScaler,-1,off,l05_exponential_kernel,0.0122,95,0.01159,0,3200,42,43,44
+BoT_IoT_1000,Spectral NFST,28,4,,StandardScaler,-1,off,l05_exponential_kernel,0.0122,100,0.0122,0,3200,42,43,44
+BoT_IoT_1000,Spectral NFST,29,4,,StandardScaler,-1,off,l05_exponential_kernel,0.0122,105,0.01281,0,3200,42,43,44
+BoT_IoT_1000,Spectral NFST,30,4,,StandardScaler,-1,off,l05_exponential_kernel,0.0122,110,0.01342,0,3200,42,43,44
+BoT_IoT_1000,Spectral NFST,31,5,,QuantileTransformer,-1,off,l05_exponential_kernel,0.0122,90,0.01098,0,3200,42,43,44
+BoT_IoT_1000,Spectral NFST,32,5,,QuantileTransformer,-1,off,l05_exponential_kernel,0.0122,95,0.01159,0,3200,42,43,44
+BoT_IoT_1000,Spectral NFST,33,5,,QuantileTransformer,-1,off,l05_exponential_kernel,0.0122,100,0.0122,0,3200,42,43,44
+BoT_IoT_1000,Spectral NFST,34,5,,QuantileTransformer,-1,off,l05_exponential_kernel,0.0122,105,0.01281,0,3200,42,43,44
+BoT_IoT_1000,Spectral NFST,35,5,,QuantileTransformer,-1,off,l05_exponential_kernel,0.0122,110,0.01342,0,3200,42,43,44
+BoT_IoT_1000,Spectral NFST,36,5,,StandardScaler,-1,off,l05_exponential_kernel,0.0122,90,0.01098,0,3200,42,43,44
+BoT_IoT_1000,Spectral NFST,37,5,,StandardScaler,-1,off,l05_exponential_kernel,0.0122,95,0.01159,0,3200,42,43,44
+BoT_IoT_1000,Spectral NFST,38,5,,StandardScaler,-1,off,l05_exponential_kernel,0.0122,100,0.0122,0,3200,42,43,44
+BoT_IoT_1000,Spectral NFST,39,5,,StandardScaler,-1,off,l05_exponential_kernel,0.0122,105,0.01281,0,3200,42,43,44
+BoT_IoT_1000,Spectral NFST,40,5,,StandardScaler,-1,off,l05_exponential_kernel,0.0122,110,0.01342,0,3200,42,43,44
+BoT_IoT_1000,Spectral NFST,41,6,,QuantileTransformer,-1,off,l05_exponential_kernel,0.0122,90,0.01098,0,3200,42,43,44
+BoT_IoT_1000,Spectral NFST,42,6,,QuantileTransformer,-1,off,l05_exponential_kernel,0.0122,95,0.01159,0,3200,42,43,44
+BoT_IoT_1000,Spectral NFST,43,6,,QuantileTransformer,-1,off,l05_exponential_kernel,0.0122,100,0.0122,0,3200,42,43,44
+BoT_IoT_1000,Spectral NFST,44,6,,QuantileTransformer,-1,off,l05_exponential_kernel,0.0122,105,0.01281,0,3200,42,43,44
+BoT_IoT_1000,Spectral NFST,45,6,,QuantileTransformer,-1,off,l05_exponential_kernel,0.0122,110,0.01342,0,3200,42,43,44
+BoT_IoT_1000,Spectral NFST,46,6,,StandardScaler,-1,off,l05_exponential_kernel,0.0122,90,0.01098,0,3200,42,43,44
+BoT_IoT_1000,Spectral NFST,47,6,,StandardScaler,-1,off,l05_exponential_kernel,0.0122,95,0.01159,0,3200,42,43,44
+BoT_IoT_1000,Spectral NFST,48,6,,StandardScaler,-1,off,l05_exponential_kernel,0.0122,100,0.0122,0,3200,42,43,44
+BoT_IoT_1000,Spectral NFST,49,6,,StandardScaler,-1,off,l05_exponential_kernel,0.0122,105,0.01281,0,3200,42,43,44
+BoT_IoT_1000,Spectral NFST,50,6,,StandardScaler,-1,off,l05_exponential_kernel,0.0122,110,0.01342,0,3200,42,43,44
+BoT_IoT_1000,Spectral NFST,51,7,,QuantileTransformer,-1,off,l05_exponential_kernel,0.0122,90,0.01098,0,3200,42,43,44
+BoT_IoT_1000,Spectral NFST,52,7,,QuantileTransformer,-1,off,l05_exponential_kernel,0.0122,95,0.01159,0,3200,42,43,44
+BoT_IoT_1000,Spectral NFST,53,7,,QuantileTransformer,-1,off,l05_exponential_kernel,0.0122,100,0.0122,0,3200,42,43,44
+BoT_IoT_1000,Spectral NFST,54,7,,QuantileTransformer,-1,off,l05_exponential_kernel,0.0122,105,0.01281,0,3200,42,43,44
+BoT_IoT_1000,Spectral NFST,55,7,,QuantileTransformer,-1,off,l05_exponential_kernel,0.0122,110,0.01342,0,3200,42,43,44
+BoT_IoT_1000,Spectral NFST,56,7,,StandardScaler,-1,off,l05_exponential_kernel,0.0122,90,0.01098,0,3200,42,43,44
+BoT_IoT_1000,Spectral NFST,57,7,,StandardScaler,-1,off,l05_exponential_kernel,0.0122,95,0.01159,0,3200,42,43,44
+BoT_IoT_1000,Spectral NFST,58,7,,StandardScaler,-1,off,l05_exponential_kernel,0.0122,100,0.0122,0,3200,42,43,44
+BoT_IoT_1000,Spectral NFST,59,7,,StandardScaler,-1,off,l05_exponential_kernel,0.0122,105,0.01281,0,3200,42,43,44
+BoT_IoT_1000,Spectral NFST,60,7,,StandardScaler,-1,off,l05_exponential_kernel,0.0122,110,0.01342,0,3200,42,43,44
+BoT_IoT_1000,Spectral NFST,61,8,,QuantileTransformer,-1,off,l05_exponential_kernel,0.0122,90,0.01098,0,3200,42,43,44
+BoT_IoT_1000,Spectral NFST,62,8,,QuantileTransformer,-1,off,l05_exponential_kernel,0.0122,95,0.01159,0,3200,42,43,44
+BoT_IoT_1000,Spectral NFST,63,8,,QuantileTransformer,-1,off,l05_exponential_kernel,0.0122,100,0.0122,0,3200,42,43,44
+BoT_IoT_1000,Spectral NFST,64,8,,QuantileTransformer,-1,off,l05_exponential_kernel,0.0122,105,0.01281,0,3200,42,43,44
+BoT_IoT_1000,Spectral NFST,65,8,,QuantileTransformer,-1,off,l05_exponential_kernel,0.0122,110,0.01342,0,3200,42,43,44
+BoT_IoT_1000,Spectral NFST,66,8,,StandardScaler,-1,off,l05_exponential_kernel,0.0122,90,0.01098,0,3200,42,43,44
+BoT_IoT_1000,Spectral NFST,67,8,,StandardScaler,-1,off,l05_exponential_kernel,0.0122,95,0.01159,0,3200,42,43,44
+BoT_IoT_1000,Spectral NFST,68,8,,StandardScaler,-1,off,l05_exponential_kernel,0.0122,100,0.0122,0,3200,42,43,44
+BoT_IoT_1000,Spectral NFST,69,8,,StandardScaler,-1,off,l05_exponential_kernel,0.0122,105,0.01281,0,3200,42,43,44
+BoT_IoT_1000,Spectral NFST,70,8,,StandardScaler,-1,off,l05_exponential_kernel,0.0122,110,0.01342,0,3200,42,43,44
+BoT_IoT_1000,Spectral NFST,71,9,,QuantileTransformer,-1,off,l05_exponential_kernel,0.0122,90,0.01098,0,3200,42,43,44
+BoT_IoT_1000,Spectral NFST,72,9,,QuantileTransformer,-1,off,l05_exponential_kernel,0.0122,95,0.01159,0,3200,42,43,44
+BoT_IoT_1000,Spectral NFST,73,9,,QuantileTransformer,-1,off,l05_exponential_kernel,0.0122,100,0.0122,0,3200,42,43,44
+BoT_IoT_1000,Spectral NFST,74,9,,QuantileTransformer,-1,off,l05_exponential_kernel,0.0122,105,0.01281,0,3200,42,43,44
+BoT_IoT_1000,Spectral NFST,75,9,,QuantileTransformer,-1,off,l05_exponential_kernel,0.0122,110,0.01342,0,3200,42,43,44
+BoT_IoT_1000,Spectral NFST,76,9,,StandardScaler,-1,off,l05_exponential_kernel,0.0122,90,0.01098,0,3200,42,43,44
+BoT_IoT_1000,Spectral NFST,77,9,,StandardScaler,-1,off,l05_exponential_kernel,0.0122,95,0.01159,0,3200,42,43,44
+BoT_IoT_1000,Spectral NFST,78,9,,StandardScaler,-1,off,l05_exponential_kernel,0.0122,100,0.0122,0,3200,42,43,44
+BoT_IoT_1000,Spectral NFST,79,9,,StandardScaler,-1,off,l05_exponential_kernel,0.0122,105,0.01281,0,3200,42,43,44
+BoT_IoT_1000,Spectral NFST,80,9,,StandardScaler,-1,off,l05_exponential_kernel,0.0122,110,0.01342,0,3200,42,43,44
+BoT_IoT_1000,Spectral NFST,81,10,,QuantileTransformer,-1,off,l05_exponential_kernel,0.0122,90,0.01098,0,3200,42,43,44
+BoT_IoT_1000,Spectral NFST,82,10,,QuantileTransformer,-1,off,l05_exponential_kernel,0.0122,95,0.01159,0,3200,42,43,44
+BoT_IoT_1000,Spectral NFST,83,10,,QuantileTransformer,-1,off,l05_exponential_kernel,0.0122,100,0.0122,0,3200,42,43,44
+BoT_IoT_1000,Spectral NFST,84,10,,QuantileTransformer,-1,off,l05_exponential_kernel,0.0122,105,0.01281,0,3200,42,43,44
+BoT_IoT_1000,Spectral NFST,85,10,,QuantileTransformer,-1,off,l05_exponential_kernel,0.0122,110,0.01342,0,3200,42,43,44
+BoT_IoT_1000,Spectral NFST,86,10,,StandardScaler,-1,off,l05_exponential_kernel,0.0122,90,0.01098,0,3200,42,43,44
+BoT_IoT_1000,Spectral NFST,87,10,,StandardScaler,-1,off,l05_exponential_kernel,0.0122,95,0.01159,0,3200,42,43,44
+BoT_IoT_1000,Spectral NFST,88,10,,StandardScaler,-1,off,l05_exponential_kernel,0.0122,100,0.0122,0,3200,42,43,44
+BoT_IoT_1000,Spectral NFST,89,10,,StandardScaler,-1,off,l05_exponential_kernel,0.0122,105,0.01281,0,3200,42,43,44
+BoT_IoT_1000,Spectral NFST,90,10,,StandardScaler,-1,off,l05_exponential_kernel,0.0122,110,0.01342,0,3200,42,43,44
+BoT_IoT_1000,nNFST,1,,5,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,90,0.009,0,3200,42,43,44
+BoT_IoT_1000,nNFST,2,,5,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,92.5,0.00925,0,3200,42,43,44
+BoT_IoT_1000,nNFST,3,,5,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,95,0.0095,0,3200,42,43,44
+BoT_IoT_1000,nNFST,4,,5,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,97.5,0.00975,0,3200,42,43,44
+BoT_IoT_1000,nNFST,5,,5,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,100,0.01,0,3200,42,43,44
+BoT_IoT_1000,nNFST,6,,5,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,102.5,0.01025,0,3200,42,43,44
+BoT_IoT_1000,nNFST,7,,5,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,105,0.0105,0,3200,42,43,44
+BoT_IoT_1000,nNFST,8,,5,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,107.5,0.01075,0,3200,42,43,44
+BoT_IoT_1000,nNFST,9,,5,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,110,0.011,0,3200,42,43,44
+BoT_IoT_1000,nNFST,10,,5,StandardScaler,-1,off,l05_exponential_kernel,0.01,90,0.009,0,3200,42,43,44
+BoT_IoT_1000,nNFST,11,,5,StandardScaler,-1,off,l05_exponential_kernel,0.01,92.5,0.00925,0,3200,42,43,44
+BoT_IoT_1000,nNFST,12,,5,StandardScaler,-1,off,l05_exponential_kernel,0.01,95,0.0095,0,3200,42,43,44
+BoT_IoT_1000,nNFST,13,,5,StandardScaler,-1,off,l05_exponential_kernel,0.01,97.5,0.00975,0,3200,42,43,44
+BoT_IoT_1000,nNFST,14,,5,StandardScaler,-1,off,l05_exponential_kernel,0.01,100,0.01,0,3200,42,43,44
+BoT_IoT_1000,nNFST,15,,5,StandardScaler,-1,off,l05_exponential_kernel,0.01,102.5,0.01025,0,3200,42,43,44
+BoT_IoT_1000,nNFST,16,,5,StandardScaler,-1,off,l05_exponential_kernel,0.01,105,0.0105,0,3200,42,43,44
+BoT_IoT_1000,nNFST,17,,5,StandardScaler,-1,off,l05_exponential_kernel,0.01,107.5,0.01075,0,3200,42,43,44
+BoT_IoT_1000,nNFST,18,,5,StandardScaler,-1,off,l05_exponential_kernel,0.01,110,0.011,0,3200,42,43,44
+BoT_IoT_1000,nNFST,19,,10,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,90,0.009,0,3200,42,43,44
+BoT_IoT_1000,nNFST,20,,10,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,92.5,0.00925,0,3200,42,43,44
+BoT_IoT_1000,nNFST,21,,10,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,95,0.0095,0,3200,42,43,44
+BoT_IoT_1000,nNFST,22,,10,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,97.5,0.00975,0,3200,42,43,44
+BoT_IoT_1000,nNFST,23,,10,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,100,0.01,0,3200,42,43,44
+BoT_IoT_1000,nNFST,24,,10,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,102.5,0.01025,0,3200,42,43,44
+BoT_IoT_1000,nNFST,25,,10,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,105,0.0105,0,3200,42,43,44
+BoT_IoT_1000,nNFST,26,,10,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,107.5,0.01075,0,3200,42,43,44
+BoT_IoT_1000,nNFST,27,,10,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,110,0.011,0,3200,42,43,44
+BoT_IoT_1000,nNFST,28,,10,StandardScaler,-1,off,l05_exponential_kernel,0.01,90,0.009,0,3200,42,43,44
+BoT_IoT_1000,nNFST,29,,10,StandardScaler,-1,off,l05_exponential_kernel,0.01,92.5,0.00925,0,3200,42,43,44
+BoT_IoT_1000,nNFST,30,,10,StandardScaler,-1,off,l05_exponential_kernel,0.01,95,0.0095,0,3200,42,43,44
+BoT_IoT_1000,nNFST,31,,10,StandardScaler,-1,off,l05_exponential_kernel,0.01,97.5,0.00975,0,3200,42,43,44
+BoT_IoT_1000,nNFST,32,,10,StandardScaler,-1,off,l05_exponential_kernel,0.01,100,0.01,0,3200,42,43,44
+BoT_IoT_1000,nNFST,33,,10,StandardScaler,-1,off,l05_exponential_kernel,0.01,102.5,0.01025,0,3200,42,43,44
+BoT_IoT_1000,nNFST,34,,10,StandardScaler,-1,off,l05_exponential_kernel,0.01,105,0.0105,0,3200,42,43,44
+BoT_IoT_1000,nNFST,35,,10,StandardScaler,-1,off,l05_exponential_kernel,0.01,107.5,0.01075,0,3200,42,43,44
+BoT_IoT_1000,nNFST,36,,10,StandardScaler,-1,off,l05_exponential_kernel,0.01,110,0.011,0,3200,42,43,44
+BoT_IoT_1000,nNFST,37,,15,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,90,0.009,0,3200,42,43,44
+BoT_IoT_1000,nNFST,38,,15,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,92.5,0.00925,0,3200,42,43,44
+BoT_IoT_1000,nNFST,39,,15,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,95,0.0095,0,3200,42,43,44
+BoT_IoT_1000,nNFST,40,,15,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,97.5,0.00975,0,3200,42,43,44
+BoT_IoT_1000,nNFST,41,,15,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,100,0.01,0,3200,42,43,44
+BoT_IoT_1000,nNFST,42,,15,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,102.5,0.01025,0,3200,42,43,44
+BoT_IoT_1000,nNFST,43,,15,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,105,0.0105,0,3200,42,43,44
+BoT_IoT_1000,nNFST,44,,15,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,107.5,0.01075,0,3200,42,43,44
+BoT_IoT_1000,nNFST,45,,15,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,110,0.011,0,3200,42,43,44
+BoT_IoT_1000,nNFST,46,,15,StandardScaler,-1,off,l05_exponential_kernel,0.01,90,0.009,0,3200,42,43,44
+BoT_IoT_1000,nNFST,47,,15,StandardScaler,-1,off,l05_exponential_kernel,0.01,92.5,0.00925,0,3200,42,43,44
+BoT_IoT_1000,nNFST,48,,15,StandardScaler,-1,off,l05_exponential_kernel,0.01,95,0.0095,0,3200,42,43,44
+BoT_IoT_1000,nNFST,49,,15,StandardScaler,-1,off,l05_exponential_kernel,0.01,97.5,0.00975,0,3200,42,43,44
+BoT_IoT_1000,nNFST,50,,15,StandardScaler,-1,off,l05_exponential_kernel,0.01,100,0.01,0,3200,42,43,44
+BoT_IoT_1000,nNFST,51,,15,StandardScaler,-1,off,l05_exponential_kernel,0.01,102.5,0.01025,0,3200,42,43,44
+BoT_IoT_1000,nNFST,52,,15,StandardScaler,-1,off,l05_exponential_kernel,0.01,105,0.0105,0,3200,42,43,44
+BoT_IoT_1000,nNFST,53,,15,StandardScaler,-1,off,l05_exponential_kernel,0.01,107.5,0.01075,0,3200,42,43,44
+BoT_IoT_1000,nNFST,54,,15,StandardScaler,-1,off,l05_exponential_kernel,0.01,110,0.011,0,3200,42,43,44
+BoT_IoT_1000,nNFST,55,,20,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,90,0.009,0,3200,42,43,44
+BoT_IoT_1000,nNFST,56,,20,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,92.5,0.00925,0,3200,42,43,44
+BoT_IoT_1000,nNFST,57,,20,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,95,0.0095,0,3200,42,43,44
+BoT_IoT_1000,nNFST,58,,20,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,97.5,0.00975,0,3200,42,43,44
+BoT_IoT_1000,nNFST,59,,20,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,100,0.01,0,3200,42,43,44
+BoT_IoT_1000,nNFST,60,,20,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,102.5,0.01025,0,3200,42,43,44
+BoT_IoT_1000,nNFST,61,,20,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,105,0.0105,0,3200,42,43,44
+BoT_IoT_1000,nNFST,62,,20,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,107.5,0.01075,0,3200,42,43,44
+BoT_IoT_1000,nNFST,63,,20,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,110,0.011,0,3200,42,43,44
+BoT_IoT_1000,nNFST,64,,20,StandardScaler,-1,off,l05_exponential_kernel,0.01,90,0.009,0,3200,42,43,44
+BoT_IoT_1000,nNFST,65,,20,StandardScaler,-1,off,l05_exponential_kernel,0.01,92.5,0.00925,0,3200,42,43,44
+BoT_IoT_1000,nNFST,66,,20,StandardScaler,-1,off,l05_exponential_kernel,0.01,95,0.0095,0,3200,42,43,44
+BoT_IoT_1000,nNFST,67,,20,StandardScaler,-1,off,l05_exponential_kernel,0.01,97.5,0.00975,0,3200,42,43,44
+BoT_IoT_1000,nNFST,68,,20,StandardScaler,-1,off,l05_exponential_kernel,0.01,100,0.01,0,3200,42,43,44
+BoT_IoT_1000,nNFST,69,,20,StandardScaler,-1,off,l05_exponential_kernel,0.01,102.5,0.01025,0,3200,42,43,44
+BoT_IoT_1000,nNFST,70,,20,StandardScaler,-1,off,l05_exponential_kernel,0.01,105,0.0105,0,3200,42,43,44
+BoT_IoT_1000,nNFST,71,,20,StandardScaler,-1,off,l05_exponential_kernel,0.01,107.5,0.01075,0,3200,42,43,44
+BoT_IoT_1000,nNFST,72,,20,StandardScaler,-1,off,l05_exponential_kernel,0.01,110,0.011,0,3200,42,43,44
+BoT_IoT_1000,nNFST,73,,30,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,90,0.009,0,3200,42,43,44
+BoT_IoT_1000,nNFST,74,,30,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,92.5,0.00925,0,3200,42,43,44
+BoT_IoT_1000,nNFST,75,,30,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,95,0.0095,0,3200,42,43,44
+BoT_IoT_1000,nNFST,76,,30,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,97.5,0.00975,0,3200,42,43,44
+BoT_IoT_1000,nNFST,77,,30,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,100,0.01,1,3200,42,43,44
+BoT_IoT_1000,nNFST,78,,30,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,102.5,0.01025,0,3200,42,43,44
+BoT_IoT_1000,nNFST,79,,30,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,105,0.0105,0,3200,42,43,44
+BoT_IoT_1000,nNFST,80,,30,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,107.5,0.01075,0,3200,42,43,44
+BoT_IoT_1000,nNFST,81,,30,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,110,0.011,0,3200,42,43,44
+BoT_IoT_1000,nNFST,82,,30,StandardScaler,-1,off,l05_exponential_kernel,0.01,90,0.009,0,3200,42,43,44
+BoT_IoT_1000,nNFST,83,,30,StandardScaler,-1,off,l05_exponential_kernel,0.01,92.5,0.00925,0,3200,42,43,44
+BoT_IoT_1000,nNFST,84,,30,StandardScaler,-1,off,l05_exponential_kernel,0.01,95,0.0095,0,3200,42,43,44
+BoT_IoT_1000,nNFST,85,,30,StandardScaler,-1,off,l05_exponential_kernel,0.01,97.5,0.00975,0,3200,42,43,44
+BoT_IoT_1000,nNFST,86,,30,StandardScaler,-1,off,l05_exponential_kernel,0.01,100,0.01,0,3200,42,43,44
+BoT_IoT_1000,nNFST,87,,30,StandardScaler,-1,off,l05_exponential_kernel,0.01,102.5,0.01025,0,3200,42,43,44
+BoT_IoT_1000,nNFST,88,,30,StandardScaler,-1,off,l05_exponential_kernel,0.01,105,0.0105,0,3200,42,43,44
+BoT_IoT_1000,nNFST,89,,30,StandardScaler,-1,off,l05_exponential_kernel,0.01,107.5,0.01075,0,3200,42,43,44
+BoT_IoT_1000,nNFST,90,,30,StandardScaler,-1,off,l05_exponential_kernel,0.01,110,0.011,0,3200,42,43,44
+IoTID20_2000,Spectral NFST,1,2,,QuantileTransformer,-1,off,l05_exponential_kernel,0.0007,90,0.00063,0,3200,42,43,44
+IoTID20_2000,Spectral NFST,2,2,,QuantileTransformer,-1,off,l05_exponential_kernel,0.0007,95,0.000665,0,3200,42,43,44
+IoTID20_2000,Spectral NFST,3,2,,QuantileTransformer,-1,off,l05_exponential_kernel,0.0007,100,0.0007,0,3200,42,43,44
+IoTID20_2000,Spectral NFST,4,2,,QuantileTransformer,-1,off,l05_exponential_kernel,0.0007,105,0.000735,0,3200,42,43,44
+IoTID20_2000,Spectral NFST,5,2,,QuantileTransformer,-1,off,l05_exponential_kernel,0.0007,110,0.00077,0,3200,42,43,44
+IoTID20_2000,Spectral NFST,6,2,,StandardScaler,-1,off,l05_exponential_kernel,0.0007,90,0.00063,0,3200,42,43,44
+IoTID20_2000,Spectral NFST,7,2,,StandardScaler,-1,off,l05_exponential_kernel,0.0007,95,0.000665,0,3200,42,43,44
+IoTID20_2000,Spectral NFST,8,2,,StandardScaler,-1,off,l05_exponential_kernel,0.0007,100,0.0007,0,3200,42,43,44
+IoTID20_2000,Spectral NFST,9,2,,StandardScaler,-1,off,l05_exponential_kernel,0.0007,105,0.000735,0,3200,42,43,44
+IoTID20_2000,Spectral NFST,10,2,,StandardScaler,-1,off,l05_exponential_kernel,0.0007,110,0.00077,0,3200,42,43,44
+IoTID20_2000,Spectral NFST,11,3,,QuantileTransformer,-1,off,l05_exponential_kernel,0.0007,90,0.00063,0,3200,42,43,44
+IoTID20_2000,Spectral NFST,12,3,,QuantileTransformer,-1,off,l05_exponential_kernel,0.0007,95,0.000665,0,3200,42,43,44
+IoTID20_2000,Spectral NFST,13,3,,QuantileTransformer,-1,off,l05_exponential_kernel,0.0007,100,0.0007,1,3200,42,43,44
+IoTID20_2000,Spectral NFST,14,3,,QuantileTransformer,-1,off,l05_exponential_kernel,0.0007,105,0.000735,0,3200,42,43,44
+IoTID20_2000,Spectral NFST,15,3,,QuantileTransformer,-1,off,l05_exponential_kernel,0.0007,110,0.00077,0,3200,42,43,44
+IoTID20_2000,Spectral NFST,16,3,,StandardScaler,-1,off,l05_exponential_kernel,0.0007,90,0.00063,0,3200,42,43,44
+IoTID20_2000,Spectral NFST,17,3,,StandardScaler,-1,off,l05_exponential_kernel,0.0007,95,0.000665,0,3200,42,43,44
+IoTID20_2000,Spectral NFST,18,3,,StandardScaler,-1,off,l05_exponential_kernel,0.0007,100,0.0007,0,3200,42,43,44
+IoTID20_2000,Spectral NFST,19,3,,StandardScaler,-1,off,l05_exponential_kernel,0.0007,105,0.000735,0,3200,42,43,44
+IoTID20_2000,Spectral NFST,20,3,,StandardScaler,-1,off,l05_exponential_kernel,0.0007,110,0.00077,0,3200,42,43,44
+IoTID20_2000,Spectral NFST,21,4,,QuantileTransformer,-1,off,l05_exponential_kernel,0.0007,90,0.00063,0,3200,42,43,44
+IoTID20_2000,Spectral NFST,22,4,,QuantileTransformer,-1,off,l05_exponential_kernel,0.0007,95,0.000665,0,3200,42,43,44
+IoTID20_2000,Spectral NFST,23,4,,QuantileTransformer,-1,off,l05_exponential_kernel,0.0007,100,0.0007,0,3200,42,43,44
+IoTID20_2000,Spectral NFST,24,4,,QuantileTransformer,-1,off,l05_exponential_kernel,0.0007,105,0.000735,0,3200,42,43,44
+IoTID20_2000,Spectral NFST,25,4,,QuantileTransformer,-1,off,l05_exponential_kernel,0.0007,110,0.00077,0,3200,42,43,44
+IoTID20_2000,Spectral NFST,26,4,,StandardScaler,-1,off,l05_exponential_kernel,0.0007,90,0.00063,0,3200,42,43,44
+IoTID20_2000,Spectral NFST,27,4,,StandardScaler,-1,off,l05_exponential_kernel,0.0007,95,0.000665,0,3200,42,43,44
+IoTID20_2000,Spectral NFST,28,4,,StandardScaler,-1,off,l05_exponential_kernel,0.0007,100,0.0007,0,3200,42,43,44
+IoTID20_2000,Spectral NFST,29,4,,StandardScaler,-1,off,l05_exponential_kernel,0.0007,105,0.000735,0,3200,42,43,44
+IoTID20_2000,Spectral NFST,30,4,,StandardScaler,-1,off,l05_exponential_kernel,0.0007,110,0.00077,0,3200,42,43,44
+IoTID20_2000,Spectral NFST,31,5,,QuantileTransformer,-1,off,l05_exponential_kernel,0.0007,90,0.00063,0,3200,42,43,44
+IoTID20_2000,Spectral NFST,32,5,,QuantileTransformer,-1,off,l05_exponential_kernel,0.0007,95,0.000665,0,3200,42,43,44
+IoTID20_2000,Spectral NFST,33,5,,QuantileTransformer,-1,off,l05_exponential_kernel,0.0007,100,0.0007,0,3200,42,43,44
+IoTID20_2000,Spectral NFST,34,5,,QuantileTransformer,-1,off,l05_exponential_kernel,0.0007,105,0.000735,0,3200,42,43,44
+IoTID20_2000,Spectral NFST,35,5,,QuantileTransformer,-1,off,l05_exponential_kernel,0.0007,110,0.00077,0,3200,42,43,44
+IoTID20_2000,Spectral NFST,36,5,,StandardScaler,-1,off,l05_exponential_kernel,0.0007,90,0.00063,0,3200,42,43,44
+IoTID20_2000,Spectral NFST,37,5,,StandardScaler,-1,off,l05_exponential_kernel,0.0007,95,0.000665,0,3200,42,43,44
+IoTID20_2000,Spectral NFST,38,5,,StandardScaler,-1,off,l05_exponential_kernel,0.0007,100,0.0007,0,3200,42,43,44
+IoTID20_2000,Spectral NFST,39,5,,StandardScaler,-1,off,l05_exponential_kernel,0.0007,105,0.000735,0,3200,42,43,44
+IoTID20_2000,Spectral NFST,40,5,,StandardScaler,-1,off,l05_exponential_kernel,0.0007,110,0.00077,0,3200,42,43,44
+IoTID20_2000,Spectral NFST,41,6,,QuantileTransformer,-1,off,l05_exponential_kernel,0.0007,90,0.00063,0,3200,42,43,44
+IoTID20_2000,Spectral NFST,42,6,,QuantileTransformer,-1,off,l05_exponential_kernel,0.0007,95,0.000665,0,3200,42,43,44
+IoTID20_2000,Spectral NFST,43,6,,QuantileTransformer,-1,off,l05_exponential_kernel,0.0007,100,0.0007,0,3200,42,43,44
+IoTID20_2000,Spectral NFST,44,6,,QuantileTransformer,-1,off,l05_exponential_kernel,0.0007,105,0.000735,0,3200,42,43,44
+IoTID20_2000,Spectral NFST,45,6,,QuantileTransformer,-1,off,l05_exponential_kernel,0.0007,110,0.00077,0,3200,42,43,44
+IoTID20_2000,Spectral NFST,46,6,,StandardScaler,-1,off,l05_exponential_kernel,0.0007,90,0.00063,0,3200,42,43,44
+IoTID20_2000,Spectral NFST,47,6,,StandardScaler,-1,off,l05_exponential_kernel,0.0007,95,0.000665,0,3200,42,43,44
+IoTID20_2000,Spectral NFST,48,6,,StandardScaler,-1,off,l05_exponential_kernel,0.0007,100,0.0007,0,3200,42,43,44
+IoTID20_2000,Spectral NFST,49,6,,StandardScaler,-1,off,l05_exponential_kernel,0.0007,105,0.000735,0,3200,42,43,44
+IoTID20_2000,Spectral NFST,50,6,,StandardScaler,-1,off,l05_exponential_kernel,0.0007,110,0.00077,0,3200,42,43,44
+IoTID20_2000,Spectral NFST,51,7,,QuantileTransformer,-1,off,l05_exponential_kernel,0.0007,90,0.00063,0,3200,42,43,44
+IoTID20_2000,Spectral NFST,52,7,,QuantileTransformer,-1,off,l05_exponential_kernel,0.0007,95,0.000665,0,3200,42,43,44
+IoTID20_2000,Spectral NFST,53,7,,QuantileTransformer,-1,off,l05_exponential_kernel,0.0007,100,0.0007,0,3200,42,43,44
+IoTID20_2000,Spectral NFST,54,7,,QuantileTransformer,-1,off,l05_exponential_kernel,0.0007,105,0.000735,0,3200,42,43,44
+IoTID20_2000,Spectral NFST,55,7,,QuantileTransformer,-1,off,l05_exponential_kernel,0.0007,110,0.00077,0,3200,42,43,44
+IoTID20_2000,Spectral NFST,56,7,,StandardScaler,-1,off,l05_exponential_kernel,0.0007,90,0.00063,0,3200,42,43,44
+IoTID20_2000,Spectral NFST,57,7,,StandardScaler,-1,off,l05_exponential_kernel,0.0007,95,0.000665,0,3200,42,43,44
+IoTID20_2000,Spectral NFST,58,7,,StandardScaler,-1,off,l05_exponential_kernel,0.0007,100,0.0007,0,3200,42,43,44
+IoTID20_2000,Spectral NFST,59,7,,StandardScaler,-1,off,l05_exponential_kernel,0.0007,105,0.000735,0,3200,42,43,44
+IoTID20_2000,Spectral NFST,60,7,,StandardScaler,-1,off,l05_exponential_kernel,0.0007,110,0.00077,0,3200,42,43,44
+IoTID20_2000,Spectral NFST,61,8,,QuantileTransformer,-1,off,l05_exponential_kernel,0.0007,90,0.00063,0,3200,42,43,44
+IoTID20_2000,Spectral NFST,62,8,,QuantileTransformer,-1,off,l05_exponential_kernel,0.0007,95,0.000665,0,3200,42,43,44
+IoTID20_2000,Spectral NFST,63,8,,QuantileTransformer,-1,off,l05_exponential_kernel,0.0007,100,0.0007,0,3200,42,43,44
+IoTID20_2000,Spectral NFST,64,8,,QuantileTransformer,-1,off,l05_exponential_kernel,0.0007,105,0.000735,0,3200,42,43,44
+IoTID20_2000,Spectral NFST,65,8,,QuantileTransformer,-1,off,l05_exponential_kernel,0.0007,110,0.00077,0,3200,42,43,44
+IoTID20_2000,Spectral NFST,66,8,,StandardScaler,-1,off,l05_exponential_kernel,0.0007,90,0.00063,0,3200,42,43,44
+IoTID20_2000,Spectral NFST,67,8,,StandardScaler,-1,off,l05_exponential_kernel,0.0007,95,0.000665,0,3200,42,43,44
+IoTID20_2000,Spectral NFST,68,8,,StandardScaler,-1,off,l05_exponential_kernel,0.0007,100,0.0007,0,3200,42,43,44
+IoTID20_2000,Spectral NFST,69,8,,StandardScaler,-1,off,l05_exponential_kernel,0.0007,105,0.000735,0,3200,42,43,44
+IoTID20_2000,Spectral NFST,70,8,,StandardScaler,-1,off,l05_exponential_kernel,0.0007,110,0.00077,0,3200,42,43,44
+IoTID20_2000,Spectral NFST,71,9,,QuantileTransformer,-1,off,l05_exponential_kernel,0.0007,90,0.00063,0,3200,42,43,44
+IoTID20_2000,Spectral NFST,72,9,,QuantileTransformer,-1,off,l05_exponential_kernel,0.0007,95,0.000665,0,3200,42,43,44
+IoTID20_2000,Spectral NFST,73,9,,QuantileTransformer,-1,off,l05_exponential_kernel,0.0007,100,0.0007,0,3200,42,43,44
+IoTID20_2000,Spectral NFST,74,9,,QuantileTransformer,-1,off,l05_exponential_kernel,0.0007,105,0.000735,0,3200,42,43,44
+IoTID20_2000,Spectral NFST,75,9,,QuantileTransformer,-1,off,l05_exponential_kernel,0.0007,110,0.00077,0,3200,42,43,44
+IoTID20_2000,Spectral NFST,76,9,,StandardScaler,-1,off,l05_exponential_kernel,0.0007,90,0.00063,0,3200,42,43,44
+IoTID20_2000,Spectral NFST,77,9,,StandardScaler,-1,off,l05_exponential_kernel,0.0007,95,0.000665,0,3200,42,43,44
+IoTID20_2000,Spectral NFST,78,9,,StandardScaler,-1,off,l05_exponential_kernel,0.0007,100,0.0007,0,3200,42,43,44
+IoTID20_2000,Spectral NFST,79,9,,StandardScaler,-1,off,l05_exponential_kernel,0.0007,105,0.000735,0,3200,42,43,44
+IoTID20_2000,Spectral NFST,80,9,,StandardScaler,-1,off,l05_exponential_kernel,0.0007,110,0.00077,0,3200,42,43,44
+IoTID20_2000,Spectral NFST,81,10,,QuantileTransformer,-1,off,l05_exponential_kernel,0.0007,90,0.00063,0,3200,42,43,44
+IoTID20_2000,Spectral NFST,82,10,,QuantileTransformer,-1,off,l05_exponential_kernel,0.0007,95,0.000665,0,3200,42,43,44
+IoTID20_2000,Spectral NFST,83,10,,QuantileTransformer,-1,off,l05_exponential_kernel,0.0007,100,0.0007,0,3200,42,43,44
+IoTID20_2000,Spectral NFST,84,10,,QuantileTransformer,-1,off,l05_exponential_kernel,0.0007,105,0.000735,0,3200,42,43,44
+IoTID20_2000,Spectral NFST,85,10,,QuantileTransformer,-1,off,l05_exponential_kernel,0.0007,110,0.00077,0,3200,42,43,44
+IoTID20_2000,Spectral NFST,86,10,,StandardScaler,-1,off,l05_exponential_kernel,0.0007,90,0.00063,0,3200,42,43,44
+IoTID20_2000,Spectral NFST,87,10,,StandardScaler,-1,off,l05_exponential_kernel,0.0007,95,0.000665,0,3200,42,43,44
+IoTID20_2000,Spectral NFST,88,10,,StandardScaler,-1,off,l05_exponential_kernel,0.0007,100,0.0007,0,3200,42,43,44
+IoTID20_2000,Spectral NFST,89,10,,StandardScaler,-1,off,l05_exponential_kernel,0.0007,105,0.000735,0,3200,42,43,44
+IoTID20_2000,Spectral NFST,90,10,,StandardScaler,-1,off,l05_exponential_kernel,0.0007,110,0.00077,0,3200,42,43,44
+IoTID20_2000,nNFST,1,,5,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,90,0.009,0,3200,42,43,44
+IoTID20_2000,nNFST,2,,5,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,92.5,0.00925,0,3200,42,43,44
+IoTID20_2000,nNFST,3,,5,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,95,0.0095,0,3200,42,43,44
+IoTID20_2000,nNFST,4,,5,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,97.5,0.00975,0,3200,42,43,44
+IoTID20_2000,nNFST,5,,5,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,100,0.01,0,3200,42,43,44
+IoTID20_2000,nNFST,6,,5,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,102.5,0.01025,0,3200,42,43,44
+IoTID20_2000,nNFST,7,,5,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,105,0.0105,0,3200,42,43,44
+IoTID20_2000,nNFST,8,,5,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,107.5,0.01075,0,3200,42,43,44
+IoTID20_2000,nNFST,9,,5,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,110,0.011,0,3200,42,43,44
+IoTID20_2000,nNFST,10,,5,StandardScaler,-1,off,l05_exponential_kernel,0.01,90,0.009,0,3200,42,43,44
+IoTID20_2000,nNFST,11,,5,StandardScaler,-1,off,l05_exponential_kernel,0.01,92.5,0.00925,0,3200,42,43,44
+IoTID20_2000,nNFST,12,,5,StandardScaler,-1,off,l05_exponential_kernel,0.01,95,0.0095,0,3200,42,43,44
+IoTID20_2000,nNFST,13,,5,StandardScaler,-1,off,l05_exponential_kernel,0.01,97.5,0.00975,0,3200,42,43,44
+IoTID20_2000,nNFST,14,,5,StandardScaler,-1,off,l05_exponential_kernel,0.01,100,0.01,0,3200,42,43,44
+IoTID20_2000,nNFST,15,,5,StandardScaler,-1,off,l05_exponential_kernel,0.01,102.5,0.01025,0,3200,42,43,44
+IoTID20_2000,nNFST,16,,5,StandardScaler,-1,off,l05_exponential_kernel,0.01,105,0.0105,0,3200,42,43,44
+IoTID20_2000,nNFST,17,,5,StandardScaler,-1,off,l05_exponential_kernel,0.01,107.5,0.01075,0,3200,42,43,44
+IoTID20_2000,nNFST,18,,5,StandardScaler,-1,off,l05_exponential_kernel,0.01,110,0.011,0,3200,42,43,44
+IoTID20_2000,nNFST,19,,10,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,90,0.009,0,3200,42,43,44
+IoTID20_2000,nNFST,20,,10,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,92.5,0.00925,0,3200,42,43,44
+IoTID20_2000,nNFST,21,,10,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,95,0.0095,0,3200,42,43,44
+IoTID20_2000,nNFST,22,,10,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,97.5,0.00975,0,3200,42,43,44
+IoTID20_2000,nNFST,23,,10,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,100,0.01,0,3200,42,43,44
+IoTID20_2000,nNFST,24,,10,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,102.5,0.01025,0,3200,42,43,44
+IoTID20_2000,nNFST,25,,10,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,105,0.0105,0,3200,42,43,44
+IoTID20_2000,nNFST,26,,10,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,107.5,0.01075,0,3200,42,43,44
+IoTID20_2000,nNFST,27,,10,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,110,0.011,0,3200,42,43,44
+IoTID20_2000,nNFST,28,,10,StandardScaler,-1,off,l05_exponential_kernel,0.01,90,0.009,0,3200,42,43,44
+IoTID20_2000,nNFST,29,,10,StandardScaler,-1,off,l05_exponential_kernel,0.01,92.5,0.00925,0,3200,42,43,44
+IoTID20_2000,nNFST,30,,10,StandardScaler,-1,off,l05_exponential_kernel,0.01,95,0.0095,0,3200,42,43,44
+IoTID20_2000,nNFST,31,,10,StandardScaler,-1,off,l05_exponential_kernel,0.01,97.5,0.00975,0,3200,42,43,44
+IoTID20_2000,nNFST,32,,10,StandardScaler,-1,off,l05_exponential_kernel,0.01,100,0.01,0,3200,42,43,44
+IoTID20_2000,nNFST,33,,10,StandardScaler,-1,off,l05_exponential_kernel,0.01,102.5,0.01025,0,3200,42,43,44
+IoTID20_2000,nNFST,34,,10,StandardScaler,-1,off,l05_exponential_kernel,0.01,105,0.0105,0,3200,42,43,44
+IoTID20_2000,nNFST,35,,10,StandardScaler,-1,off,l05_exponential_kernel,0.01,107.5,0.01075,0,3200,42,43,44
+IoTID20_2000,nNFST,36,,10,StandardScaler,-1,off,l05_exponential_kernel,0.01,110,0.011,0,3200,42,43,44
+IoTID20_2000,nNFST,37,,15,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,90,0.009,0,3200,42,43,44
+IoTID20_2000,nNFST,38,,15,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,92.5,0.00925,0,3200,42,43,44
+IoTID20_2000,nNFST,39,,15,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,95,0.0095,0,3200,42,43,44
+IoTID20_2000,nNFST,40,,15,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,97.5,0.00975,0,3200,42,43,44
+IoTID20_2000,nNFST,41,,15,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,100,0.01,0,3200,42,43,44
+IoTID20_2000,nNFST,42,,15,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,102.5,0.01025,0,3200,42,43,44
+IoTID20_2000,nNFST,43,,15,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,105,0.0105,0,3200,42,43,44
+IoTID20_2000,nNFST,44,,15,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,107.5,0.01075,0,3200,42,43,44
+IoTID20_2000,nNFST,45,,15,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,110,0.011,0,3200,42,43,44
+IoTID20_2000,nNFST,46,,15,StandardScaler,-1,off,l05_exponential_kernel,0.01,90,0.009,0,3200,42,43,44
+IoTID20_2000,nNFST,47,,15,StandardScaler,-1,off,l05_exponential_kernel,0.01,92.5,0.00925,0,3200,42,43,44
+IoTID20_2000,nNFST,48,,15,StandardScaler,-1,off,l05_exponential_kernel,0.01,95,0.0095,0,3200,42,43,44
+IoTID20_2000,nNFST,49,,15,StandardScaler,-1,off,l05_exponential_kernel,0.01,97.5,0.00975,0,3200,42,43,44
+IoTID20_2000,nNFST,50,,15,StandardScaler,-1,off,l05_exponential_kernel,0.01,100,0.01,0,3200,42,43,44
+IoTID20_2000,nNFST,51,,15,StandardScaler,-1,off,l05_exponential_kernel,0.01,102.5,0.01025,0,3200,42,43,44
+IoTID20_2000,nNFST,52,,15,StandardScaler,-1,off,l05_exponential_kernel,0.01,105,0.0105,0,3200,42,43,44
+IoTID20_2000,nNFST,53,,15,StandardScaler,-1,off,l05_exponential_kernel,0.01,107.5,0.01075,0,3200,42,43,44
+IoTID20_2000,nNFST,54,,15,StandardScaler,-1,off,l05_exponential_kernel,0.01,110,0.011,0,3200,42,43,44
+IoTID20_2000,nNFST,55,,20,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,90,0.009,0,3200,42,43,44
+IoTID20_2000,nNFST,56,,20,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,92.5,0.00925,0,3200,42,43,44
+IoTID20_2000,nNFST,57,,20,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,95,0.0095,0,3200,42,43,44
+IoTID20_2000,nNFST,58,,20,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,97.5,0.00975,0,3200,42,43,44
+IoTID20_2000,nNFST,59,,20,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,100,0.01,0,3200,42,43,44
+IoTID20_2000,nNFST,60,,20,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,102.5,0.01025,0,3200,42,43,44
+IoTID20_2000,nNFST,61,,20,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,105,0.0105,0,3200,42,43,44
+IoTID20_2000,nNFST,62,,20,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,107.5,0.01075,0,3200,42,43,44
+IoTID20_2000,nNFST,63,,20,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,110,0.011,0,3200,42,43,44
+IoTID20_2000,nNFST,64,,20,StandardScaler,-1,off,l05_exponential_kernel,0.01,90,0.009,0,3200,42,43,44
+IoTID20_2000,nNFST,65,,20,StandardScaler,-1,off,l05_exponential_kernel,0.01,92.5,0.00925,0,3200,42,43,44
+IoTID20_2000,nNFST,66,,20,StandardScaler,-1,off,l05_exponential_kernel,0.01,95,0.0095,0,3200,42,43,44
+IoTID20_2000,nNFST,67,,20,StandardScaler,-1,off,l05_exponential_kernel,0.01,97.5,0.00975,0,3200,42,43,44
+IoTID20_2000,nNFST,68,,20,StandardScaler,-1,off,l05_exponential_kernel,0.01,100,0.01,0,3200,42,43,44
+IoTID20_2000,nNFST,69,,20,StandardScaler,-1,off,l05_exponential_kernel,0.01,102.5,0.01025,0,3200,42,43,44
+IoTID20_2000,nNFST,70,,20,StandardScaler,-1,off,l05_exponential_kernel,0.01,105,0.0105,0,3200,42,43,44
+IoTID20_2000,nNFST,71,,20,StandardScaler,-1,off,l05_exponential_kernel,0.01,107.5,0.01075,0,3200,42,43,44
+IoTID20_2000,nNFST,72,,20,StandardScaler,-1,off,l05_exponential_kernel,0.01,110,0.011,0,3200,42,43,44
+IoTID20_2000,nNFST,73,,30,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,90,0.009,0,3200,42,43,44
+IoTID20_2000,nNFST,74,,30,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,92.5,0.00925,0,3200,42,43,44
+IoTID20_2000,nNFST,75,,30,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,95,0.0095,0,3200,42,43,44
+IoTID20_2000,nNFST,76,,30,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,97.5,0.00975,0,3200,42,43,44
+IoTID20_2000,nNFST,77,,30,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,100,0.01,0,3200,42,43,44
+IoTID20_2000,nNFST,78,,30,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,102.5,0.01025,0,3200,42,43,44
+IoTID20_2000,nNFST,79,,30,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,105,0.0105,0,3200,42,43,44
+IoTID20_2000,nNFST,80,,30,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,107.5,0.01075,0,3200,42,43,44
+IoTID20_2000,nNFST,81,,30,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,110,0.011,0,3200,42,43,44
+IoTID20_2000,nNFST,82,,30,StandardScaler,-1,off,l05_exponential_kernel,0.01,90,0.009,0,3200,42,43,44
+IoTID20_2000,nNFST,83,,30,StandardScaler,-1,off,l05_exponential_kernel,0.01,92.5,0.00925,0,3200,42,43,44
+IoTID20_2000,nNFST,84,,30,StandardScaler,-1,off,l05_exponential_kernel,0.01,95,0.0095,0,3200,42,43,44
+IoTID20_2000,nNFST,85,,30,StandardScaler,-1,off,l05_exponential_kernel,0.01,97.5,0.00975,0,3200,42,43,44
+IoTID20_2000,nNFST,86,,30,StandardScaler,-1,off,l05_exponential_kernel,0.01,100,0.01,1,3200,42,43,44
+IoTID20_2000,nNFST,87,,30,StandardScaler,-1,off,l05_exponential_kernel,0.01,102.5,0.01025,0,3200,42,43,44
+IoTID20_2000,nNFST,88,,30,StandardScaler,-1,off,l05_exponential_kernel,0.01,105,0.0105,0,3200,42,43,44
+IoTID20_2000,nNFST,89,,30,StandardScaler,-1,off,l05_exponential_kernel,0.01,107.5,0.01075,0,3200,42,43,44
+IoTID20_2000,nNFST,90,,30,StandardScaler,-1,off,l05_exponential_kernel,0.01,110,0.011,0,3200,42,43,44
+ToN_IoT_2000,Spectral NFST,1,2,,QuantileTransformer,-1,off,l05_exponential_kernel,0.00124,90,0.001116,0,3200,42,43,44
+ToN_IoT_2000,Spectral NFST,2,2,,QuantileTransformer,-1,off,l05_exponential_kernel,0.00124,95,0.001178,0,3200,42,43,44
+ToN_IoT_2000,Spectral NFST,3,2,,QuantileTransformer,-1,off,l05_exponential_kernel,0.00124,100,0.00124,1,3200,42,43,44
+ToN_IoT_2000,Spectral NFST,4,2,,QuantileTransformer,-1,off,l05_exponential_kernel,0.00124,105,0.001302,0,3200,42,43,44
+ToN_IoT_2000,Spectral NFST,5,2,,QuantileTransformer,-1,off,l05_exponential_kernel,0.00124,110,0.001364,0,3200,42,43,44
+ToN_IoT_2000,Spectral NFST,6,2,,StandardScaler,-1,off,l05_exponential_kernel,0.00124,90,0.001116,0,3200,42,43,44
+ToN_IoT_2000,Spectral NFST,7,2,,StandardScaler,-1,off,l05_exponential_kernel,0.00124,95,0.001178,0,3200,42,43,44
+ToN_IoT_2000,Spectral NFST,8,2,,StandardScaler,-1,off,l05_exponential_kernel,0.00124,100,0.00124,0,3200,42,43,44
+ToN_IoT_2000,Spectral NFST,9,2,,StandardScaler,-1,off,l05_exponential_kernel,0.00124,105,0.001302,0,3200,42,43,44
+ToN_IoT_2000,Spectral NFST,10,2,,StandardScaler,-1,off,l05_exponential_kernel,0.00124,110,0.001364,0,3200,42,43,44
+ToN_IoT_2000,Spectral NFST,11,3,,QuantileTransformer,-1,off,l05_exponential_kernel,0.00124,90,0.001116,0,3200,42,43,44
+ToN_IoT_2000,Spectral NFST,12,3,,QuantileTransformer,-1,off,l05_exponential_kernel,0.00124,95,0.001178,0,3200,42,43,44
+ToN_IoT_2000,Spectral NFST,13,3,,QuantileTransformer,-1,off,l05_exponential_kernel,0.00124,100,0.00124,0,3200,42,43,44
+ToN_IoT_2000,Spectral NFST,14,3,,QuantileTransformer,-1,off,l05_exponential_kernel,0.00124,105,0.001302,0,3200,42,43,44
+ToN_IoT_2000,Spectral NFST,15,3,,QuantileTransformer,-1,off,l05_exponential_kernel,0.00124,110,0.001364,0,3200,42,43,44
+ToN_IoT_2000,Spectral NFST,16,3,,StandardScaler,-1,off,l05_exponential_kernel,0.00124,90,0.001116,0,3200,42,43,44
+ToN_IoT_2000,Spectral NFST,17,3,,StandardScaler,-1,off,l05_exponential_kernel,0.00124,95,0.001178,0,3200,42,43,44
+ToN_IoT_2000,Spectral NFST,18,3,,StandardScaler,-1,off,l05_exponential_kernel,0.00124,100,0.00124,0,3200,42,43,44
+ToN_IoT_2000,Spectral NFST,19,3,,StandardScaler,-1,off,l05_exponential_kernel,0.00124,105,0.001302,0,3200,42,43,44
+ToN_IoT_2000,Spectral NFST,20,3,,StandardScaler,-1,off,l05_exponential_kernel,0.00124,110,0.001364,0,3200,42,43,44
+ToN_IoT_2000,Spectral NFST,21,4,,QuantileTransformer,-1,off,l05_exponential_kernel,0.00124,90,0.001116,0,3200,42,43,44
+ToN_IoT_2000,Spectral NFST,22,4,,QuantileTransformer,-1,off,l05_exponential_kernel,0.00124,95,0.001178,0,3200,42,43,44
+ToN_IoT_2000,Spectral NFST,23,4,,QuantileTransformer,-1,off,l05_exponential_kernel,0.00124,100,0.00124,0,3200,42,43,44
+ToN_IoT_2000,Spectral NFST,24,4,,QuantileTransformer,-1,off,l05_exponential_kernel,0.00124,105,0.001302,0,3200,42,43,44
+ToN_IoT_2000,Spectral NFST,25,4,,QuantileTransformer,-1,off,l05_exponential_kernel,0.00124,110,0.001364,0,3200,42,43,44
+ToN_IoT_2000,Spectral NFST,26,4,,StandardScaler,-1,off,l05_exponential_kernel,0.00124,90,0.001116,0,3200,42,43,44
+ToN_IoT_2000,Spectral NFST,27,4,,StandardScaler,-1,off,l05_exponential_kernel,0.00124,95,0.001178,0,3200,42,43,44
+ToN_IoT_2000,Spectral NFST,28,4,,StandardScaler,-1,off,l05_exponential_kernel,0.00124,100,0.00124,0,3200,42,43,44
+ToN_IoT_2000,Spectral NFST,29,4,,StandardScaler,-1,off,l05_exponential_kernel,0.00124,105,0.001302,0,3200,42,43,44
+ToN_IoT_2000,Spectral NFST,30,4,,StandardScaler,-1,off,l05_exponential_kernel,0.00124,110,0.001364,0,3200,42,43,44
+ToN_IoT_2000,Spectral NFST,31,5,,QuantileTransformer,-1,off,l05_exponential_kernel,0.00124,90,0.001116,0,3200,42,43,44
+ToN_IoT_2000,Spectral NFST,32,5,,QuantileTransformer,-1,off,l05_exponential_kernel,0.00124,95,0.001178,0,3200,42,43,44
+ToN_IoT_2000,Spectral NFST,33,5,,QuantileTransformer,-1,off,l05_exponential_kernel,0.00124,100,0.00124,0,3200,42,43,44
+ToN_IoT_2000,Spectral NFST,34,5,,QuantileTransformer,-1,off,l05_exponential_kernel,0.00124,105,0.001302,0,3200,42,43,44
+ToN_IoT_2000,Spectral NFST,35,5,,QuantileTransformer,-1,off,l05_exponential_kernel,0.00124,110,0.001364,0,3200,42,43,44
+ToN_IoT_2000,Spectral NFST,36,5,,StandardScaler,-1,off,l05_exponential_kernel,0.00124,90,0.001116,0,3200,42,43,44
+ToN_IoT_2000,Spectral NFST,37,5,,StandardScaler,-1,off,l05_exponential_kernel,0.00124,95,0.001178,0,3200,42,43,44
+ToN_IoT_2000,Spectral NFST,38,5,,StandardScaler,-1,off,l05_exponential_kernel,0.00124,100,0.00124,0,3200,42,43,44
+ToN_IoT_2000,Spectral NFST,39,5,,StandardScaler,-1,off,l05_exponential_kernel,0.00124,105,0.001302,0,3200,42,43,44
+ToN_IoT_2000,Spectral NFST,40,5,,StandardScaler,-1,off,l05_exponential_kernel,0.00124,110,0.001364,0,3200,42,43,44
+ToN_IoT_2000,Spectral NFST,41,6,,QuantileTransformer,-1,off,l05_exponential_kernel,0.00124,90,0.001116,0,3200,42,43,44
+ToN_IoT_2000,Spectral NFST,42,6,,QuantileTransformer,-1,off,l05_exponential_kernel,0.00124,95,0.001178,0,3200,42,43,44
+ToN_IoT_2000,Spectral NFST,43,6,,QuantileTransformer,-1,off,l05_exponential_kernel,0.00124,100,0.00124,0,3200,42,43,44
+ToN_IoT_2000,Spectral NFST,44,6,,QuantileTransformer,-1,off,l05_exponential_kernel,0.00124,105,0.001302,0,3200,42,43,44
+ToN_IoT_2000,Spectral NFST,45,6,,QuantileTransformer,-1,off,l05_exponential_kernel,0.00124,110,0.001364,0,3200,42,43,44
+ToN_IoT_2000,Spectral NFST,46,6,,StandardScaler,-1,off,l05_exponential_kernel,0.00124,90,0.001116,0,3200,42,43,44
+ToN_IoT_2000,Spectral NFST,47,6,,StandardScaler,-1,off,l05_exponential_kernel,0.00124,95,0.001178,0,3200,42,43,44
+ToN_IoT_2000,Spectral NFST,48,6,,StandardScaler,-1,off,l05_exponential_kernel,0.00124,100,0.00124,0,3200,42,43,44
+ToN_IoT_2000,Spectral NFST,49,6,,StandardScaler,-1,off,l05_exponential_kernel,0.00124,105,0.001302,0,3200,42,43,44
+ToN_IoT_2000,Spectral NFST,50,6,,StandardScaler,-1,off,l05_exponential_kernel,0.00124,110,0.001364,0,3200,42,43,44
+ToN_IoT_2000,Spectral NFST,51,7,,QuantileTransformer,-1,off,l05_exponential_kernel,0.00124,90,0.001116,0,3200,42,43,44
+ToN_IoT_2000,Spectral NFST,52,7,,QuantileTransformer,-1,off,l05_exponential_kernel,0.00124,95,0.001178,0,3200,42,43,44
+ToN_IoT_2000,Spectral NFST,53,7,,QuantileTransformer,-1,off,l05_exponential_kernel,0.00124,100,0.00124,0,3200,42,43,44
+ToN_IoT_2000,Spectral NFST,54,7,,QuantileTransformer,-1,off,l05_exponential_kernel,0.00124,105,0.001302,0,3200,42,43,44
+ToN_IoT_2000,Spectral NFST,55,7,,QuantileTransformer,-1,off,l05_exponential_kernel,0.00124,110,0.001364,0,3200,42,43,44
+ToN_IoT_2000,Spectral NFST,56,7,,StandardScaler,-1,off,l05_exponential_kernel,0.00124,90,0.001116,0,3200,42,43,44
+ToN_IoT_2000,Spectral NFST,57,7,,StandardScaler,-1,off,l05_exponential_kernel,0.00124,95,0.001178,0,3200,42,43,44
+ToN_IoT_2000,Spectral NFST,58,7,,StandardScaler,-1,off,l05_exponential_kernel,0.00124,100,0.00124,0,3200,42,43,44
+ToN_IoT_2000,Spectral NFST,59,7,,StandardScaler,-1,off,l05_exponential_kernel,0.00124,105,0.001302,0,3200,42,43,44
+ToN_IoT_2000,Spectral NFST,60,7,,StandardScaler,-1,off,l05_exponential_kernel,0.00124,110,0.001364,0,3200,42,43,44
+ToN_IoT_2000,Spectral NFST,61,8,,QuantileTransformer,-1,off,l05_exponential_kernel,0.00124,90,0.001116,0,3200,42,43,44
+ToN_IoT_2000,Spectral NFST,62,8,,QuantileTransformer,-1,off,l05_exponential_kernel,0.00124,95,0.001178,0,3200,42,43,44
+ToN_IoT_2000,Spectral NFST,63,8,,QuantileTransformer,-1,off,l05_exponential_kernel,0.00124,100,0.00124,0,3200,42,43,44
+ToN_IoT_2000,Spectral NFST,64,8,,QuantileTransformer,-1,off,l05_exponential_kernel,0.00124,105,0.001302,0,3200,42,43,44
+ToN_IoT_2000,Spectral NFST,65,8,,QuantileTransformer,-1,off,l05_exponential_kernel,0.00124,110,0.001364,0,3200,42,43,44
+ToN_IoT_2000,Spectral NFST,66,8,,StandardScaler,-1,off,l05_exponential_kernel,0.00124,90,0.001116,0,3200,42,43,44
+ToN_IoT_2000,Spectral NFST,67,8,,StandardScaler,-1,off,l05_exponential_kernel,0.00124,95,0.001178,0,3200,42,43,44
+ToN_IoT_2000,Spectral NFST,68,8,,StandardScaler,-1,off,l05_exponential_kernel,0.00124,100,0.00124,0,3200,42,43,44
+ToN_IoT_2000,Spectral NFST,69,8,,StandardScaler,-1,off,l05_exponential_kernel,0.00124,105,0.001302,0,3200,42,43,44
+ToN_IoT_2000,Spectral NFST,70,8,,StandardScaler,-1,off,l05_exponential_kernel,0.00124,110,0.001364,0,3200,42,43,44
+ToN_IoT_2000,Spectral NFST,71,9,,QuantileTransformer,-1,off,l05_exponential_kernel,0.00124,90,0.001116,0,3200,42,43,44
+ToN_IoT_2000,Spectral NFST,72,9,,QuantileTransformer,-1,off,l05_exponential_kernel,0.00124,95,0.001178,0,3200,42,43,44
+ToN_IoT_2000,Spectral NFST,73,9,,QuantileTransformer,-1,off,l05_exponential_kernel,0.00124,100,0.00124,0,3200,42,43,44
+ToN_IoT_2000,Spectral NFST,74,9,,QuantileTransformer,-1,off,l05_exponential_kernel,0.00124,105,0.001302,0,3200,42,43,44
+ToN_IoT_2000,Spectral NFST,75,9,,QuantileTransformer,-1,off,l05_exponential_kernel,0.00124,110,0.001364,0,3200,42,43,44
+ToN_IoT_2000,Spectral NFST,76,9,,StandardScaler,-1,off,l05_exponential_kernel,0.00124,90,0.001116,0,3200,42,43,44
+ToN_IoT_2000,Spectral NFST,77,9,,StandardScaler,-1,off,l05_exponential_kernel,0.00124,95,0.001178,0,3200,42,43,44
+ToN_IoT_2000,Spectral NFST,78,9,,StandardScaler,-1,off,l05_exponential_kernel,0.00124,100,0.00124,0,3200,42,43,44
+ToN_IoT_2000,Spectral NFST,79,9,,StandardScaler,-1,off,l05_exponential_kernel,0.00124,105,0.001302,0,3200,42,43,44
+ToN_IoT_2000,Spectral NFST,80,9,,StandardScaler,-1,off,l05_exponential_kernel,0.00124,110,0.001364,0,3200,42,43,44
+ToN_IoT_2000,Spectral NFST,81,10,,QuantileTransformer,-1,off,l05_exponential_kernel,0.00124,90,0.001116,0,3200,42,43,44
+ToN_IoT_2000,Spectral NFST,82,10,,QuantileTransformer,-1,off,l05_exponential_kernel,0.00124,95,0.001178,0,3200,42,43,44
+ToN_IoT_2000,Spectral NFST,83,10,,QuantileTransformer,-1,off,l05_exponential_kernel,0.00124,100,0.00124,0,3200,42,43,44
+ToN_IoT_2000,Spectral NFST,84,10,,QuantileTransformer,-1,off,l05_exponential_kernel,0.00124,105,0.001302,0,3200,42,43,44
+ToN_IoT_2000,Spectral NFST,85,10,,QuantileTransformer,-1,off,l05_exponential_kernel,0.00124,110,0.001364,0,3200,42,43,44
+ToN_IoT_2000,Spectral NFST,86,10,,StandardScaler,-1,off,l05_exponential_kernel,0.00124,90,0.001116,0,3200,42,43,44
+ToN_IoT_2000,Spectral NFST,87,10,,StandardScaler,-1,off,l05_exponential_kernel,0.00124,95,0.001178,0,3200,42,43,44
+ToN_IoT_2000,Spectral NFST,88,10,,StandardScaler,-1,off,l05_exponential_kernel,0.00124,100,0.00124,0,3200,42,43,44
+ToN_IoT_2000,Spectral NFST,89,10,,StandardScaler,-1,off,l05_exponential_kernel,0.00124,105,0.001302,0,3200,42,43,44
+ToN_IoT_2000,Spectral NFST,90,10,,StandardScaler,-1,off,l05_exponential_kernel,0.00124,110,0.001364,0,3200,42,43,44
+ToN_IoT_2000,nNFST,1,,5,QuantileTransformer,0,on,l05_exponential_kernel,0.01,90,0.009,0,3200,42,43,44
+ToN_IoT_2000,nNFST,2,,5,QuantileTransformer,0,on,l05_exponential_kernel,0.01,92.5,0.00925,0,3200,42,43,44
+ToN_IoT_2000,nNFST,3,,5,QuantileTransformer,0,on,l05_exponential_kernel,0.01,95,0.0095,0,3200,42,43,44
+ToN_IoT_2000,nNFST,4,,5,QuantileTransformer,0,on,l05_exponential_kernel,0.01,97.5,0.00975,0,3200,42,43,44
+ToN_IoT_2000,nNFST,5,,5,QuantileTransformer,0,on,l05_exponential_kernel,0.01,100,0.01,0,3200,42,43,44
+ToN_IoT_2000,nNFST,6,,5,QuantileTransformer,0,on,l05_exponential_kernel,0.01,102.5,0.01025,0,3200,42,43,44
+ToN_IoT_2000,nNFST,7,,5,QuantileTransformer,0,on,l05_exponential_kernel,0.01,105,0.0105,0,3200,42,43,44
+ToN_IoT_2000,nNFST,8,,5,QuantileTransformer,0,on,l05_exponential_kernel,0.01,107.5,0.01075,0,3200,42,43,44
+ToN_IoT_2000,nNFST,9,,5,QuantileTransformer,0,on,l05_exponential_kernel,0.01,110,0.011,0,3200,42,43,44
+ToN_IoT_2000,nNFST,10,,5,StandardScaler,0,on,l05_exponential_kernel,0.01,90,0.009,0,3200,42,43,44
+ToN_IoT_2000,nNFST,11,,5,StandardScaler,0,on,l05_exponential_kernel,0.01,92.5,0.00925,0,3200,42,43,44
+ToN_IoT_2000,nNFST,12,,5,StandardScaler,0,on,l05_exponential_kernel,0.01,95,0.0095,0,3200,42,43,44
+ToN_IoT_2000,nNFST,13,,5,StandardScaler,0,on,l05_exponential_kernel,0.01,97.5,0.00975,0,3200,42,43,44
+ToN_IoT_2000,nNFST,14,,5,StandardScaler,0,on,l05_exponential_kernel,0.01,100,0.01,0,3200,42,43,44
+ToN_IoT_2000,nNFST,15,,5,StandardScaler,0,on,l05_exponential_kernel,0.01,102.5,0.01025,0,3200,42,43,44
+ToN_IoT_2000,nNFST,16,,5,StandardScaler,0,on,l05_exponential_kernel,0.01,105,0.0105,0,3200,42,43,44
+ToN_IoT_2000,nNFST,17,,5,StandardScaler,0,on,l05_exponential_kernel,0.01,107.5,0.01075,0,3200,42,43,44
+ToN_IoT_2000,nNFST,18,,5,StandardScaler,0,on,l05_exponential_kernel,0.01,110,0.011,0,3200,42,43,44
+ToN_IoT_2000,nNFST,19,,10,QuantileTransformer,0,on,l05_exponential_kernel,0.01,90,0.009,0,3200,42,43,44
+ToN_IoT_2000,nNFST,20,,10,QuantileTransformer,0,on,l05_exponential_kernel,0.01,92.5,0.00925,0,3200,42,43,44
+ToN_IoT_2000,nNFST,21,,10,QuantileTransformer,0,on,l05_exponential_kernel,0.01,95,0.0095,0,3200,42,43,44
+ToN_IoT_2000,nNFST,22,,10,QuantileTransformer,0,on,l05_exponential_kernel,0.01,97.5,0.00975,0,3200,42,43,44
+ToN_IoT_2000,nNFST,23,,10,QuantileTransformer,0,on,l05_exponential_kernel,0.01,100,0.01,0,3200,42,43,44
+ToN_IoT_2000,nNFST,24,,10,QuantileTransformer,0,on,l05_exponential_kernel,0.01,102.5,0.01025,0,3200,42,43,44
+ToN_IoT_2000,nNFST,25,,10,QuantileTransformer,0,on,l05_exponential_kernel,0.01,105,0.0105,0,3200,42,43,44
+ToN_IoT_2000,nNFST,26,,10,QuantileTransformer,0,on,l05_exponential_kernel,0.01,107.5,0.01075,0,3200,42,43,44
+ToN_IoT_2000,nNFST,27,,10,QuantileTransformer,0,on,l05_exponential_kernel,0.01,110,0.011,0,3200,42,43,44
+ToN_IoT_2000,nNFST,28,,10,StandardScaler,0,on,l05_exponential_kernel,0.01,90,0.009,0,3200,42,43,44
+ToN_IoT_2000,nNFST,29,,10,StandardScaler,0,on,l05_exponential_kernel,0.01,92.5,0.00925,0,3200,42,43,44
+ToN_IoT_2000,nNFST,30,,10,StandardScaler,0,on,l05_exponential_kernel,0.01,95,0.0095,0,3200,42,43,44
+ToN_IoT_2000,nNFST,31,,10,StandardScaler,0,on,l05_exponential_kernel,0.01,97.5,0.00975,0,3200,42,43,44
+ToN_IoT_2000,nNFST,32,,10,StandardScaler,0,on,l05_exponential_kernel,0.01,100,0.01,0,3200,42,43,44
+ToN_IoT_2000,nNFST,33,,10,StandardScaler,0,on,l05_exponential_kernel,0.01,102.5,0.01025,0,3200,42,43,44
+ToN_IoT_2000,nNFST,34,,10,StandardScaler,0,on,l05_exponential_kernel,0.01,105,0.0105,0,3200,42,43,44
+ToN_IoT_2000,nNFST,35,,10,StandardScaler,0,on,l05_exponential_kernel,0.01,107.5,0.01075,0,3200,42,43,44
+ToN_IoT_2000,nNFST,36,,10,StandardScaler,0,on,l05_exponential_kernel,0.01,110,0.011,0,3200,42,43,44
+ToN_IoT_2000,nNFST,37,,15,QuantileTransformer,0,on,l05_exponential_kernel,0.01,90,0.009,0,3200,42,43,44
+ToN_IoT_2000,nNFST,38,,15,QuantileTransformer,0,on,l05_exponential_kernel,0.01,92.5,0.00925,0,3200,42,43,44
+ToN_IoT_2000,nNFST,39,,15,QuantileTransformer,0,on,l05_exponential_kernel,0.01,95,0.0095,0,3200,42,43,44
+ToN_IoT_2000,nNFST,40,,15,QuantileTransformer,0,on,l05_exponential_kernel,0.01,97.5,0.00975,0,3200,42,43,44
+ToN_IoT_2000,nNFST,41,,15,QuantileTransformer,0,on,l05_exponential_kernel,0.01,100,0.01,0,3200,42,43,44
+ToN_IoT_2000,nNFST,42,,15,QuantileTransformer,0,on,l05_exponential_kernel,0.01,102.5,0.01025,0,3200,42,43,44
+ToN_IoT_2000,nNFST,43,,15,QuantileTransformer,0,on,l05_exponential_kernel,0.01,105,0.0105,0,3200,42,43,44
+ToN_IoT_2000,nNFST,44,,15,QuantileTransformer,0,on,l05_exponential_kernel,0.01,107.5,0.01075,0,3200,42,43,44
+ToN_IoT_2000,nNFST,45,,15,QuantileTransformer,0,on,l05_exponential_kernel,0.01,110,0.011,0,3200,42,43,44
+ToN_IoT_2000,nNFST,46,,15,StandardScaler,0,on,l05_exponential_kernel,0.01,90,0.009,0,3200,42,43,44
+ToN_IoT_2000,nNFST,47,,15,StandardScaler,0,on,l05_exponential_kernel,0.01,92.5,0.00925,0,3200,42,43,44
+ToN_IoT_2000,nNFST,48,,15,StandardScaler,0,on,l05_exponential_kernel,0.01,95,0.0095,0,3200,42,43,44
+ToN_IoT_2000,nNFST,49,,15,StandardScaler,0,on,l05_exponential_kernel,0.01,97.5,0.00975,0,3200,42,43,44
+ToN_IoT_2000,nNFST,50,,15,StandardScaler,0,on,l05_exponential_kernel,0.01,100,0.01,1,3200,42,43,44
+ToN_IoT_2000,nNFST,51,,15,StandardScaler,0,on,l05_exponential_kernel,0.01,102.5,0.01025,0,3200,42,43,44
+ToN_IoT_2000,nNFST,52,,15,StandardScaler,0,on,l05_exponential_kernel,0.01,105,0.0105,0,3200,42,43,44
+ToN_IoT_2000,nNFST,53,,15,StandardScaler,0,on,l05_exponential_kernel,0.01,107.5,0.01075,0,3200,42,43,44
+ToN_IoT_2000,nNFST,54,,15,StandardScaler,0,on,l05_exponential_kernel,0.01,110,0.011,0,3200,42,43,44
+ToN_IoT_2000,nNFST,55,,20,QuantileTransformer,0,on,l05_exponential_kernel,0.01,90,0.009,0,3200,42,43,44
+ToN_IoT_2000,nNFST,56,,20,QuantileTransformer,0,on,l05_exponential_kernel,0.01,92.5,0.00925,0,3200,42,43,44
+ToN_IoT_2000,nNFST,57,,20,QuantileTransformer,0,on,l05_exponential_kernel,0.01,95,0.0095,0,3200,42,43,44
+ToN_IoT_2000,nNFST,58,,20,QuantileTransformer,0,on,l05_exponential_kernel,0.01,97.5,0.00975,0,3200,42,43,44
+ToN_IoT_2000,nNFST,59,,20,QuantileTransformer,0,on,l05_exponential_kernel,0.01,100,0.01,0,3200,42,43,44
+ToN_IoT_2000,nNFST,60,,20,QuantileTransformer,0,on,l05_exponential_kernel,0.01,102.5,0.01025,0,3200,42,43,44
+ToN_IoT_2000,nNFST,61,,20,QuantileTransformer,0,on,l05_exponential_kernel,0.01,105,0.0105,0,3200,42,43,44
+ToN_IoT_2000,nNFST,62,,20,QuantileTransformer,0,on,l05_exponential_kernel,0.01,107.5,0.01075,0,3200,42,43,44
+ToN_IoT_2000,nNFST,63,,20,QuantileTransformer,0,on,l05_exponential_kernel,0.01,110,0.011,0,3200,42,43,44
+ToN_IoT_2000,nNFST,64,,20,StandardScaler,0,on,l05_exponential_kernel,0.01,90,0.009,0,3200,42,43,44
+ToN_IoT_2000,nNFST,65,,20,StandardScaler,0,on,l05_exponential_kernel,0.01,92.5,0.00925,0,3200,42,43,44
+ToN_IoT_2000,nNFST,66,,20,StandardScaler,0,on,l05_exponential_kernel,0.01,95,0.0095,0,3200,42,43,44
+ToN_IoT_2000,nNFST,67,,20,StandardScaler,0,on,l05_exponential_kernel,0.01,97.5,0.00975,0,3200,42,43,44
+ToN_IoT_2000,nNFST,68,,20,StandardScaler,0,on,l05_exponential_kernel,0.01,100,0.01,0,3200,42,43,44
+ToN_IoT_2000,nNFST,69,,20,StandardScaler,0,on,l05_exponential_kernel,0.01,102.5,0.01025,0,3200,42,43,44
+ToN_IoT_2000,nNFST,70,,20,StandardScaler,0,on,l05_exponential_kernel,0.01,105,0.0105,0,3200,42,43,44
+ToN_IoT_2000,nNFST,71,,20,StandardScaler,0,on,l05_exponential_kernel,0.01,107.5,0.01075,0,3200,42,43,44
+ToN_IoT_2000,nNFST,72,,20,StandardScaler,0,on,l05_exponential_kernel,0.01,110,0.011,0,3200,42,43,44
+ToN_IoT_2000,nNFST,73,,30,QuantileTransformer,0,on,l05_exponential_kernel,0.01,90,0.009,0,3200,42,43,44
+ToN_IoT_2000,nNFST,74,,30,QuantileTransformer,0,on,l05_exponential_kernel,0.01,92.5,0.00925,0,3200,42,43,44
+ToN_IoT_2000,nNFST,75,,30,QuantileTransformer,0,on,l05_exponential_kernel,0.01,95,0.0095,0,3200,42,43,44
+ToN_IoT_2000,nNFST,76,,30,QuantileTransformer,0,on,l05_exponential_kernel,0.01,97.5,0.00975,0,3200,42,43,44
+ToN_IoT_2000,nNFST,77,,30,QuantileTransformer,0,on,l05_exponential_kernel,0.01,100,0.01,0,3200,42,43,44
+ToN_IoT_2000,nNFST,78,,30,QuantileTransformer,0,on,l05_exponential_kernel,0.01,102.5,0.01025,0,3200,42,43,44
+ToN_IoT_2000,nNFST,79,,30,QuantileTransformer,0,on,l05_exponential_kernel,0.01,105,0.0105,0,3200,42,43,44
+ToN_IoT_2000,nNFST,80,,30,QuantileTransformer,0,on,l05_exponential_kernel,0.01,107.5,0.01075,0,3200,42,43,44
+ToN_IoT_2000,nNFST,81,,30,QuantileTransformer,0,on,l05_exponential_kernel,0.01,110,0.011,0,3200,42,43,44
+ToN_IoT_2000,nNFST,82,,30,StandardScaler,0,on,l05_exponential_kernel,0.01,90,0.009,0,3200,42,43,44
+ToN_IoT_2000,nNFST,83,,30,StandardScaler,0,on,l05_exponential_kernel,0.01,92.5,0.00925,0,3200,42,43,44
+ToN_IoT_2000,nNFST,84,,30,StandardScaler,0,on,l05_exponential_kernel,0.01,95,0.0095,0,3200,42,43,44
+ToN_IoT_2000,nNFST,85,,30,StandardScaler,0,on,l05_exponential_kernel,0.01,97.5,0.00975,0,3200,42,43,44
+ToN_IoT_2000,nNFST,86,,30,StandardScaler,0,on,l05_exponential_kernel,0.01,100,0.01,0,3200,42,43,44
+ToN_IoT_2000,nNFST,87,,30,StandardScaler,0,on,l05_exponential_kernel,0.01,102.5,0.01025,0,3200,42,43,44
+ToN_IoT_2000,nNFST,88,,30,StandardScaler,0,on,l05_exponential_kernel,0.01,105,0.0105,0,3200,42,43,44
+ToN_IoT_2000,nNFST,89,,30,StandardScaler,0,on,l05_exponential_kernel,0.01,107.5,0.01075,0,3200,42,43,44
+ToN_IoT_2000,nNFST,90,,30,StandardScaler,0,on,l05_exponential_kernel,0.01,110,0.011,0,3200,42,43,44
+N_BaIoT_1000,Spectral NFST,1,2,,QuantileTransformer,-1,off,l05_exponential_kernel,0.001,90,0.0009,0,3200,42,43,44
+N_BaIoT_1000,Spectral NFST,2,2,,QuantileTransformer,-1,off,l05_exponential_kernel,0.001,95,0.00095,0,3200,42,43,44
+N_BaIoT_1000,Spectral NFST,3,2,,QuantileTransformer,-1,off,l05_exponential_kernel,0.001,100,0.001,0,3200,42,43,44
+N_BaIoT_1000,Spectral NFST,4,2,,QuantileTransformer,-1,off,l05_exponential_kernel,0.001,105,0.00105,0,3200,42,43,44
+N_BaIoT_1000,Spectral NFST,5,2,,QuantileTransformer,-1,off,l05_exponential_kernel,0.001,110,0.0011,0,3200,42,43,44
+N_BaIoT_1000,Spectral NFST,6,2,,StandardScaler,-1,off,l05_exponential_kernel,0.001,90,0.0009,0,3200,42,43,44
+N_BaIoT_1000,Spectral NFST,7,2,,StandardScaler,-1,off,l05_exponential_kernel,0.001,95,0.00095,0,3200,42,43,44
+N_BaIoT_1000,Spectral NFST,8,2,,StandardScaler,-1,off,l05_exponential_kernel,0.001,100,0.001,0,3200,42,43,44
+N_BaIoT_1000,Spectral NFST,9,2,,StandardScaler,-1,off,l05_exponential_kernel,0.001,105,0.00105,0,3200,42,43,44
+N_BaIoT_1000,Spectral NFST,10,2,,StandardScaler,-1,off,l05_exponential_kernel,0.001,110,0.0011,0,3200,42,43,44
+N_BaIoT_1000,Spectral NFST,11,3,,QuantileTransformer,-1,off,l05_exponential_kernel,0.001,90,0.0009,0,3200,42,43,44
+N_BaIoT_1000,Spectral NFST,12,3,,QuantileTransformer,-1,off,l05_exponential_kernel,0.001,95,0.00095,0,3200,42,43,44
+N_BaIoT_1000,Spectral NFST,13,3,,QuantileTransformer,-1,off,l05_exponential_kernel,0.001,100,0.001,0,3200,42,43,44
+N_BaIoT_1000,Spectral NFST,14,3,,QuantileTransformer,-1,off,l05_exponential_kernel,0.001,105,0.00105,0,3200,42,43,44
+N_BaIoT_1000,Spectral NFST,15,3,,QuantileTransformer,-1,off,l05_exponential_kernel,0.001,110,0.0011,0,3200,42,43,44
+N_BaIoT_1000,Spectral NFST,16,3,,StandardScaler,-1,off,l05_exponential_kernel,0.001,90,0.0009,0,3200,42,43,44
+N_BaIoT_1000,Spectral NFST,17,3,,StandardScaler,-1,off,l05_exponential_kernel,0.001,95,0.00095,0,3200,42,43,44
+N_BaIoT_1000,Spectral NFST,18,3,,StandardScaler,-1,off,l05_exponential_kernel,0.001,100,0.001,0,3200,42,43,44
+N_BaIoT_1000,Spectral NFST,19,3,,StandardScaler,-1,off,l05_exponential_kernel,0.001,105,0.00105,0,3200,42,43,44
+N_BaIoT_1000,Spectral NFST,20,3,,StandardScaler,-1,off,l05_exponential_kernel,0.001,110,0.0011,0,3200,42,43,44
+N_BaIoT_1000,Spectral NFST,21,4,,QuantileTransformer,-1,off,l05_exponential_kernel,0.001,90,0.0009,0,3200,42,43,44
+N_BaIoT_1000,Spectral NFST,22,4,,QuantileTransformer,-1,off,l05_exponential_kernel,0.001,95,0.00095,0,3200,42,43,44
+N_BaIoT_1000,Spectral NFST,23,4,,QuantileTransformer,-1,off,l05_exponential_kernel,0.001,100,0.001,0,3200,42,43,44
+N_BaIoT_1000,Spectral NFST,24,4,,QuantileTransformer,-1,off,l05_exponential_kernel,0.001,105,0.00105,0,3200,42,43,44
+N_BaIoT_1000,Spectral NFST,25,4,,QuantileTransformer,-1,off,l05_exponential_kernel,0.001,110,0.0011,0,3200,42,43,44
+N_BaIoT_1000,Spectral NFST,26,4,,StandardScaler,-1,off,l05_exponential_kernel,0.001,90,0.0009,0,3200,42,43,44
+N_BaIoT_1000,Spectral NFST,27,4,,StandardScaler,-1,off,l05_exponential_kernel,0.001,95,0.00095,0,3200,42,43,44
+N_BaIoT_1000,Spectral NFST,28,4,,StandardScaler,-1,off,l05_exponential_kernel,0.001,100,0.001,0,3200,42,43,44
+N_BaIoT_1000,Spectral NFST,29,4,,StandardScaler,-1,off,l05_exponential_kernel,0.001,105,0.00105,0,3200,42,43,44
+N_BaIoT_1000,Spectral NFST,30,4,,StandardScaler,-1,off,l05_exponential_kernel,0.001,110,0.0011,0,3200,42,43,44
+N_BaIoT_1000,Spectral NFST,31,5,,QuantileTransformer,-1,off,l05_exponential_kernel,0.001,90,0.0009,0,3200,42,43,44
+N_BaIoT_1000,Spectral NFST,32,5,,QuantileTransformer,-1,off,l05_exponential_kernel,0.001,95,0.00095,0,3200,42,43,44
+N_BaIoT_1000,Spectral NFST,33,5,,QuantileTransformer,-1,off,l05_exponential_kernel,0.001,100,0.001,1,3200,42,43,44
+N_BaIoT_1000,Spectral NFST,34,5,,QuantileTransformer,-1,off,l05_exponential_kernel,0.001,105,0.00105,0,3200,42,43,44
+N_BaIoT_1000,Spectral NFST,35,5,,QuantileTransformer,-1,off,l05_exponential_kernel,0.001,110,0.0011,0,3200,42,43,44
+N_BaIoT_1000,Spectral NFST,36,5,,StandardScaler,-1,off,l05_exponential_kernel,0.001,90,0.0009,0,3200,42,43,44
+N_BaIoT_1000,Spectral NFST,37,5,,StandardScaler,-1,off,l05_exponential_kernel,0.001,95,0.00095,0,3200,42,43,44
+N_BaIoT_1000,Spectral NFST,38,5,,StandardScaler,-1,off,l05_exponential_kernel,0.001,100,0.001,0,3200,42,43,44
+N_BaIoT_1000,Spectral NFST,39,5,,StandardScaler,-1,off,l05_exponential_kernel,0.001,105,0.00105,0,3200,42,43,44
+N_BaIoT_1000,Spectral NFST,40,5,,StandardScaler,-1,off,l05_exponential_kernel,0.001,110,0.0011,0,3200,42,43,44
+N_BaIoT_1000,Spectral NFST,41,6,,QuantileTransformer,-1,off,l05_exponential_kernel,0.001,90,0.0009,0,3200,42,43,44
+N_BaIoT_1000,Spectral NFST,42,6,,QuantileTransformer,-1,off,l05_exponential_kernel,0.001,95,0.00095,0,3200,42,43,44
+N_BaIoT_1000,Spectral NFST,43,6,,QuantileTransformer,-1,off,l05_exponential_kernel,0.001,100,0.001,0,3200,42,43,44
+N_BaIoT_1000,Spectral NFST,44,6,,QuantileTransformer,-1,off,l05_exponential_kernel,0.001,105,0.00105,0,3200,42,43,44
+N_BaIoT_1000,Spectral NFST,45,6,,QuantileTransformer,-1,off,l05_exponential_kernel,0.001,110,0.0011,0,3200,42,43,44
+N_BaIoT_1000,Spectral NFST,46,6,,StandardScaler,-1,off,l05_exponential_kernel,0.001,90,0.0009,0,3200,42,43,44
+N_BaIoT_1000,Spectral NFST,47,6,,StandardScaler,-1,off,l05_exponential_kernel,0.001,95,0.00095,0,3200,42,43,44
+N_BaIoT_1000,Spectral NFST,48,6,,StandardScaler,-1,off,l05_exponential_kernel,0.001,100,0.001,0,3200,42,43,44
+N_BaIoT_1000,Spectral NFST,49,6,,StandardScaler,-1,off,l05_exponential_kernel,0.001,105,0.00105,0,3200,42,43,44
+N_BaIoT_1000,Spectral NFST,50,6,,StandardScaler,-1,off,l05_exponential_kernel,0.001,110,0.0011,0,3200,42,43,44
+N_BaIoT_1000,Spectral NFST,51,7,,QuantileTransformer,-1,off,l05_exponential_kernel,0.001,90,0.0009,0,3200,42,43,44
+N_BaIoT_1000,Spectral NFST,52,7,,QuantileTransformer,-1,off,l05_exponential_kernel,0.001,95,0.00095,0,3200,42,43,44
+N_BaIoT_1000,Spectral NFST,53,7,,QuantileTransformer,-1,off,l05_exponential_kernel,0.001,100,0.001,0,3200,42,43,44
+N_BaIoT_1000,Spectral NFST,54,7,,QuantileTransformer,-1,off,l05_exponential_kernel,0.001,105,0.00105,0,3200,42,43,44
+N_BaIoT_1000,Spectral NFST,55,7,,QuantileTransformer,-1,off,l05_exponential_kernel,0.001,110,0.0011,0,3200,42,43,44
+N_BaIoT_1000,Spectral NFST,56,7,,StandardScaler,-1,off,l05_exponential_kernel,0.001,90,0.0009,0,3200,42,43,44
+N_BaIoT_1000,Spectral NFST,57,7,,StandardScaler,-1,off,l05_exponential_kernel,0.001,95,0.00095,0,3200,42,43,44
+N_BaIoT_1000,Spectral NFST,58,7,,StandardScaler,-1,off,l05_exponential_kernel,0.001,100,0.001,0,3200,42,43,44
+N_BaIoT_1000,Spectral NFST,59,7,,StandardScaler,-1,off,l05_exponential_kernel,0.001,105,0.00105,0,3200,42,43,44
+N_BaIoT_1000,Spectral NFST,60,7,,StandardScaler,-1,off,l05_exponential_kernel,0.001,110,0.0011,0,3200,42,43,44
+N_BaIoT_1000,Spectral NFST,61,8,,QuantileTransformer,-1,off,l05_exponential_kernel,0.001,90,0.0009,0,3200,42,43,44
+N_BaIoT_1000,Spectral NFST,62,8,,QuantileTransformer,-1,off,l05_exponential_kernel,0.001,95,0.00095,0,3200,42,43,44
+N_BaIoT_1000,Spectral NFST,63,8,,QuantileTransformer,-1,off,l05_exponential_kernel,0.001,100,0.001,0,3200,42,43,44
+N_BaIoT_1000,Spectral NFST,64,8,,QuantileTransformer,-1,off,l05_exponential_kernel,0.001,105,0.00105,0,3200,42,43,44
+N_BaIoT_1000,Spectral NFST,65,8,,QuantileTransformer,-1,off,l05_exponential_kernel,0.001,110,0.0011,0,3200,42,43,44
+N_BaIoT_1000,Spectral NFST,66,8,,StandardScaler,-1,off,l05_exponential_kernel,0.001,90,0.0009,0,3200,42,43,44
+N_BaIoT_1000,Spectral NFST,67,8,,StandardScaler,-1,off,l05_exponential_kernel,0.001,95,0.00095,0,3200,42,43,44
+N_BaIoT_1000,Spectral NFST,68,8,,StandardScaler,-1,off,l05_exponential_kernel,0.001,100,0.001,0,3200,42,43,44
+N_BaIoT_1000,Spectral NFST,69,8,,StandardScaler,-1,off,l05_exponential_kernel,0.001,105,0.00105,0,3200,42,43,44
+N_BaIoT_1000,Spectral NFST,70,8,,StandardScaler,-1,off,l05_exponential_kernel,0.001,110,0.0011,0,3200,42,43,44
+N_BaIoT_1000,Spectral NFST,71,9,,QuantileTransformer,-1,off,l05_exponential_kernel,0.001,90,0.0009,0,3200,42,43,44
+N_BaIoT_1000,Spectral NFST,72,9,,QuantileTransformer,-1,off,l05_exponential_kernel,0.001,95,0.00095,0,3200,42,43,44
+N_BaIoT_1000,Spectral NFST,73,9,,QuantileTransformer,-1,off,l05_exponential_kernel,0.001,100,0.001,0,3200,42,43,44
+N_BaIoT_1000,Spectral NFST,74,9,,QuantileTransformer,-1,off,l05_exponential_kernel,0.001,105,0.00105,0,3200,42,43,44
+N_BaIoT_1000,Spectral NFST,75,9,,QuantileTransformer,-1,off,l05_exponential_kernel,0.001,110,0.0011,0,3200,42,43,44
+N_BaIoT_1000,Spectral NFST,76,9,,StandardScaler,-1,off,l05_exponential_kernel,0.001,90,0.0009,0,3200,42,43,44
+N_BaIoT_1000,Spectral NFST,77,9,,StandardScaler,-1,off,l05_exponential_kernel,0.001,95,0.00095,0,3200,42,43,44
+N_BaIoT_1000,Spectral NFST,78,9,,StandardScaler,-1,off,l05_exponential_kernel,0.001,100,0.001,0,3200,42,43,44
+N_BaIoT_1000,Spectral NFST,79,9,,StandardScaler,-1,off,l05_exponential_kernel,0.001,105,0.00105,0,3200,42,43,44
+N_BaIoT_1000,Spectral NFST,80,9,,StandardScaler,-1,off,l05_exponential_kernel,0.001,110,0.0011,0,3200,42,43,44
+N_BaIoT_1000,Spectral NFST,81,10,,QuantileTransformer,-1,off,l05_exponential_kernel,0.001,90,0.0009,0,3200,42,43,44
+N_BaIoT_1000,Spectral NFST,82,10,,QuantileTransformer,-1,off,l05_exponential_kernel,0.001,95,0.00095,0,3200,42,43,44
+N_BaIoT_1000,Spectral NFST,83,10,,QuantileTransformer,-1,off,l05_exponential_kernel,0.001,100,0.001,0,3200,42,43,44
+N_BaIoT_1000,Spectral NFST,84,10,,QuantileTransformer,-1,off,l05_exponential_kernel,0.001,105,0.00105,0,3200,42,43,44
+N_BaIoT_1000,Spectral NFST,85,10,,QuantileTransformer,-1,off,l05_exponential_kernel,0.001,110,0.0011,0,3200,42,43,44
+N_BaIoT_1000,Spectral NFST,86,10,,StandardScaler,-1,off,l05_exponential_kernel,0.001,90,0.0009,0,3200,42,43,44
+N_BaIoT_1000,Spectral NFST,87,10,,StandardScaler,-1,off,l05_exponential_kernel,0.001,95,0.00095,0,3200,42,43,44
+N_BaIoT_1000,Spectral NFST,88,10,,StandardScaler,-1,off,l05_exponential_kernel,0.001,100,0.001,0,3200,42,43,44
+N_BaIoT_1000,Spectral NFST,89,10,,StandardScaler,-1,off,l05_exponential_kernel,0.001,105,0.00105,0,3200,42,43,44
+N_BaIoT_1000,Spectral NFST,90,10,,StandardScaler,-1,off,l05_exponential_kernel,0.001,110,0.0011,0,3200,42,43,44
+N_BaIoT_1000,nNFST,1,,5,QuantileTransformer,0,on,l05_exponential_kernel,0.001,90,0.0009,0,3200,42,43,44
+N_BaIoT_1000,nNFST,2,,5,QuantileTransformer,0,on,l05_exponential_kernel,0.001,92.5,0.000925,0,3200,42,43,44
+N_BaIoT_1000,nNFST,3,,5,QuantileTransformer,0,on,l05_exponential_kernel,0.001,95,0.00095,0,3200,42,43,44
+N_BaIoT_1000,nNFST,4,,5,QuantileTransformer,0,on,l05_exponential_kernel,0.001,97.5,0.000975,0,3200,42,43,44
+N_BaIoT_1000,nNFST,5,,5,QuantileTransformer,0,on,l05_exponential_kernel,0.001,100,0.001,0,3200,42,43,44
+N_BaIoT_1000,nNFST,6,,5,QuantileTransformer,0,on,l05_exponential_kernel,0.001,102.5,0.001025,0,3200,42,43,44
+N_BaIoT_1000,nNFST,7,,5,QuantileTransformer,0,on,l05_exponential_kernel,0.001,105,0.00105,0,3200,42,43,44
+N_BaIoT_1000,nNFST,8,,5,QuantileTransformer,0,on,l05_exponential_kernel,0.001,107.5,0.001075,0,3200,42,43,44
+N_BaIoT_1000,nNFST,9,,5,QuantileTransformer,0,on,l05_exponential_kernel,0.001,110,0.0011,0,3200,42,43,44
+N_BaIoT_1000,nNFST,10,,5,StandardScaler,0,on,l05_exponential_kernel,0.001,90,0.0009,0,3200,42,43,44
+N_BaIoT_1000,nNFST,11,,5,StandardScaler,0,on,l05_exponential_kernel,0.001,92.5,0.000925,0,3200,42,43,44
+N_BaIoT_1000,nNFST,12,,5,StandardScaler,0,on,l05_exponential_kernel,0.001,95,0.00095,0,3200,42,43,44
+N_BaIoT_1000,nNFST,13,,5,StandardScaler,0,on,l05_exponential_kernel,0.001,97.5,0.000975,0,3200,42,43,44
+N_BaIoT_1000,nNFST,14,,5,StandardScaler,0,on,l05_exponential_kernel,0.001,100,0.001,0,3200,42,43,44
+N_BaIoT_1000,nNFST,15,,5,StandardScaler,0,on,l05_exponential_kernel,0.001,102.5,0.001025,0,3200,42,43,44
+N_BaIoT_1000,nNFST,16,,5,StandardScaler,0,on,l05_exponential_kernel,0.001,105,0.00105,0,3200,42,43,44
+N_BaIoT_1000,nNFST,17,,5,StandardScaler,0,on,l05_exponential_kernel,0.001,107.5,0.001075,0,3200,42,43,44
+N_BaIoT_1000,nNFST,18,,5,StandardScaler,0,on,l05_exponential_kernel,0.001,110,0.0011,0,3200,42,43,44
+N_BaIoT_1000,nNFST,19,,10,QuantileTransformer,0,on,l05_exponential_kernel,0.001,90,0.0009,0,3200,42,43,44
+N_BaIoT_1000,nNFST,20,,10,QuantileTransformer,0,on,l05_exponential_kernel,0.001,92.5,0.000925,0,3200,42,43,44
+N_BaIoT_1000,nNFST,21,,10,QuantileTransformer,0,on,l05_exponential_kernel,0.001,95,0.00095,0,3200,42,43,44
+N_BaIoT_1000,nNFST,22,,10,QuantileTransformer,0,on,l05_exponential_kernel,0.001,97.5,0.000975,0,3200,42,43,44
+N_BaIoT_1000,nNFST,23,,10,QuantileTransformer,0,on,l05_exponential_kernel,0.001,100,0.001,0,3200,42,43,44
+N_BaIoT_1000,nNFST,24,,10,QuantileTransformer,0,on,l05_exponential_kernel,0.001,102.5,0.001025,0,3200,42,43,44
+N_BaIoT_1000,nNFST,25,,10,QuantileTransformer,0,on,l05_exponential_kernel,0.001,105,0.00105,0,3200,42,43,44
+N_BaIoT_1000,nNFST,26,,10,QuantileTransformer,0,on,l05_exponential_kernel,0.001,107.5,0.001075,0,3200,42,43,44
+N_BaIoT_1000,nNFST,27,,10,QuantileTransformer,0,on,l05_exponential_kernel,0.001,110,0.0011,0,3200,42,43,44
+N_BaIoT_1000,nNFST,28,,10,StandardScaler,0,on,l05_exponential_kernel,0.001,90,0.0009,0,3200,42,43,44
+N_BaIoT_1000,nNFST,29,,10,StandardScaler,0,on,l05_exponential_kernel,0.001,92.5,0.000925,0,3200,42,43,44
+N_BaIoT_1000,nNFST,30,,10,StandardScaler,0,on,l05_exponential_kernel,0.001,95,0.00095,0,3200,42,43,44
+N_BaIoT_1000,nNFST,31,,10,StandardScaler,0,on,l05_exponential_kernel,0.001,97.5,0.000975,0,3200,42,43,44
+N_BaIoT_1000,nNFST,32,,10,StandardScaler,0,on,l05_exponential_kernel,0.001,100,0.001,0,3200,42,43,44
+N_BaIoT_1000,nNFST,33,,10,StandardScaler,0,on,l05_exponential_kernel,0.001,102.5,0.001025,0,3200,42,43,44
+N_BaIoT_1000,nNFST,34,,10,StandardScaler,0,on,l05_exponential_kernel,0.001,105,0.00105,0,3200,42,43,44
+N_BaIoT_1000,nNFST,35,,10,StandardScaler,0,on,l05_exponential_kernel,0.001,107.5,0.001075,0,3200,42,43,44
+N_BaIoT_1000,nNFST,36,,10,StandardScaler,0,on,l05_exponential_kernel,0.001,110,0.0011,0,3200,42,43,44
+N_BaIoT_1000,nNFST,37,,15,QuantileTransformer,0,on,l05_exponential_kernel,0.001,90,0.0009,0,3200,42,43,44
+N_BaIoT_1000,nNFST,38,,15,QuantileTransformer,0,on,l05_exponential_kernel,0.001,92.5,0.000925,0,3200,42,43,44
+N_BaIoT_1000,nNFST,39,,15,QuantileTransformer,0,on,l05_exponential_kernel,0.001,95,0.00095,0,3200,42,43,44
+N_BaIoT_1000,nNFST,40,,15,QuantileTransformer,0,on,l05_exponential_kernel,0.001,97.5,0.000975,0,3200,42,43,44
+N_BaIoT_1000,nNFST,41,,15,QuantileTransformer,0,on,l05_exponential_kernel,0.001,100,0.001,1,3200,42,43,44
+N_BaIoT_1000,nNFST,42,,15,QuantileTransformer,0,on,l05_exponential_kernel,0.001,102.5,0.001025,0,3200,42,43,44
+N_BaIoT_1000,nNFST,43,,15,QuantileTransformer,0,on,l05_exponential_kernel,0.001,105,0.00105,0,3200,42,43,44
+N_BaIoT_1000,nNFST,44,,15,QuantileTransformer,0,on,l05_exponential_kernel,0.001,107.5,0.001075,0,3200,42,43,44
+N_BaIoT_1000,nNFST,45,,15,QuantileTransformer,0,on,l05_exponential_kernel,0.001,110,0.0011,0,3200,42,43,44
+N_BaIoT_1000,nNFST,46,,15,StandardScaler,0,on,l05_exponential_kernel,0.001,90,0.0009,0,3200,42,43,44
+N_BaIoT_1000,nNFST,47,,15,StandardScaler,0,on,l05_exponential_kernel,0.001,92.5,0.000925,0,3200,42,43,44
+N_BaIoT_1000,nNFST,48,,15,StandardScaler,0,on,l05_exponential_kernel,0.001,95,0.00095,0,3200,42,43,44
+N_BaIoT_1000,nNFST,49,,15,StandardScaler,0,on,l05_exponential_kernel,0.001,97.5,0.000975,0,3200,42,43,44
+N_BaIoT_1000,nNFST,50,,15,StandardScaler,0,on,l05_exponential_kernel,0.001,100,0.001,0,3200,42,43,44
+N_BaIoT_1000,nNFST,51,,15,StandardScaler,0,on,l05_exponential_kernel,0.001,102.5,0.001025,0,3200,42,43,44
+N_BaIoT_1000,nNFST,52,,15,StandardScaler,0,on,l05_exponential_kernel,0.001,105,0.00105,0,3200,42,43,44
+N_BaIoT_1000,nNFST,53,,15,StandardScaler,0,on,l05_exponential_kernel,0.001,107.5,0.001075,0,3200,42,43,44
+N_BaIoT_1000,nNFST,54,,15,StandardScaler,0,on,l05_exponential_kernel,0.001,110,0.0011,0,3200,42,43,44
+N_BaIoT_1000,nNFST,55,,20,QuantileTransformer,0,on,l05_exponential_kernel,0.001,90,0.0009,0,3200,42,43,44
+N_BaIoT_1000,nNFST,56,,20,QuantileTransformer,0,on,l05_exponential_kernel,0.001,92.5,0.000925,0,3200,42,43,44
+N_BaIoT_1000,nNFST,57,,20,QuantileTransformer,0,on,l05_exponential_kernel,0.001,95,0.00095,0,3200,42,43,44
+N_BaIoT_1000,nNFST,58,,20,QuantileTransformer,0,on,l05_exponential_kernel,0.001,97.5,0.000975,0,3200,42,43,44
+N_BaIoT_1000,nNFST,59,,20,QuantileTransformer,0,on,l05_exponential_kernel,0.001,100,0.001,0,3200,42,43,44
+N_BaIoT_1000,nNFST,60,,20,QuantileTransformer,0,on,l05_exponential_kernel,0.001,102.5,0.001025,0,3200,42,43,44
+N_BaIoT_1000,nNFST,61,,20,QuantileTransformer,0,on,l05_exponential_kernel,0.001,105,0.00105,0,3200,42,43,44
+N_BaIoT_1000,nNFST,62,,20,QuantileTransformer,0,on,l05_exponential_kernel,0.001,107.5,0.001075,0,3200,42,43,44
+N_BaIoT_1000,nNFST,63,,20,QuantileTransformer,0,on,l05_exponential_kernel,0.001,110,0.0011,0,3200,42,43,44
+N_BaIoT_1000,nNFST,64,,20,StandardScaler,0,on,l05_exponential_kernel,0.001,90,0.0009,0,3200,42,43,44
+N_BaIoT_1000,nNFST,65,,20,StandardScaler,0,on,l05_exponential_kernel,0.001,92.5,0.000925,0,3200,42,43,44
+N_BaIoT_1000,nNFST,66,,20,StandardScaler,0,on,l05_exponential_kernel,0.001,95,0.00095,0,3200,42,43,44
+N_BaIoT_1000,nNFST,67,,20,StandardScaler,0,on,l05_exponential_kernel,0.001,97.5,0.000975,0,3200,42,43,44
+N_BaIoT_1000,nNFST,68,,20,StandardScaler,0,on,l05_exponential_kernel,0.001,100,0.001,0,3200,42,43,44
+N_BaIoT_1000,nNFST,69,,20,StandardScaler,0,on,l05_exponential_kernel,0.001,102.5,0.001025,0,3200,42,43,44
+N_BaIoT_1000,nNFST,70,,20,StandardScaler,0,on,l05_exponential_kernel,0.001,105,0.00105,0,3200,42,43,44
+N_BaIoT_1000,nNFST,71,,20,StandardScaler,0,on,l05_exponential_kernel,0.001,107.5,0.001075,0,3200,42,43,44
+N_BaIoT_1000,nNFST,72,,20,StandardScaler,0,on,l05_exponential_kernel,0.001,110,0.0011,0,3200,42,43,44
+N_BaIoT_1000,nNFST,73,,30,QuantileTransformer,0,on,l05_exponential_kernel,0.001,90,0.0009,0,3200,42,43,44
+N_BaIoT_1000,nNFST,74,,30,QuantileTransformer,0,on,l05_exponential_kernel,0.001,92.5,0.000925,0,3200,42,43,44
+N_BaIoT_1000,nNFST,75,,30,QuantileTransformer,0,on,l05_exponential_kernel,0.001,95,0.00095,0,3200,42,43,44
+N_BaIoT_1000,nNFST,76,,30,QuantileTransformer,0,on,l05_exponential_kernel,0.001,97.5,0.000975,0,3200,42,43,44
+N_BaIoT_1000,nNFST,77,,30,QuantileTransformer,0,on,l05_exponential_kernel,0.001,100,0.001,0,3200,42,43,44
+N_BaIoT_1000,nNFST,78,,30,QuantileTransformer,0,on,l05_exponential_kernel,0.001,102.5,0.001025,0,3200,42,43,44
+N_BaIoT_1000,nNFST,79,,30,QuantileTransformer,0,on,l05_exponential_kernel,0.001,105,0.00105,0,3200,42,43,44
+N_BaIoT_1000,nNFST,80,,30,QuantileTransformer,0,on,l05_exponential_kernel,0.001,107.5,0.001075,0,3200,42,43,44
+N_BaIoT_1000,nNFST,81,,30,QuantileTransformer,0,on,l05_exponential_kernel,0.001,110,0.0011,0,3200,42,43,44
+N_BaIoT_1000,nNFST,82,,30,StandardScaler,0,on,l05_exponential_kernel,0.001,90,0.0009,0,3200,42,43,44
+N_BaIoT_1000,nNFST,83,,30,StandardScaler,0,on,l05_exponential_kernel,0.001,92.5,0.000925,0,3200,42,43,44
+N_BaIoT_1000,nNFST,84,,30,StandardScaler,0,on,l05_exponential_kernel,0.001,95,0.00095,0,3200,42,43,44
+N_BaIoT_1000,nNFST,85,,30,StandardScaler,0,on,l05_exponential_kernel,0.001,97.5,0.000975,0,3200,42,43,44
+N_BaIoT_1000,nNFST,86,,30,StandardScaler,0,on,l05_exponential_kernel,0.001,100,0.001,0,3200,42,43,44
+N_BaIoT_1000,nNFST,87,,30,StandardScaler,0,on,l05_exponential_kernel,0.001,102.5,0.001025,0,3200,42,43,44
+N_BaIoT_1000,nNFST,88,,30,StandardScaler,0,on,l05_exponential_kernel,0.001,105,0.00105,0,3200,42,43,44
+N_BaIoT_1000,nNFST,89,,30,StandardScaler,0,on,l05_exponential_kernel,0.001,107.5,0.001075,0,3200,42,43,44
+N_BaIoT_1000,nNFST,90,,30,StandardScaler,0,on,l05_exponential_kernel,0.001,110,0.0011,0,3200,42,43,44
+CIC_IoT2023_1000,Spectral NFST,1,2,,QuantileTransformer,-1,off,l05_exponential_kernel,0.072,90,0.0648,0,3200,42,43,44
+CIC_IoT2023_1000,Spectral NFST,2,2,,QuantileTransformer,-1,off,l05_exponential_kernel,0.072,95,0.0684,0,3200,42,43,44
+CIC_IoT2023_1000,Spectral NFST,3,2,,QuantileTransformer,-1,off,l05_exponential_kernel,0.072,100,0.072,0,3200,42,43,44
+CIC_IoT2023_1000,Spectral NFST,4,2,,QuantileTransformer,-1,off,l05_exponential_kernel,0.072,105,0.0756,0,3200,42,43,44
+CIC_IoT2023_1000,Spectral NFST,5,2,,QuantileTransformer,-1,off,l05_exponential_kernel,0.072,110,0.0792,0,3200,42,43,44
+CIC_IoT2023_1000,Spectral NFST,6,2,,StandardScaler,-1,off,l05_exponential_kernel,0.072,90,0.0648,0,3200,42,43,44
+CIC_IoT2023_1000,Spectral NFST,7,2,,StandardScaler,-1,off,l05_exponential_kernel,0.072,95,0.0684,0,3200,42,43,44
+CIC_IoT2023_1000,Spectral NFST,8,2,,StandardScaler,-1,off,l05_exponential_kernel,0.072,100,0.072,0,3200,42,43,44
+CIC_IoT2023_1000,Spectral NFST,9,2,,StandardScaler,-1,off,l05_exponential_kernel,0.072,105,0.0756,0,3200,42,43,44
+CIC_IoT2023_1000,Spectral NFST,10,2,,StandardScaler,-1,off,l05_exponential_kernel,0.072,110,0.0792,0,3200,42,43,44
+CIC_IoT2023_1000,Spectral NFST,11,3,,QuantileTransformer,-1,off,l05_exponential_kernel,0.072,90,0.0648,0,3200,42,43,44
+CIC_IoT2023_1000,Spectral NFST,12,3,,QuantileTransformer,-1,off,l05_exponential_kernel,0.072,95,0.0684,0,3200,42,43,44
+CIC_IoT2023_1000,Spectral NFST,13,3,,QuantileTransformer,-1,off,l05_exponential_kernel,0.072,100,0.072,1,3200,42,43,44
+CIC_IoT2023_1000,Spectral NFST,14,3,,QuantileTransformer,-1,off,l05_exponential_kernel,0.072,105,0.0756,0,3200,42,43,44
+CIC_IoT2023_1000,Spectral NFST,15,3,,QuantileTransformer,-1,off,l05_exponential_kernel,0.072,110,0.0792,0,3200,42,43,44
+CIC_IoT2023_1000,Spectral NFST,16,3,,StandardScaler,-1,off,l05_exponential_kernel,0.072,90,0.0648,0,3200,42,43,44
+CIC_IoT2023_1000,Spectral NFST,17,3,,StandardScaler,-1,off,l05_exponential_kernel,0.072,95,0.0684,0,3200,42,43,44
+CIC_IoT2023_1000,Spectral NFST,18,3,,StandardScaler,-1,off,l05_exponential_kernel,0.072,100,0.072,0,3200,42,43,44
+CIC_IoT2023_1000,Spectral NFST,19,3,,StandardScaler,-1,off,l05_exponential_kernel,0.072,105,0.0756,0,3200,42,43,44
+CIC_IoT2023_1000,Spectral NFST,20,3,,StandardScaler,-1,off,l05_exponential_kernel,0.072,110,0.0792,0,3200,42,43,44
+CIC_IoT2023_1000,Spectral NFST,21,4,,QuantileTransformer,-1,off,l05_exponential_kernel,0.072,90,0.0648,0,3200,42,43,44
+CIC_IoT2023_1000,Spectral NFST,22,4,,QuantileTransformer,-1,off,l05_exponential_kernel,0.072,95,0.0684,0,3200,42,43,44
+CIC_IoT2023_1000,Spectral NFST,23,4,,QuantileTransformer,-1,off,l05_exponential_kernel,0.072,100,0.072,0,3200,42,43,44
+CIC_IoT2023_1000,Spectral NFST,24,4,,QuantileTransformer,-1,off,l05_exponential_kernel,0.072,105,0.0756,0,3200,42,43,44
+CIC_IoT2023_1000,Spectral NFST,25,4,,QuantileTransformer,-1,off,l05_exponential_kernel,0.072,110,0.0792,0,3200,42,43,44
+CIC_IoT2023_1000,Spectral NFST,26,4,,StandardScaler,-1,off,l05_exponential_kernel,0.072,90,0.0648,0,3200,42,43,44
+CIC_IoT2023_1000,Spectral NFST,27,4,,StandardScaler,-1,off,l05_exponential_kernel,0.072,95,0.0684,0,3200,42,43,44
+CIC_IoT2023_1000,Spectral NFST,28,4,,StandardScaler,-1,off,l05_exponential_kernel,0.072,100,0.072,0,3200,42,43,44
+CIC_IoT2023_1000,Spectral NFST,29,4,,StandardScaler,-1,off,l05_exponential_kernel,0.072,105,0.0756,0,3200,42,43,44
+CIC_IoT2023_1000,Spectral NFST,30,4,,StandardScaler,-1,off,l05_exponential_kernel,0.072,110,0.0792,0,3200,42,43,44
+CIC_IoT2023_1000,Spectral NFST,31,5,,QuantileTransformer,-1,off,l05_exponential_kernel,0.072,90,0.0648,0,3200,42,43,44
+CIC_IoT2023_1000,Spectral NFST,32,5,,QuantileTransformer,-1,off,l05_exponential_kernel,0.072,95,0.0684,0,3200,42,43,44
+CIC_IoT2023_1000,Spectral NFST,33,5,,QuantileTransformer,-1,off,l05_exponential_kernel,0.072,100,0.072,0,3200,42,43,44
+CIC_IoT2023_1000,Spectral NFST,34,5,,QuantileTransformer,-1,off,l05_exponential_kernel,0.072,105,0.0756,0,3200,42,43,44
+CIC_IoT2023_1000,Spectral NFST,35,5,,QuantileTransformer,-1,off,l05_exponential_kernel,0.072,110,0.0792,0,3200,42,43,44
+CIC_IoT2023_1000,Spectral NFST,36,5,,StandardScaler,-1,off,l05_exponential_kernel,0.072,90,0.0648,0,3200,42,43,44
+CIC_IoT2023_1000,Spectral NFST,37,5,,StandardScaler,-1,off,l05_exponential_kernel,0.072,95,0.0684,0,3200,42,43,44
+CIC_IoT2023_1000,Spectral NFST,38,5,,StandardScaler,-1,off,l05_exponential_kernel,0.072,100,0.072,0,3200,42,43,44
+CIC_IoT2023_1000,Spectral NFST,39,5,,StandardScaler,-1,off,l05_exponential_kernel,0.072,105,0.0756,0,3200,42,43,44
+CIC_IoT2023_1000,Spectral NFST,40,5,,StandardScaler,-1,off,l05_exponential_kernel,0.072,110,0.0792,0,3200,42,43,44
+CIC_IoT2023_1000,Spectral NFST,41,6,,QuantileTransformer,-1,off,l05_exponential_kernel,0.072,90,0.0648,0,3200,42,43,44
+CIC_IoT2023_1000,Spectral NFST,42,6,,QuantileTransformer,-1,off,l05_exponential_kernel,0.072,95,0.0684,0,3200,42,43,44
+CIC_IoT2023_1000,Spectral NFST,43,6,,QuantileTransformer,-1,off,l05_exponential_kernel,0.072,100,0.072,0,3200,42,43,44
+CIC_IoT2023_1000,Spectral NFST,44,6,,QuantileTransformer,-1,off,l05_exponential_kernel,0.072,105,0.0756,0,3200,42,43,44
+CIC_IoT2023_1000,Spectral NFST,45,6,,QuantileTransformer,-1,off,l05_exponential_kernel,0.072,110,0.0792,0,3200,42,43,44
+CIC_IoT2023_1000,Spectral NFST,46,6,,StandardScaler,-1,off,l05_exponential_kernel,0.072,90,0.0648,0,3200,42,43,44
+CIC_IoT2023_1000,Spectral NFST,47,6,,StandardScaler,-1,off,l05_exponential_kernel,0.072,95,0.0684,0,3200,42,43,44
+CIC_IoT2023_1000,Spectral NFST,48,6,,StandardScaler,-1,off,l05_exponential_kernel,0.072,100,0.072,0,3200,42,43,44
+CIC_IoT2023_1000,Spectral NFST,49,6,,StandardScaler,-1,off,l05_exponential_kernel,0.072,105,0.0756,0,3200,42,43,44
+CIC_IoT2023_1000,Spectral NFST,50,6,,StandardScaler,-1,off,l05_exponential_kernel,0.072,110,0.0792,0,3200,42,43,44
+CIC_IoT2023_1000,Spectral NFST,51,7,,QuantileTransformer,-1,off,l05_exponential_kernel,0.072,90,0.0648,0,3200,42,43,44
+CIC_IoT2023_1000,Spectral NFST,52,7,,QuantileTransformer,-1,off,l05_exponential_kernel,0.072,95,0.0684,0,3200,42,43,44
+CIC_IoT2023_1000,Spectral NFST,53,7,,QuantileTransformer,-1,off,l05_exponential_kernel,0.072,100,0.072,0,3200,42,43,44
+CIC_IoT2023_1000,Spectral NFST,54,7,,QuantileTransformer,-1,off,l05_exponential_kernel,0.072,105,0.0756,0,3200,42,43,44
+CIC_IoT2023_1000,Spectral NFST,55,7,,QuantileTransformer,-1,off,l05_exponential_kernel,0.072,110,0.0792,0,3200,42,43,44
+CIC_IoT2023_1000,Spectral NFST,56,7,,StandardScaler,-1,off,l05_exponential_kernel,0.072,90,0.0648,0,3200,42,43,44
+CIC_IoT2023_1000,Spectral NFST,57,7,,StandardScaler,-1,off,l05_exponential_kernel,0.072,95,0.0684,0,3200,42,43,44
+CIC_IoT2023_1000,Spectral NFST,58,7,,StandardScaler,-1,off,l05_exponential_kernel,0.072,100,0.072,0,3200,42,43,44
+CIC_IoT2023_1000,Spectral NFST,59,7,,StandardScaler,-1,off,l05_exponential_kernel,0.072,105,0.0756,0,3200,42,43,44
+CIC_IoT2023_1000,Spectral NFST,60,7,,StandardScaler,-1,off,l05_exponential_kernel,0.072,110,0.0792,0,3200,42,43,44
+CIC_IoT2023_1000,Spectral NFST,61,8,,QuantileTransformer,-1,off,l05_exponential_kernel,0.072,90,0.0648,0,3200,42,43,44
+CIC_IoT2023_1000,Spectral NFST,62,8,,QuantileTransformer,-1,off,l05_exponential_kernel,0.072,95,0.0684,0,3200,42,43,44
+CIC_IoT2023_1000,Spectral NFST,63,8,,QuantileTransformer,-1,off,l05_exponential_kernel,0.072,100,0.072,0,3200,42,43,44
+CIC_IoT2023_1000,Spectral NFST,64,8,,QuantileTransformer,-1,off,l05_exponential_kernel,0.072,105,0.0756,0,3200,42,43,44
+CIC_IoT2023_1000,Spectral NFST,65,8,,QuantileTransformer,-1,off,l05_exponential_kernel,0.072,110,0.0792,0,3200,42,43,44
+CIC_IoT2023_1000,Spectral NFST,66,8,,StandardScaler,-1,off,l05_exponential_kernel,0.072,90,0.0648,0,3200,42,43,44
+CIC_IoT2023_1000,Spectral NFST,67,8,,StandardScaler,-1,off,l05_exponential_kernel,0.072,95,0.0684,0,3200,42,43,44
+CIC_IoT2023_1000,Spectral NFST,68,8,,StandardScaler,-1,off,l05_exponential_kernel,0.072,100,0.072,0,3200,42,43,44
+CIC_IoT2023_1000,Spectral NFST,69,8,,StandardScaler,-1,off,l05_exponential_kernel,0.072,105,0.0756,0,3200,42,43,44
+CIC_IoT2023_1000,Spectral NFST,70,8,,StandardScaler,-1,off,l05_exponential_kernel,0.072,110,0.0792,0,3200,42,43,44
+CIC_IoT2023_1000,Spectral NFST,71,9,,QuantileTransformer,-1,off,l05_exponential_kernel,0.072,90,0.0648,0,3200,42,43,44
+CIC_IoT2023_1000,Spectral NFST,72,9,,QuantileTransformer,-1,off,l05_exponential_kernel,0.072,95,0.0684,0,3200,42,43,44
+CIC_IoT2023_1000,Spectral NFST,73,9,,QuantileTransformer,-1,off,l05_exponential_kernel,0.072,100,0.072,0,3200,42,43,44
+CIC_IoT2023_1000,Spectral NFST,74,9,,QuantileTransformer,-1,off,l05_exponential_kernel,0.072,105,0.0756,0,3200,42,43,44
+CIC_IoT2023_1000,Spectral NFST,75,9,,QuantileTransformer,-1,off,l05_exponential_kernel,0.072,110,0.0792,0,3200,42,43,44
+CIC_IoT2023_1000,Spectral NFST,76,9,,StandardScaler,-1,off,l05_exponential_kernel,0.072,90,0.0648,0,3200,42,43,44
+CIC_IoT2023_1000,Spectral NFST,77,9,,StandardScaler,-1,off,l05_exponential_kernel,0.072,95,0.0684,0,3200,42,43,44
+CIC_IoT2023_1000,Spectral NFST,78,9,,StandardScaler,-1,off,l05_exponential_kernel,0.072,100,0.072,0,3200,42,43,44
+CIC_IoT2023_1000,Spectral NFST,79,9,,StandardScaler,-1,off,l05_exponential_kernel,0.072,105,0.0756,0,3200,42,43,44
+CIC_IoT2023_1000,Spectral NFST,80,9,,StandardScaler,-1,off,l05_exponential_kernel,0.072,110,0.0792,0,3200,42,43,44
+CIC_IoT2023_1000,Spectral NFST,81,10,,QuantileTransformer,-1,off,l05_exponential_kernel,0.072,90,0.0648,0,3200,42,43,44
+CIC_IoT2023_1000,Spectral NFST,82,10,,QuantileTransformer,-1,off,l05_exponential_kernel,0.072,95,0.0684,0,3200,42,43,44
+CIC_IoT2023_1000,Spectral NFST,83,10,,QuantileTransformer,-1,off,l05_exponential_kernel,0.072,100,0.072,0,3200,42,43,44
+CIC_IoT2023_1000,Spectral NFST,84,10,,QuantileTransformer,-1,off,l05_exponential_kernel,0.072,105,0.0756,0,3200,42,43,44
+CIC_IoT2023_1000,Spectral NFST,85,10,,QuantileTransformer,-1,off,l05_exponential_kernel,0.072,110,0.0792,0,3200,42,43,44
+CIC_IoT2023_1000,Spectral NFST,86,10,,StandardScaler,-1,off,l05_exponential_kernel,0.072,90,0.0648,0,3200,42,43,44
+CIC_IoT2023_1000,Spectral NFST,87,10,,StandardScaler,-1,off,l05_exponential_kernel,0.072,95,0.0684,0,3200,42,43,44
+CIC_IoT2023_1000,Spectral NFST,88,10,,StandardScaler,-1,off,l05_exponential_kernel,0.072,100,0.072,0,3200,42,43,44
+CIC_IoT2023_1000,Spectral NFST,89,10,,StandardScaler,-1,off,l05_exponential_kernel,0.072,105,0.0756,0,3200,42,43,44
+CIC_IoT2023_1000,Spectral NFST,90,10,,StandardScaler,-1,off,l05_exponential_kernel,0.072,110,0.0792,0,3200,42,43,44
+CIC_IoT2023_1000,nNFST,1,,5,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,90,0.009,0,3200,42,43,44
+CIC_IoT2023_1000,nNFST,2,,5,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,92.5,0.00925,0,3200,42,43,44
+CIC_IoT2023_1000,nNFST,3,,5,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,95,0.0095,0,3200,42,43,44
+CIC_IoT2023_1000,nNFST,4,,5,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,97.5,0.00975,0,3200,42,43,44
+CIC_IoT2023_1000,nNFST,5,,5,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,100,0.01,0,3200,42,43,44
+CIC_IoT2023_1000,nNFST,6,,5,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,102.5,0.01025,0,3200,42,43,44
+CIC_IoT2023_1000,nNFST,7,,5,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,105,0.0105,0,3200,42,43,44
+CIC_IoT2023_1000,nNFST,8,,5,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,107.5,0.01075,0,3200,42,43,44
+CIC_IoT2023_1000,nNFST,9,,5,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,110,0.011,0,3200,42,43,44
+CIC_IoT2023_1000,nNFST,10,,5,StandardScaler,-1,off,l05_exponential_kernel,0.01,90,0.009,0,3200,42,43,44
+CIC_IoT2023_1000,nNFST,11,,5,StandardScaler,-1,off,l05_exponential_kernel,0.01,92.5,0.00925,0,3200,42,43,44
+CIC_IoT2023_1000,nNFST,12,,5,StandardScaler,-1,off,l05_exponential_kernel,0.01,95,0.0095,0,3200,42,43,44
+CIC_IoT2023_1000,nNFST,13,,5,StandardScaler,-1,off,l05_exponential_kernel,0.01,97.5,0.00975,0,3200,42,43,44
+CIC_IoT2023_1000,nNFST,14,,5,StandardScaler,-1,off,l05_exponential_kernel,0.01,100,0.01,0,3200,42,43,44
+CIC_IoT2023_1000,nNFST,15,,5,StandardScaler,-1,off,l05_exponential_kernel,0.01,102.5,0.01025,0,3200,42,43,44
+CIC_IoT2023_1000,nNFST,16,,5,StandardScaler,-1,off,l05_exponential_kernel,0.01,105,0.0105,0,3200,42,43,44
+CIC_IoT2023_1000,nNFST,17,,5,StandardScaler,-1,off,l05_exponential_kernel,0.01,107.5,0.01075,0,3200,42,43,44
+CIC_IoT2023_1000,nNFST,18,,5,StandardScaler,-1,off,l05_exponential_kernel,0.01,110,0.011,0,3200,42,43,44
+CIC_IoT2023_1000,nNFST,19,,10,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,90,0.009,0,3200,42,43,44
+CIC_IoT2023_1000,nNFST,20,,10,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,92.5,0.00925,0,3200,42,43,44
+CIC_IoT2023_1000,nNFST,21,,10,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,95,0.0095,0,3200,42,43,44
+CIC_IoT2023_1000,nNFST,22,,10,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,97.5,0.00975,0,3200,42,43,44
+CIC_IoT2023_1000,nNFST,23,,10,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,100,0.01,0,3200,42,43,44
+CIC_IoT2023_1000,nNFST,24,,10,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,102.5,0.01025,0,3200,42,43,44
+CIC_IoT2023_1000,nNFST,25,,10,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,105,0.0105,0,3200,42,43,44
+CIC_IoT2023_1000,nNFST,26,,10,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,107.5,0.01075,0,3200,42,43,44
+CIC_IoT2023_1000,nNFST,27,,10,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,110,0.011,0,3200,42,43,44
+CIC_IoT2023_1000,nNFST,28,,10,StandardScaler,-1,off,l05_exponential_kernel,0.01,90,0.009,0,3200,42,43,44
+CIC_IoT2023_1000,nNFST,29,,10,StandardScaler,-1,off,l05_exponential_kernel,0.01,92.5,0.00925,0,3200,42,43,44
+CIC_IoT2023_1000,nNFST,30,,10,StandardScaler,-1,off,l05_exponential_kernel,0.01,95,0.0095,0,3200,42,43,44
+CIC_IoT2023_1000,nNFST,31,,10,StandardScaler,-1,off,l05_exponential_kernel,0.01,97.5,0.00975,0,3200,42,43,44
+CIC_IoT2023_1000,nNFST,32,,10,StandardScaler,-1,off,l05_exponential_kernel,0.01,100,0.01,0,3200,42,43,44
+CIC_IoT2023_1000,nNFST,33,,10,StandardScaler,-1,off,l05_exponential_kernel,0.01,102.5,0.01025,0,3200,42,43,44
+CIC_IoT2023_1000,nNFST,34,,10,StandardScaler,-1,off,l05_exponential_kernel,0.01,105,0.0105,0,3200,42,43,44
+CIC_IoT2023_1000,nNFST,35,,10,StandardScaler,-1,off,l05_exponential_kernel,0.01,107.5,0.01075,0,3200,42,43,44
+CIC_IoT2023_1000,nNFST,36,,10,StandardScaler,-1,off,l05_exponential_kernel,0.01,110,0.011,0,3200,42,43,44
+CIC_IoT2023_1000,nNFST,37,,15,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,90,0.009,0,3200,42,43,44
+CIC_IoT2023_1000,nNFST,38,,15,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,92.5,0.00925,0,3200,42,43,44
+CIC_IoT2023_1000,nNFST,39,,15,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,95,0.0095,0,3200,42,43,44
+CIC_IoT2023_1000,nNFST,40,,15,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,97.5,0.00975,0,3200,42,43,44
+CIC_IoT2023_1000,nNFST,41,,15,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,100,0.01,0,3200,42,43,44
+CIC_IoT2023_1000,nNFST,42,,15,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,102.5,0.01025,0,3200,42,43,44
+CIC_IoT2023_1000,nNFST,43,,15,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,105,0.0105,0,3200,42,43,44
+CIC_IoT2023_1000,nNFST,44,,15,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,107.5,0.01075,0,3200,42,43,44
+CIC_IoT2023_1000,nNFST,45,,15,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,110,0.011,0,3200,42,43,44
+CIC_IoT2023_1000,nNFST,46,,15,StandardScaler,-1,off,l05_exponential_kernel,0.01,90,0.009,0,3200,42,43,44
+CIC_IoT2023_1000,nNFST,47,,15,StandardScaler,-1,off,l05_exponential_kernel,0.01,92.5,0.00925,0,3200,42,43,44
+CIC_IoT2023_1000,nNFST,48,,15,StandardScaler,-1,off,l05_exponential_kernel,0.01,95,0.0095,0,3200,42,43,44
+CIC_IoT2023_1000,nNFST,49,,15,StandardScaler,-1,off,l05_exponential_kernel,0.01,97.5,0.00975,0,3200,42,43,44
+CIC_IoT2023_1000,nNFST,50,,15,StandardScaler,-1,off,l05_exponential_kernel,0.01,100,0.01,0,3200,42,43,44
+CIC_IoT2023_1000,nNFST,51,,15,StandardScaler,-1,off,l05_exponential_kernel,0.01,102.5,0.01025,0,3200,42,43,44
+CIC_IoT2023_1000,nNFST,52,,15,StandardScaler,-1,off,l05_exponential_kernel,0.01,105,0.0105,0,3200,42,43,44
+CIC_IoT2023_1000,nNFST,53,,15,StandardScaler,-1,off,l05_exponential_kernel,0.01,107.5,0.01075,0,3200,42,43,44
+CIC_IoT2023_1000,nNFST,54,,15,StandardScaler,-1,off,l05_exponential_kernel,0.01,110,0.011,0,3200,42,43,44
+CIC_IoT2023_1000,nNFST,55,,20,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,90,0.009,0,3200,42,43,44
+CIC_IoT2023_1000,nNFST,56,,20,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,92.5,0.00925,0,3200,42,43,44
+CIC_IoT2023_1000,nNFST,57,,20,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,95,0.0095,0,3200,42,43,44
+CIC_IoT2023_1000,nNFST,58,,20,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,97.5,0.00975,0,3200,42,43,44
+CIC_IoT2023_1000,nNFST,59,,20,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,100,0.01,0,3200,42,43,44
+CIC_IoT2023_1000,nNFST,60,,20,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,102.5,0.01025,0,3200,42,43,44
+CIC_IoT2023_1000,nNFST,61,,20,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,105,0.0105,0,3200,42,43,44
+CIC_IoT2023_1000,nNFST,62,,20,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,107.5,0.01075,0,3200,42,43,44
+CIC_IoT2023_1000,nNFST,63,,20,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,110,0.011,0,3200,42,43,44
+CIC_IoT2023_1000,nNFST,64,,20,StandardScaler,-1,off,l05_exponential_kernel,0.01,90,0.009,0,3200,42,43,44
+CIC_IoT2023_1000,nNFST,65,,20,StandardScaler,-1,off,l05_exponential_kernel,0.01,92.5,0.00925,0,3200,42,43,44
+CIC_IoT2023_1000,nNFST,66,,20,StandardScaler,-1,off,l05_exponential_kernel,0.01,95,0.0095,0,3200,42,43,44
+CIC_IoT2023_1000,nNFST,67,,20,StandardScaler,-1,off,l05_exponential_kernel,0.01,97.5,0.00975,0,3200,42,43,44
+CIC_IoT2023_1000,nNFST,68,,20,StandardScaler,-1,off,l05_exponential_kernel,0.01,100,0.01,0,3200,42,43,44
+CIC_IoT2023_1000,nNFST,69,,20,StandardScaler,-1,off,l05_exponential_kernel,0.01,102.5,0.01025,0,3200,42,43,44
+CIC_IoT2023_1000,nNFST,70,,20,StandardScaler,-1,off,l05_exponential_kernel,0.01,105,0.0105,0,3200,42,43,44
+CIC_IoT2023_1000,nNFST,71,,20,StandardScaler,-1,off,l05_exponential_kernel,0.01,107.5,0.01075,0,3200,42,43,44
+CIC_IoT2023_1000,nNFST,72,,20,StandardScaler,-1,off,l05_exponential_kernel,0.01,110,0.011,0,3200,42,43,44
+CIC_IoT2023_1000,nNFST,73,,30,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,90,0.009,0,3200,42,43,44
+CIC_IoT2023_1000,nNFST,74,,30,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,92.5,0.00925,0,3200,42,43,44
+CIC_IoT2023_1000,nNFST,75,,30,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,95,0.0095,0,3200,42,43,44
+CIC_IoT2023_1000,nNFST,76,,30,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,97.5,0.00975,0,3200,42,43,44
+CIC_IoT2023_1000,nNFST,77,,30,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,100,0.01,1,3200,42,43,44
+CIC_IoT2023_1000,nNFST,78,,30,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,102.5,0.01025,0,3200,42,43,44
+CIC_IoT2023_1000,nNFST,79,,30,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,105,0.0105,0,3200,42,43,44
+CIC_IoT2023_1000,nNFST,80,,30,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,107.5,0.01075,0,3200,42,43,44
+CIC_IoT2023_1000,nNFST,81,,30,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,110,0.011,0,3200,42,43,44
+CIC_IoT2023_1000,nNFST,82,,30,StandardScaler,-1,off,l05_exponential_kernel,0.01,90,0.009,0,3200,42,43,44
+CIC_IoT2023_1000,nNFST,83,,30,StandardScaler,-1,off,l05_exponential_kernel,0.01,92.5,0.00925,0,3200,42,43,44
+CIC_IoT2023_1000,nNFST,84,,30,StandardScaler,-1,off,l05_exponential_kernel,0.01,95,0.0095,0,3200,42,43,44
+CIC_IoT2023_1000,nNFST,85,,30,StandardScaler,-1,off,l05_exponential_kernel,0.01,97.5,0.00975,0,3200,42,43,44
+CIC_IoT2023_1000,nNFST,86,,30,StandardScaler,-1,off,l05_exponential_kernel,0.01,100,0.01,0,3200,42,43,44
+CIC_IoT2023_1000,nNFST,87,,30,StandardScaler,-1,off,l05_exponential_kernel,0.01,102.5,0.01025,0,3200,42,43,44
+CIC_IoT2023_1000,nNFST,88,,30,StandardScaler,-1,off,l05_exponential_kernel,0.01,105,0.0105,0,3200,42,43,44
+CIC_IoT2023_1000,nNFST,89,,30,StandardScaler,-1,off,l05_exponential_kernel,0.01,107.5,0.01075,0,3200,42,43,44
+CIC_IoT2023_1000,nNFST,90,,30,StandardScaler,-1,off,l05_exponential_kernel,0.01,110,0.011,0,3200,42,43,44
+UNSW_NB15_1000,Spectral NFST,1,2,,QuantileTransformer,0,on,l05_exponential_kernel,0.072,90,0.0648,0,2746,42,43,44
+UNSW_NB15_1000,Spectral NFST,2,2,,QuantileTransformer,0,on,l05_exponential_kernel,0.072,95,0.0684,0,2746,42,43,44
+UNSW_NB15_1000,Spectral NFST,3,2,,QuantileTransformer,0,on,l05_exponential_kernel,0.072,100,0.072,0,2746,42,43,44
+UNSW_NB15_1000,Spectral NFST,4,2,,QuantileTransformer,0,on,l05_exponential_kernel,0.072,105,0.0756,0,2746,42,43,44
+UNSW_NB15_1000,Spectral NFST,5,2,,QuantileTransformer,0,on,l05_exponential_kernel,0.072,110,0.0792,0,2746,42,43,44
+UNSW_NB15_1000,Spectral NFST,6,2,,StandardScaler,0,on,l05_exponential_kernel,0.072,90,0.0648,0,2746,42,43,44
+UNSW_NB15_1000,Spectral NFST,7,2,,StandardScaler,0,on,l05_exponential_kernel,0.072,95,0.0684,0,2746,42,43,44
+UNSW_NB15_1000,Spectral NFST,8,2,,StandardScaler,0,on,l05_exponential_kernel,0.072,100,0.072,0,2746,42,43,44
+UNSW_NB15_1000,Spectral NFST,9,2,,StandardScaler,0,on,l05_exponential_kernel,0.072,105,0.0756,0,2746,42,43,44
+UNSW_NB15_1000,Spectral NFST,10,2,,StandardScaler,0,on,l05_exponential_kernel,0.072,110,0.0792,0,2746,42,43,44
+UNSW_NB15_1000,Spectral NFST,11,3,,QuantileTransformer,0,on,l05_exponential_kernel,0.072,90,0.0648,0,2746,42,43,44
+UNSW_NB15_1000,Spectral NFST,12,3,,QuantileTransformer,0,on,l05_exponential_kernel,0.072,95,0.0684,0,2746,42,43,44
+UNSW_NB15_1000,Spectral NFST,13,3,,QuantileTransformer,0,on,l05_exponential_kernel,0.072,100,0.072,1,2746,42,43,44
+UNSW_NB15_1000,Spectral NFST,14,3,,QuantileTransformer,0,on,l05_exponential_kernel,0.072,105,0.0756,0,2746,42,43,44
+UNSW_NB15_1000,Spectral NFST,15,3,,QuantileTransformer,0,on,l05_exponential_kernel,0.072,110,0.0792,0,2746,42,43,44
+UNSW_NB15_1000,Spectral NFST,16,3,,StandardScaler,0,on,l05_exponential_kernel,0.072,90,0.0648,0,2746,42,43,44
+UNSW_NB15_1000,Spectral NFST,17,3,,StandardScaler,0,on,l05_exponential_kernel,0.072,95,0.0684,0,2746,42,43,44
+UNSW_NB15_1000,Spectral NFST,18,3,,StandardScaler,0,on,l05_exponential_kernel,0.072,100,0.072,0,2746,42,43,44
+UNSW_NB15_1000,Spectral NFST,19,3,,StandardScaler,0,on,l05_exponential_kernel,0.072,105,0.0756,0,2746,42,43,44
+UNSW_NB15_1000,Spectral NFST,20,3,,StandardScaler,0,on,l05_exponential_kernel,0.072,110,0.0792,0,2746,42,43,44
+UNSW_NB15_1000,Spectral NFST,21,4,,QuantileTransformer,0,on,l05_exponential_kernel,0.072,90,0.0648,0,2746,42,43,44
+UNSW_NB15_1000,Spectral NFST,22,4,,QuantileTransformer,0,on,l05_exponential_kernel,0.072,95,0.0684,0,2746,42,43,44
+UNSW_NB15_1000,Spectral NFST,23,4,,QuantileTransformer,0,on,l05_exponential_kernel,0.072,100,0.072,0,2746,42,43,44
+UNSW_NB15_1000,Spectral NFST,24,4,,QuantileTransformer,0,on,l05_exponential_kernel,0.072,105,0.0756,0,2746,42,43,44
+UNSW_NB15_1000,Spectral NFST,25,4,,QuantileTransformer,0,on,l05_exponential_kernel,0.072,110,0.0792,0,2746,42,43,44
+UNSW_NB15_1000,Spectral NFST,26,4,,StandardScaler,0,on,l05_exponential_kernel,0.072,90,0.0648,0,2746,42,43,44
+UNSW_NB15_1000,Spectral NFST,27,4,,StandardScaler,0,on,l05_exponential_kernel,0.072,95,0.0684,0,2746,42,43,44
+UNSW_NB15_1000,Spectral NFST,28,4,,StandardScaler,0,on,l05_exponential_kernel,0.072,100,0.072,0,2746,42,43,44
+UNSW_NB15_1000,Spectral NFST,29,4,,StandardScaler,0,on,l05_exponential_kernel,0.072,105,0.0756,0,2746,42,43,44
+UNSW_NB15_1000,Spectral NFST,30,4,,StandardScaler,0,on,l05_exponential_kernel,0.072,110,0.0792,0,2746,42,43,44
+UNSW_NB15_1000,Spectral NFST,31,5,,QuantileTransformer,0,on,l05_exponential_kernel,0.072,90,0.0648,0,2746,42,43,44
+UNSW_NB15_1000,Spectral NFST,32,5,,QuantileTransformer,0,on,l05_exponential_kernel,0.072,95,0.0684,0,2746,42,43,44
+UNSW_NB15_1000,Spectral NFST,33,5,,QuantileTransformer,0,on,l05_exponential_kernel,0.072,100,0.072,0,2746,42,43,44
+UNSW_NB15_1000,Spectral NFST,34,5,,QuantileTransformer,0,on,l05_exponential_kernel,0.072,105,0.0756,0,2746,42,43,44
+UNSW_NB15_1000,Spectral NFST,35,5,,QuantileTransformer,0,on,l05_exponential_kernel,0.072,110,0.0792,0,2746,42,43,44
+UNSW_NB15_1000,Spectral NFST,36,5,,StandardScaler,0,on,l05_exponential_kernel,0.072,90,0.0648,0,2746,42,43,44
+UNSW_NB15_1000,Spectral NFST,37,5,,StandardScaler,0,on,l05_exponential_kernel,0.072,95,0.0684,0,2746,42,43,44
+UNSW_NB15_1000,Spectral NFST,38,5,,StandardScaler,0,on,l05_exponential_kernel,0.072,100,0.072,0,2746,42,43,44
+UNSW_NB15_1000,Spectral NFST,39,5,,StandardScaler,0,on,l05_exponential_kernel,0.072,105,0.0756,0,2746,42,43,44
+UNSW_NB15_1000,Spectral NFST,40,5,,StandardScaler,0,on,l05_exponential_kernel,0.072,110,0.0792,0,2746,42,43,44
+UNSW_NB15_1000,Spectral NFST,41,6,,QuantileTransformer,0,on,l05_exponential_kernel,0.072,90,0.0648,0,2746,42,43,44
+UNSW_NB15_1000,Spectral NFST,42,6,,QuantileTransformer,0,on,l05_exponential_kernel,0.072,95,0.0684,0,2746,42,43,44
+UNSW_NB15_1000,Spectral NFST,43,6,,QuantileTransformer,0,on,l05_exponential_kernel,0.072,100,0.072,0,2746,42,43,44
+UNSW_NB15_1000,Spectral NFST,44,6,,QuantileTransformer,0,on,l05_exponential_kernel,0.072,105,0.0756,0,2746,42,43,44
+UNSW_NB15_1000,Spectral NFST,45,6,,QuantileTransformer,0,on,l05_exponential_kernel,0.072,110,0.0792,0,2746,42,43,44
+UNSW_NB15_1000,Spectral NFST,46,6,,StandardScaler,0,on,l05_exponential_kernel,0.072,90,0.0648,0,2746,42,43,44
+UNSW_NB15_1000,Spectral NFST,47,6,,StandardScaler,0,on,l05_exponential_kernel,0.072,95,0.0684,0,2746,42,43,44
+UNSW_NB15_1000,Spectral NFST,48,6,,StandardScaler,0,on,l05_exponential_kernel,0.072,100,0.072,0,2746,42,43,44
+UNSW_NB15_1000,Spectral NFST,49,6,,StandardScaler,0,on,l05_exponential_kernel,0.072,105,0.0756,0,2746,42,43,44
+UNSW_NB15_1000,Spectral NFST,50,6,,StandardScaler,0,on,l05_exponential_kernel,0.072,110,0.0792,0,2746,42,43,44
+UNSW_NB15_1000,Spectral NFST,51,7,,QuantileTransformer,0,on,l05_exponential_kernel,0.072,90,0.0648,0,2746,42,43,44
+UNSW_NB15_1000,Spectral NFST,52,7,,QuantileTransformer,0,on,l05_exponential_kernel,0.072,95,0.0684,0,2746,42,43,44
+UNSW_NB15_1000,Spectral NFST,53,7,,QuantileTransformer,0,on,l05_exponential_kernel,0.072,100,0.072,0,2746,42,43,44
+UNSW_NB15_1000,Spectral NFST,54,7,,QuantileTransformer,0,on,l05_exponential_kernel,0.072,105,0.0756,0,2746,42,43,44
+UNSW_NB15_1000,Spectral NFST,55,7,,QuantileTransformer,0,on,l05_exponential_kernel,0.072,110,0.0792,0,2746,42,43,44
+UNSW_NB15_1000,Spectral NFST,56,7,,StandardScaler,0,on,l05_exponential_kernel,0.072,90,0.0648,0,2746,42,43,44
+UNSW_NB15_1000,Spectral NFST,57,7,,StandardScaler,0,on,l05_exponential_kernel,0.072,95,0.0684,0,2746,42,43,44
+UNSW_NB15_1000,Spectral NFST,58,7,,StandardScaler,0,on,l05_exponential_kernel,0.072,100,0.072,0,2746,42,43,44
+UNSW_NB15_1000,Spectral NFST,59,7,,StandardScaler,0,on,l05_exponential_kernel,0.072,105,0.0756,0,2746,42,43,44
+UNSW_NB15_1000,Spectral NFST,60,7,,StandardScaler,0,on,l05_exponential_kernel,0.072,110,0.0792,0,2746,42,43,44
+UNSW_NB15_1000,Spectral NFST,61,8,,QuantileTransformer,0,on,l05_exponential_kernel,0.072,90,0.0648,0,2746,42,43,44
+UNSW_NB15_1000,Spectral NFST,62,8,,QuantileTransformer,0,on,l05_exponential_kernel,0.072,95,0.0684,0,2746,42,43,44
+UNSW_NB15_1000,Spectral NFST,63,8,,QuantileTransformer,0,on,l05_exponential_kernel,0.072,100,0.072,0,2746,42,43,44
+UNSW_NB15_1000,Spectral NFST,64,8,,QuantileTransformer,0,on,l05_exponential_kernel,0.072,105,0.0756,0,2746,42,43,44
+UNSW_NB15_1000,Spectral NFST,65,8,,QuantileTransformer,0,on,l05_exponential_kernel,0.072,110,0.0792,0,2746,42,43,44
+UNSW_NB15_1000,Spectral NFST,66,8,,StandardScaler,0,on,l05_exponential_kernel,0.072,90,0.0648,0,2746,42,43,44
+UNSW_NB15_1000,Spectral NFST,67,8,,StandardScaler,0,on,l05_exponential_kernel,0.072,95,0.0684,0,2746,42,43,44
+UNSW_NB15_1000,Spectral NFST,68,8,,StandardScaler,0,on,l05_exponential_kernel,0.072,100,0.072,0,2746,42,43,44
+UNSW_NB15_1000,Spectral NFST,69,8,,StandardScaler,0,on,l05_exponential_kernel,0.072,105,0.0756,0,2746,42,43,44
+UNSW_NB15_1000,Spectral NFST,70,8,,StandardScaler,0,on,l05_exponential_kernel,0.072,110,0.0792,0,2746,42,43,44
+UNSW_NB15_1000,Spectral NFST,71,9,,QuantileTransformer,0,on,l05_exponential_kernel,0.072,90,0.0648,0,2746,42,43,44
+UNSW_NB15_1000,Spectral NFST,72,9,,QuantileTransformer,0,on,l05_exponential_kernel,0.072,95,0.0684,0,2746,42,43,44
+UNSW_NB15_1000,Spectral NFST,73,9,,QuantileTransformer,0,on,l05_exponential_kernel,0.072,100,0.072,0,2746,42,43,44
+UNSW_NB15_1000,Spectral NFST,74,9,,QuantileTransformer,0,on,l05_exponential_kernel,0.072,105,0.0756,0,2746,42,43,44
+UNSW_NB15_1000,Spectral NFST,75,9,,QuantileTransformer,0,on,l05_exponential_kernel,0.072,110,0.0792,0,2746,42,43,44
+UNSW_NB15_1000,Spectral NFST,76,9,,StandardScaler,0,on,l05_exponential_kernel,0.072,90,0.0648,0,2746,42,43,44
+UNSW_NB15_1000,Spectral NFST,77,9,,StandardScaler,0,on,l05_exponential_kernel,0.072,95,0.0684,0,2746,42,43,44
+UNSW_NB15_1000,Spectral NFST,78,9,,StandardScaler,0,on,l05_exponential_kernel,0.072,100,0.072,0,2746,42,43,44
+UNSW_NB15_1000,Spectral NFST,79,9,,StandardScaler,0,on,l05_exponential_kernel,0.072,105,0.0756,0,2746,42,43,44
+UNSW_NB15_1000,Spectral NFST,80,9,,StandardScaler,0,on,l05_exponential_kernel,0.072,110,0.0792,0,2746,42,43,44
+UNSW_NB15_1000,Spectral NFST,81,10,,QuantileTransformer,0,on,l05_exponential_kernel,0.072,90,0.0648,0,2746,42,43,44
+UNSW_NB15_1000,Spectral NFST,82,10,,QuantileTransformer,0,on,l05_exponential_kernel,0.072,95,0.0684,0,2746,42,43,44
+UNSW_NB15_1000,Spectral NFST,83,10,,QuantileTransformer,0,on,l05_exponential_kernel,0.072,100,0.072,0,2746,42,43,44
+UNSW_NB15_1000,Spectral NFST,84,10,,QuantileTransformer,0,on,l05_exponential_kernel,0.072,105,0.0756,0,2746,42,43,44
+UNSW_NB15_1000,Spectral NFST,85,10,,QuantileTransformer,0,on,l05_exponential_kernel,0.072,110,0.0792,0,2746,42,43,44
+UNSW_NB15_1000,Spectral NFST,86,10,,StandardScaler,0,on,l05_exponential_kernel,0.072,90,0.0648,0,2746,42,43,44
+UNSW_NB15_1000,Spectral NFST,87,10,,StandardScaler,0,on,l05_exponential_kernel,0.072,95,0.0684,0,2746,42,43,44
+UNSW_NB15_1000,Spectral NFST,88,10,,StandardScaler,0,on,l05_exponential_kernel,0.072,100,0.072,0,2746,42,43,44
+UNSW_NB15_1000,Spectral NFST,89,10,,StandardScaler,0,on,l05_exponential_kernel,0.072,105,0.0756,0,2746,42,43,44
+UNSW_NB15_1000,Spectral NFST,90,10,,StandardScaler,0,on,l05_exponential_kernel,0.072,110,0.0792,0,2746,42,43,44
+UNSW_NB15_1000,nNFST,1,,5,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,90,0.009,0,2746,42,43,44
+UNSW_NB15_1000,nNFST,2,,5,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,92.5,0.00925,0,2746,42,43,44
+UNSW_NB15_1000,nNFST,3,,5,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,95,0.0095,0,2746,42,43,44
+UNSW_NB15_1000,nNFST,4,,5,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,97.5,0.00975,0,2746,42,43,44
+UNSW_NB15_1000,nNFST,5,,5,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,100,0.01,0,2746,42,43,44
+UNSW_NB15_1000,nNFST,6,,5,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,102.5,0.01025,0,2746,42,43,44
+UNSW_NB15_1000,nNFST,7,,5,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,105,0.0105,0,2746,42,43,44
+UNSW_NB15_1000,nNFST,8,,5,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,107.5,0.01075,0,2746,42,43,44
+UNSW_NB15_1000,nNFST,9,,5,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,110,0.011,0,2746,42,43,44
+UNSW_NB15_1000,nNFST,10,,5,StandardScaler,-1,off,l05_exponential_kernel,0.01,90,0.009,0,2746,42,43,44
+UNSW_NB15_1000,nNFST,11,,5,StandardScaler,-1,off,l05_exponential_kernel,0.01,92.5,0.00925,0,2746,42,43,44
+UNSW_NB15_1000,nNFST,12,,5,StandardScaler,-1,off,l05_exponential_kernel,0.01,95,0.0095,0,2746,42,43,44
+UNSW_NB15_1000,nNFST,13,,5,StandardScaler,-1,off,l05_exponential_kernel,0.01,97.5,0.00975,0,2746,42,43,44
+UNSW_NB15_1000,nNFST,14,,5,StandardScaler,-1,off,l05_exponential_kernel,0.01,100,0.01,0,2746,42,43,44
+UNSW_NB15_1000,nNFST,15,,5,StandardScaler,-1,off,l05_exponential_kernel,0.01,102.5,0.01025,0,2746,42,43,44
+UNSW_NB15_1000,nNFST,16,,5,StandardScaler,-1,off,l05_exponential_kernel,0.01,105,0.0105,0,2746,42,43,44
+UNSW_NB15_1000,nNFST,17,,5,StandardScaler,-1,off,l05_exponential_kernel,0.01,107.5,0.01075,0,2746,42,43,44
+UNSW_NB15_1000,nNFST,18,,5,StandardScaler,-1,off,l05_exponential_kernel,0.01,110,0.011,0,2746,42,43,44
+UNSW_NB15_1000,nNFST,19,,10,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,90,0.009,0,2746,42,43,44
+UNSW_NB15_1000,nNFST,20,,10,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,92.5,0.00925,0,2746,42,43,44
+UNSW_NB15_1000,nNFST,21,,10,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,95,0.0095,0,2746,42,43,44
+UNSW_NB15_1000,nNFST,22,,10,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,97.5,0.00975,0,2746,42,43,44
+UNSW_NB15_1000,nNFST,23,,10,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,100,0.01,1,2746,42,43,44
+UNSW_NB15_1000,nNFST,24,,10,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,102.5,0.01025,0,2746,42,43,44
+UNSW_NB15_1000,nNFST,25,,10,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,105,0.0105,0,2746,42,43,44
+UNSW_NB15_1000,nNFST,26,,10,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,107.5,0.01075,0,2746,42,43,44
+UNSW_NB15_1000,nNFST,27,,10,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,110,0.011,0,2746,42,43,44
+UNSW_NB15_1000,nNFST,28,,10,StandardScaler,-1,off,l05_exponential_kernel,0.01,90,0.009,0,2746,42,43,44
+UNSW_NB15_1000,nNFST,29,,10,StandardScaler,-1,off,l05_exponential_kernel,0.01,92.5,0.00925,0,2746,42,43,44
+UNSW_NB15_1000,nNFST,30,,10,StandardScaler,-1,off,l05_exponential_kernel,0.01,95,0.0095,0,2746,42,43,44
+UNSW_NB15_1000,nNFST,31,,10,StandardScaler,-1,off,l05_exponential_kernel,0.01,97.5,0.00975,0,2746,42,43,44
+UNSW_NB15_1000,nNFST,32,,10,StandardScaler,-1,off,l05_exponential_kernel,0.01,100,0.01,0,2746,42,43,44
+UNSW_NB15_1000,nNFST,33,,10,StandardScaler,-1,off,l05_exponential_kernel,0.01,102.5,0.01025,0,2746,42,43,44
+UNSW_NB15_1000,nNFST,34,,10,StandardScaler,-1,off,l05_exponential_kernel,0.01,105,0.0105,0,2746,42,43,44
+UNSW_NB15_1000,nNFST,35,,10,StandardScaler,-1,off,l05_exponential_kernel,0.01,107.5,0.01075,0,2746,42,43,44
+UNSW_NB15_1000,nNFST,36,,10,StandardScaler,-1,off,l05_exponential_kernel,0.01,110,0.011,0,2746,42,43,44
+UNSW_NB15_1000,nNFST,37,,15,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,90,0.009,0,2746,42,43,44
+UNSW_NB15_1000,nNFST,38,,15,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,92.5,0.00925,0,2746,42,43,44
+UNSW_NB15_1000,nNFST,39,,15,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,95,0.0095,0,2746,42,43,44
+UNSW_NB15_1000,nNFST,40,,15,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,97.5,0.00975,0,2746,42,43,44
+UNSW_NB15_1000,nNFST,41,,15,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,100,0.01,0,2746,42,43,44
+UNSW_NB15_1000,nNFST,42,,15,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,102.5,0.01025,0,2746,42,43,44
+UNSW_NB15_1000,nNFST,43,,15,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,105,0.0105,0,2746,42,43,44
+UNSW_NB15_1000,nNFST,44,,15,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,107.5,0.01075,0,2746,42,43,44
+UNSW_NB15_1000,nNFST,45,,15,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,110,0.011,0,2746,42,43,44
+UNSW_NB15_1000,nNFST,46,,15,StandardScaler,-1,off,l05_exponential_kernel,0.01,90,0.009,0,2746,42,43,44
+UNSW_NB15_1000,nNFST,47,,15,StandardScaler,-1,off,l05_exponential_kernel,0.01,92.5,0.00925,0,2746,42,43,44
+UNSW_NB15_1000,nNFST,48,,15,StandardScaler,-1,off,l05_exponential_kernel,0.01,95,0.0095,0,2746,42,43,44
+UNSW_NB15_1000,nNFST,49,,15,StandardScaler,-1,off,l05_exponential_kernel,0.01,97.5,0.00975,0,2746,42,43,44
+UNSW_NB15_1000,nNFST,50,,15,StandardScaler,-1,off,l05_exponential_kernel,0.01,100,0.01,0,2746,42,43,44
+UNSW_NB15_1000,nNFST,51,,15,StandardScaler,-1,off,l05_exponential_kernel,0.01,102.5,0.01025,0,2746,42,43,44
+UNSW_NB15_1000,nNFST,52,,15,StandardScaler,-1,off,l05_exponential_kernel,0.01,105,0.0105,0,2746,42,43,44
+UNSW_NB15_1000,nNFST,53,,15,StandardScaler,-1,off,l05_exponential_kernel,0.01,107.5,0.01075,0,2746,42,43,44
+UNSW_NB15_1000,nNFST,54,,15,StandardScaler,-1,off,l05_exponential_kernel,0.01,110,0.011,0,2746,42,43,44
+UNSW_NB15_1000,nNFST,55,,20,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,90,0.009,0,2746,42,43,44
+UNSW_NB15_1000,nNFST,56,,20,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,92.5,0.00925,0,2746,42,43,44
+UNSW_NB15_1000,nNFST,57,,20,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,95,0.0095,0,2746,42,43,44
+UNSW_NB15_1000,nNFST,58,,20,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,97.5,0.00975,0,2746,42,43,44
+UNSW_NB15_1000,nNFST,59,,20,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,100,0.01,0,2746,42,43,44
+UNSW_NB15_1000,nNFST,60,,20,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,102.5,0.01025,0,2746,42,43,44
+UNSW_NB15_1000,nNFST,61,,20,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,105,0.0105,0,2746,42,43,44
+UNSW_NB15_1000,nNFST,62,,20,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,107.5,0.01075,0,2746,42,43,44
+UNSW_NB15_1000,nNFST,63,,20,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,110,0.011,0,2746,42,43,44
+UNSW_NB15_1000,nNFST,64,,20,StandardScaler,-1,off,l05_exponential_kernel,0.01,90,0.009,0,2746,42,43,44
+UNSW_NB15_1000,nNFST,65,,20,StandardScaler,-1,off,l05_exponential_kernel,0.01,92.5,0.00925,0,2746,42,43,44
+UNSW_NB15_1000,nNFST,66,,20,StandardScaler,-1,off,l05_exponential_kernel,0.01,95,0.0095,0,2746,42,43,44
+UNSW_NB15_1000,nNFST,67,,20,StandardScaler,-1,off,l05_exponential_kernel,0.01,97.5,0.00975,0,2746,42,43,44
+UNSW_NB15_1000,nNFST,68,,20,StandardScaler,-1,off,l05_exponential_kernel,0.01,100,0.01,0,2746,42,43,44
+UNSW_NB15_1000,nNFST,69,,20,StandardScaler,-1,off,l05_exponential_kernel,0.01,102.5,0.01025,0,2746,42,43,44
+UNSW_NB15_1000,nNFST,70,,20,StandardScaler,-1,off,l05_exponential_kernel,0.01,105,0.0105,0,2746,42,43,44
+UNSW_NB15_1000,nNFST,71,,20,StandardScaler,-1,off,l05_exponential_kernel,0.01,107.5,0.01075,0,2746,42,43,44
+UNSW_NB15_1000,nNFST,72,,20,StandardScaler,-1,off,l05_exponential_kernel,0.01,110,0.011,0,2746,42,43,44
+UNSW_NB15_1000,nNFST,73,,30,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,90,0.009,0,2746,42,43,44
+UNSW_NB15_1000,nNFST,74,,30,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,92.5,0.00925,0,2746,42,43,44
+UNSW_NB15_1000,nNFST,75,,30,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,95,0.0095,0,2746,42,43,44
+UNSW_NB15_1000,nNFST,76,,30,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,97.5,0.00975,0,2746,42,43,44
+UNSW_NB15_1000,nNFST,77,,30,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,100,0.01,0,2746,42,43,44
+UNSW_NB15_1000,nNFST,78,,30,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,102.5,0.01025,0,2746,42,43,44
+UNSW_NB15_1000,nNFST,79,,30,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,105,0.0105,0,2746,42,43,44
+UNSW_NB15_1000,nNFST,80,,30,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,107.5,0.01075,0,2746,42,43,44
+UNSW_NB15_1000,nNFST,81,,30,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,110,0.011,0,2746,42,43,44
+UNSW_NB15_1000,nNFST,82,,30,StandardScaler,-1,off,l05_exponential_kernel,0.01,90,0.009,0,2746,42,43,44
+UNSW_NB15_1000,nNFST,83,,30,StandardScaler,-1,off,l05_exponential_kernel,0.01,92.5,0.00925,0,2746,42,43,44
+UNSW_NB15_1000,nNFST,84,,30,StandardScaler,-1,off,l05_exponential_kernel,0.01,95,0.0095,0,2746,42,43,44
+UNSW_NB15_1000,nNFST,85,,30,StandardScaler,-1,off,l05_exponential_kernel,0.01,97.5,0.00975,0,2746,42,43,44
+UNSW_NB15_1000,nNFST,86,,30,StandardScaler,-1,off,l05_exponential_kernel,0.01,100,0.01,0,2746,42,43,44
+UNSW_NB15_1000,nNFST,87,,30,StandardScaler,-1,off,l05_exponential_kernel,0.01,102.5,0.01025,0,2746,42,43,44
+UNSW_NB15_1000,nNFST,88,,30,StandardScaler,-1,off,l05_exponential_kernel,0.01,105,0.0105,0,2746,42,43,44
+UNSW_NB15_1000,nNFST,89,,30,StandardScaler,-1,off,l05_exponential_kernel,0.01,107.5,0.01075,0,2746,42,43,44
+UNSW_NB15_1000,nNFST,90,,30,StandardScaler,-1,off,l05_exponential_kernel,0.01,110,0.011,0,2746,42,43,44

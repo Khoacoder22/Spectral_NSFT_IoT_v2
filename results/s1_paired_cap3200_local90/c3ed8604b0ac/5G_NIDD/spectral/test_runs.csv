@@ -1,0 +1,4 @@
+﻿dataset,model,config_id,q,r,scaler,poly,filter,kernel,gamma_center,gamma_percent,gamma,previous_S1_choice,validation_train_cap,seed_1,seed_2,seed_3,seed,solver,n_train,n_eval,mcc,macro_f1,accuracy,fit_seconds,predict_seconds,validation_mcc
+5G_NIDD_1000,Spectral NFST,6,2,,StandardScaler,-1,off,l05_exponential_kernel,0.06,90,0.054,0,3200,42,43,44,42,SVD,6880,1800,0.9943787979818287,99.49999065590688,99.5,151.1823875,0.8943903999997929,0.9926996720494902
+5G_NIDD_1000,Spectral NFST,6,2,,StandardScaler,-1,off,l05_exponential_kernel,0.06,90,0.054,0,3200,42,43,44,43,SVD,6880,1800,0.9962538051433281,99.66707503351758,99.66666666666667,151.0299124999999,0.8791318000000956,0.9939186776397007
+5G_NIDD_1000,Spectral NFST,6,2,,StandardScaler,-1,off,l05_exponential_kernel,0.06,90,0.054,0,3200,42,43,44,44,SVD,6880,1800,0.9956281113427095,99.61096320883391,99.6111111111111,151.01453370000013,0.8983634999999595,0.993939451368339

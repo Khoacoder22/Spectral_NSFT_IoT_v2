@@ -1,0 +1,5 @@
+﻿dataset,model,cap,original_rank,original_config_id,original_scaler,original_filter,original_gamma,original_q,original_r,original_mcc_mean,original_macro_f1_mean,selected_config_id,selected_scaler,selected_filter,selected_gamma,selected_q,selected_r,selected_mcc_mean,selected_macro_f1_mean,delta_mcc,delta_f1_pp
+Edge_IIoTset_1000,Spectral NFST,3200,4,33,QuantileTransformer,off,0.0015,5,,0.8578310166281721,86.360571550205,62,QuantileTransformer,off,0.001425,8,,0.8758978736868963,88.3914420500063,0.01806685705872424,2.03087049980131
+Edge_IIoTset_1000,nNFST,3200,3,59,QuantileTransformer,off,0.03,,20,0.8340999992968454,84.46246492269384,1,QuantileTransformer,off,0.027,,5,0.8435029180310204,85.15997598174849,0.009402918734174981,0.6975110590546478
+5G_NIDD_1000,Spectral NFST,3200,3,8,StandardScaler,off,0.06,2,,0.9931155896998684,99.38849144791229,6,StandardScaler,off,0.054,2,,0.9935192670191766,99.42411374456441,0.0004036773193082377,0.03562229665212158
+5G_NIDD_1000,nNFST,3200,1,32,StandardScaler,off,0.000425,,10,0.9914820871801091,99.2440861465994,32,StandardScaler,off,0.000425,,10,0.9914820871801091,99.2440861465994,0.0,0.0

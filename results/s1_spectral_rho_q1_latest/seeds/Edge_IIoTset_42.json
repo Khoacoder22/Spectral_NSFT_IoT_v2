@@ -1,0 +1,21 @@
+{
+  "dataset": "Edge_IIoTset",
+  "seed": 42,
+  "config_id": "62",
+  "scaler": "QuantileTransformer",
+  "gamma": "0.001425",
+  "q": "8",
+  "poly": "-1",
+  "filter": "off",
+  "validation_train_cap": "3200",
+  "n_train": "11440",
+  "n_test": "3000",
+  "rho": null,
+  "selected_f1": 85.31422187265154,
+  "q1_f1": 51.97080227490364,
+  "q1_solver": "SVD+eigh (disk)",
+  "source": "SVD resume",
+  "rank": 10538,
+  "near_ties_lt_1e_10": 1594,
+  "selected_solver": "SVD"
+}

@@ -1,0 +1,114 @@
+{
+  "target": 3200,
+  "cap": 3200,
+  "measurements": [
+    {
+      "dataset": "N_BaIoT",
+      "seed": 42,
+      "scaler": "QuantileTransformer",
+      "poly": -1,
+      "available": 3527,
+      "n_classes": 9,
+      "n_eval": 924
+    },
+    {
+      "dataset": "N_BaIoT",
+      "seed": 42,
+      "scaler": "QuantileTransformer",
+      "poly": 0,
+      "available": 3520,
+      "n_classes": 9,
+      "n_eval": 924
+    },
+    {
+      "dataset": "N_BaIoT",
+      "seed": 42,
+      "scaler": "StandardScaler",
+      "poly": -1,
+      "available": 3545,
+      "n_classes": 9,
+      "n_eval": 924
+    },
+    {
+      "dataset": "N_BaIoT",
+      "seed": 42,
+      "scaler": "StandardScaler",
+      "poly": 0,
+      "available": 3538,
+      "n_classes": 9,
+      "n_eval": 924
+    },
+    {
+      "dataset": "N_BaIoT",
+      "seed": 43,
+      "scaler": "QuantileTransformer",
+      "poly": -1,
+      "available": 3527,
+      "n_classes": 9,
+      "n_eval": 924
+    },
+    {
+      "dataset": "N_BaIoT",
+      "seed": 43,
+      "scaler": "QuantileTransformer",
+      "poly": 0,
+      "available": 3523,
+      "n_classes": 9,
+      "n_eval": 924
+    },
+    {
+      "dataset": "N_BaIoT",
+      "seed": 43,
+      "scaler": "StandardScaler",
+      "poly": -1,
+      "available": 3527,
+      "n_classes": 9,
+      "n_eval": 924
+    },
+    {
+      "dataset": "N_BaIoT",
+      "seed": 43,
+      "scaler": "StandardScaler",
+      "poly": 0,
+      "available": 3523,
+      "n_classes": 9,
+      "n_eval": 924
+    },
+    {
+      "dataset": "N_BaIoT",
+      "seed": 44,
+      "scaler": "QuantileTransformer",
+      "poly": -1,
+      "available": 3528,
+      "n_classes": 9,
+      "n_eval": 924
+    },
+    {
+      "dataset": "N_BaIoT",
+      "seed": 44,
+      "scaler": "QuantileTransformer",
+      "poly": 0,
+      "available": 3520,
+      "n_classes": 9,
+      "n_eval": 924
+    },
+    {
+      "dataset": "N_BaIoT",
+      "seed": 44,
+      "scaler": "StandardScaler",
+      "poly": -1,
+      "available": 3545,
+      "n_classes": 9,
+      "n_eval": 924
+    },
+    {
+      "dataset": "N_BaIoT",
+      "seed": 44,
+      "scaler": "StandardScaler",
+      "poly": 0,
+      "available": 3537,
+      "n_classes": 9,
+      "n_eval": 924
+    }
+  ]
+}

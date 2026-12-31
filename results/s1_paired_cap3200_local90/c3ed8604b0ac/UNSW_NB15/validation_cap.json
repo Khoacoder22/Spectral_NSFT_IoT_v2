@@ -1,0 +1,114 @@
+{
+  "target": 3200,
+  "cap": 2746,
+  "measurements": [
+    {
+      "dataset": "UNSW_NB15",
+      "seed": 42,
+      "scaler": "QuantileTransformer",
+      "poly": -1,
+      "available": 2795,
+      "n_classes": 8,
+      "n_eval": 731
+    },
+    {
+      "dataset": "UNSW_NB15",
+      "seed": 42,
+      "scaler": "QuantileTransformer",
+      "poly": 0,
+      "available": 2761,
+      "n_classes": 8,
+      "n_eval": 731
+    },
+    {
+      "dataset": "UNSW_NB15",
+      "seed": 42,
+      "scaler": "StandardScaler",
+      "poly": -1,
+      "available": 2795,
+      "n_classes": 8,
+      "n_eval": 731
+    },
+    {
+      "dataset": "UNSW_NB15",
+      "seed": 42,
+      "scaler": "StandardScaler",
+      "poly": 0,
+      "available": 2761,
+      "n_classes": 8,
+      "n_eval": 731
+    },
+    {
+      "dataset": "UNSW_NB15",
+      "seed": 43,
+      "scaler": "QuantileTransformer",
+      "poly": -1,
+      "available": 2795,
+      "n_classes": 8,
+      "n_eval": 731
+    },
+    {
+      "dataset": "UNSW_NB15",
+      "seed": 43,
+      "scaler": "QuantileTransformer",
+      "poly": 0,
+      "available": 2754,
+      "n_classes": 8,
+      "n_eval": 731
+    },
+    {
+      "dataset": "UNSW_NB15",
+      "seed": 43,
+      "scaler": "StandardScaler",
+      "poly": -1,
+      "available": 2795,
+      "n_classes": 8,
+      "n_eval": 731
+    },
+    {
+      "dataset": "UNSW_NB15",
+      "seed": 43,
+      "scaler": "StandardScaler",
+      "poly": 0,
+      "available": 2754,
+      "n_classes": 8,
+      "n_eval": 731
+    },
+    {
+      "dataset": "UNSW_NB15",
+      "seed": 44,
+      "scaler": "QuantileTransformer",
+      "poly": -1,
+      "available": 2797,
+      "n_classes": 8,
+      "n_eval": 731
+    },
+    {
+      "dataset": "UNSW_NB15",
+      "seed": 44,
+      "scaler": "QuantileTransformer",
+      "poly": 0,
+      "available": 2757,
+      "n_classes": 8,
+      "n_eval": 731
+    },
+    {
+      "dataset": "UNSW_NB15",
+      "seed": 44,
+      "scaler": "StandardScaler",
+      "poly": -1,
+      "available": 2795,
+      "n_classes": 8,
+      "n_eval": 731
+    },
+    {
+      "dataset": "UNSW_NB15",
+      "seed": 44,
+      "scaler": "StandardScaler",
+      "poly": 0,
+      "available": 2756,
+      "n_classes": 8,
+      "n_eval": 731
+    }
+  ]
+}

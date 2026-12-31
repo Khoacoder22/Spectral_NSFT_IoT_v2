@@ -1,0 +1,44 @@
+{
+  "config": {
+    "dataset": "BoT_IoT_1000",
+    "model": "Spectral NFST",
+    "config_id": 3,
+    "q": 2,
+    "r": null,
+    "scaler": "QuantileTransformer",
+    "poly": -1,
+    "filter": "off",
+    "kernel": "l05_exponential_kernel",
+    "gamma_center": 0.0122,
+    "gamma_percent": 100,
+    "gamma": 0.0122,
+    "previous_S1_choice": 1,
+    "validation_train_cap": 800,
+    "seed_1": 42,
+    "seed_2": 43,
+    "seed_3": 44
+  },
+  "checks": [
+    {
+      "seed": 42,
+      "fast_ok": true,
+      "solver": "Cholesky-QR",
+      "differing_labels": 0,
+      "max_distance_diff": 5.988265439071938e-14
+    },
+    {
+      "seed": 43,
+      "fast_ok": true,
+      "solver": "Cholesky-QR",
+      "differing_labels": 0,
+      "max_distance_diff": 5.843242556480277e-14
+    },
+    {
+      "seed": 44,
+      "fast_ok": true,
+      "solver": "Cholesky-QR",
+      "differing_labels": 0,
+      "max_distance_diff": 2.853134395408574e-13
+    }
+  ]
+}

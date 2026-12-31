@@ -1,0 +1,21 @@
+{
+  "dataset": "IoTID20",
+  "seed": 43,
+  "config_id": "25",
+  "scaler": "QuantileTransformer",
+  "gamma": "0.00077",
+  "q": "4",
+  "poly": "-1",
+  "filter": "off",
+  "validation_train_cap": "3200",
+  "n_train": "7680",
+  "n_test": "2000",
+  "rho": 3.687707165564487,
+  "selected_f1": 91.40637757260016,
+  "q1_f1": 72.4546435216842,
+  "q1_solver": "SVD+eigh (disk)",
+  "source": "SVD resume",
+  "rank": 7677,
+  "near_ties_lt_1e_10": 136,
+  "selected_solver": "SVD"
+}

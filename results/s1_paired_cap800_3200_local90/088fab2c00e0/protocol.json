@@ -1,0 +1,223 @@
+{
+  "script": "e0dd1b345b5295b019ae34a03a50491106a4c4d8d2e922a56d6f84367b299cf8",
+  "sources": {
+    "run_table7_2k_12models.py": "8beffa67fe81079d2318d7181a7f4dd3abc2214ce3910bad2be2fbb85f9d70e3",
+    "run_table7_s1_equal_tuning.py": "52cd67231abe97c5589c692298871bf4a07f3c87aad53998b5190c305da0a78c",
+    "run_table7_spectral_fullgrid.py": "d9e0e0ac842fd46b1736c50081efa4247de7f6411a25a94572a72ff2ab822b74",
+    "run_s1_fair.py": "3e7ef6c5155e15102a43ee3ac86c5c11cec5707fc70c768485ef7a45d731c388",
+    "run_nnfst_paper.py": "263a82cd1c7e2b2f8c64c46793228c823782e4c4146e24eb3b3ccd078f22ea6c",
+    "nNFST.py": "e64bc67015604aaddb680173dce6654558f1d4c21613799ab69495775774699a",
+    "cpai/models.py": "bdfb8cbaebb9def58d49197cb673c00298eadea394423f7a94d5f3bcb5ca0ac2",
+    "cpai/kernels.py": "e909603e2fd75d8c651ee740bf558a3162be12f79d2cf0ce81a9d21fdffb43fc",
+    "cpai/datasets.py": "44ec42016d0ac3856a288144ac7b1c9d4e827c7a99dd62fc42bd38f6aef51baa",
+    "cpai/preprocessing.py": "073a2d6e80fc7e222f850371b8b8ec3ad33b48a5b89718f6bbe15d74ff20f7ba",
+    "cpai/gaussian_elim.py": "a0e269917a92d896b7e5a61fb13d2c504ff4042e1634d1301fafc55641a13043"
+  },
+  "data": {
+    "BoT_IoT": "25c12e948e3f91178e232de8d220995f16f8034916cb6611bd56945849cae1b9",
+    "IoTID20": "01002ec1f87086201a1567876b94ef86c2a9044f50c330bc7b3acb5f17fd5625",
+    "ToN_IoT": "0df3db07bee1bfdd5c161946bb81110e1fd2d48bfd9e420d7b7f78ba15fb76ce",
+    "N_BaIoT": "754b5d305b7af9d5cb61043a2bee5919c295bbf50e5f6e4596e4f2398247f8b6",
+    "CIC_IoT2023": "a076ba254bd1bd38d8baa6d2ea0630fa505575b57a8b4981b6969bed43724824",
+    "Edge_IIoTset": "79fa264f65104b01642b6b708d9c5c91c0ba9ab638fb4a37fa1b5118a5373be6",
+    "5G_NIDD": "ef473730a5e92ddfbb59baabc83f22233201a6daeec47e0dce55dc8b628b41da",
+    "UNSW_NB15": "0b506764e6ecd4297a7e4adae7a1734ef8a1d75085fbfe2d836ea6519aae0f44"
+  },
+  "versions": [
+    "1.26.4",
+    "1.15.3",
+    "1.0.2",
+    "2.3.3"
+  ],
+  "settings": {
+    "BoT_IoT": {
+      "limit": 1000,
+      "spectral": [
+        "0.0122",
+        2,
+        -1,
+        "QuantileTransformer"
+      ],
+      "nnfst": [
+        "0.01",
+        30,
+        -1,
+        "QuantileTransformer"
+      ]
+    },
+    "IoTID20": {
+      "limit": 2000,
+      "spectral": [
+        "0.0007",
+        3,
+        -1,
+        "QuantileTransformer"
+      ],
+      "nnfst": [
+        "0.01",
+        30,
+        -1,
+        "StandardScaler"
+      ]
+    },
+    "ToN_IoT": {
+      "limit": 2000,
+      "spectral": [
+        "0.00124",
+        2,
+        -1,
+        "QuantileTransformer"
+      ],
+      "nnfst": [
+        "0.01",
+        15,
+        0,
+        "StandardScaler"
+      ]
+    },
+    "N_BaIoT": {
+      "limit": 1000,
+      "spectral": [
+        "0.001",
+        5,
+        -1,
+        "QuantileTransformer"
+      ],
+      "nnfst": [
+        "0.001",
+        15,
+        0,
+        "QuantileTransformer"
+      ]
+    },
+    "CIC_IoT2023": {
+      "limit": 1000,
+      "spectral": [
+        "0.072",
+        3,
+        -1,
+        "QuantileTransformer"
+      ],
+      "nnfst": [
+        "0.01",
+        30,
+        -1,
+        "QuantileTransformer"
+      ]
+    },
+    "Edge_IIoTset": {
+      "limit": 1000,
+      "spectral": [
+        "0.0015",
+        5,
+        -1,
+        "QuantileTransformer"
+      ],
+      "nnfst": [
+        "0.03",
+        20,
+        -1,
+        "QuantileTransformer"
+      ]
+    },
+    "5G_NIDD": {
+      "limit": 1000,
+      "spectral": [
+        "0.06",
+        2,
+        -1,
+        "StandardScaler"
+      ],
+      "nnfst": [
+        "0.000425",
+        10,
+        -1,
+        "StandardScaler"
+      ]
+    },
+    "UNSW_NB15": {
+      "limit": 1000,
+      "spectral": [
+        "0.072",
+        3,
+        0,
+        "QuantileTransformer"
+      ],
+      "nnfst": [
+        "0.01",
+        10,
+        -1,
+        "QuantileTransformer"
+      ]
+    }
+  },
+  "target_cap": {
+    "BoT_IoT": 800,
+    "IoTID20": 3200,
+    "ToN_IoT": 3200,
+    "N_BaIoT": 3200,
+    "CIC_IoT2023": 3200,
+    "Edge_IIoTset": 3200,
+    "5G_NIDD": 800,
+    "UNSW_NB15": 800
+  },
+  "cap_policy": "Common feasible per-dataset count after LOF and optional filtering",
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "kernel": "l05_exponential_kernel",
+  "scalers": [
+    "QuantileTransformer",
+    "StandardScaler"
+  ],
+  "q": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "r": [
+    5,
+    10,
+    15,
+    20,
+    30
+  ],
+  "gamma_percent": {
+    "Spectral NFST": [
+      90,
+      95,
+      100,
+      105,
+      110
+    ],
+    "nNFST": [
+      90,
+      92.5,
+      95,
+      97.5,
+      100,
+      102.5,
+      105,
+      107.5,
+      110
+    ]
+  },
+  "fast_test_candidates": [
+    "BoT_IoT",
+    "CIC_IoT2023",
+    "UNSW_NB15"
+  ],
+  "nn_disk_test": [
+    "ToN_IoT"
+  ],
+  "validation": "20% of shared outer training pool, seed + 101101",
+  "selection": "Highest mean validation MCC, lowest sample SD, lowest config_id"
+}

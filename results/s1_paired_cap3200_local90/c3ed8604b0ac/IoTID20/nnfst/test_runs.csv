@@ -1,0 +1,4 @@
+﻿dataset,model,config_id,q,r,scaler,poly,filter,kernel,gamma_center,gamma_percent,gamma,previous_S1_choice,validation_train_cap,seed_1,seed_2,seed_3,seed,solver,n_train,n_eval,mcc,macro_f1,accuracy,fit_seconds,predict_seconds,validation_mcc
+IoTID20_2000,nNFST,85,,30,StandardScaler,-1,off,l05_exponential_kernel,0.01,97.5,0.00975,0,3200,42,43,44,42,nNFST-eigh,7680,2000,0.923420830621522,93.87524590835716,93.85,315.16872690001037,12.128926200093701,0.9010148856566561
+IoTID20_2000,nNFST,85,,30,StandardScaler,-1,off,l05_exponential_kernel,0.01,97.5,0.00975,0,3200,42,43,44,43,nNFST-eigh,7680,2000,0.9132551481323241,93.03786214165955,93.05,444.9404816000024,12.184300899971277,0.8922432874159386
+IoTID20_2000,nNFST,85,,30,StandardScaler,-1,off,l05_exponential_kernel,0.01,97.5,0.00975,0,3200,42,43,44,44,nNFST-eigh,7680,2000,0.9296126626170181,94.36386460141222,94.35,314.63389559998177,7.58332870004233,0.9123809763179431

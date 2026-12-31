@@ -1,0 +1,4 @@
+﻿dataset,model,config_id,q,r,scaler,poly,filter,kernel,gamma_center,gamma_percent,gamma,previous_S1_choice,validation_train_cap,seed_1,seed_2,seed_3,seed,solver,n_train,n_eval,mcc,macro_f1,accuracy,fit_seconds,predict_seconds,validation_mcc
+ToN_IoT_2000,Spectral NFST,3,2,,QuantileTransformer,-1,off,l05_exponential_kernel,0.00124,100,0.00124,1,3200,42,43,44,42,SVD,13836,3621,0.992183085064001,99.30225967603508,99.33719966859982,1381.639367600088,3.138543900102377,0.9822760968153781
+ToN_IoT_2000,Spectral NFST,3,2,,QuantileTransformer,-1,off,l05_exponential_kernel,0.00124,100,0.00124,1,3200,42,43,44,43,SVD,13836,3621,0.9954396653598038,99.5936990367526,99.61336647334991,1268.8682932000374,2.9646124000428244,0.9822823015567329
+ToN_IoT_2000,Spectral NFST,3,2,,QuantileTransformer,-1,off,l05_exponential_kernel,0.00124,100,0.00124,1,3200,42,43,44,44,SVD,13836,3621,0.9863257114909034,98.7936691353887,98.84009942004971,1279.2656435999088,2.986034500063397,0.9847972111243382

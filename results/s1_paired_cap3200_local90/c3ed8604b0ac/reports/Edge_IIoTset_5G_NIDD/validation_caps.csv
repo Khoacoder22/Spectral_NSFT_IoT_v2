@@ -1,0 +1,13 @@
+﻿dataset,seed,scaler,poly,available,n_classes,n_eval,target_cap,actual_cap
+Edge_IIoTset,42,QuantileTransformer,-1,5896,15,1540,3200,3200
+Edge_IIoTset,42,StandardScaler,-1,5877,15,1540,3200,3200
+Edge_IIoTset,43,QuantileTransformer,-1,5878,15,1540,3200,3200
+Edge_IIoTset,43,StandardScaler,-1,5876,15,1540,3200,3200
+Edge_IIoTset,44,QuantileTransformer,-1,5867,15,1540,3200,3200
+Edge_IIoTset,44,StandardScaler,-1,5886,15,1540,3200,3200
+5G_NIDD,42,QuantileTransformer,-1,3527,9,924,3200,3200
+5G_NIDD,42,StandardScaler,-1,3527,9,924,3200,3200
+5G_NIDD,43,QuantileTransformer,-1,3527,9,924,3200,3200
+5G_NIDD,43,StandardScaler,-1,3527,9,924,3200,3200
+5G_NIDD,44,QuantileTransformer,-1,3527,9,924,3200,3200
+5G_NIDD,44,StandardScaler,-1,3527,9,924,3200,3200

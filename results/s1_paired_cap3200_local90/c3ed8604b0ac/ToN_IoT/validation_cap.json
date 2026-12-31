@@ -1,0 +1,114 @@
+{
+  "target": 3200,
+  "cap": 3200,
+  "measurements": [
+    {
+      "dataset": "ToN_IoT",
+      "seed": 42,
+      "scaler": "QuantileTransformer",
+      "poly": -1,
+      "available": 7105,
+      "n_classes": 8,
+      "n_eval": 1860
+    },
+    {
+      "dataset": "ToN_IoT",
+      "seed": 42,
+      "scaler": "QuantileTransformer",
+      "poly": 0,
+      "available": 6987,
+      "n_classes": 8,
+      "n_eval": 1860
+    },
+    {
+      "dataset": "ToN_IoT",
+      "seed": 42,
+      "scaler": "StandardScaler",
+      "poly": -1,
+      "available": 7105,
+      "n_classes": 8,
+      "n_eval": 1860
+    },
+    {
+      "dataset": "ToN_IoT",
+      "seed": 42,
+      "scaler": "StandardScaler",
+      "poly": 0,
+      "available": 6992,
+      "n_classes": 8,
+      "n_eval": 1860
+    },
+    {
+      "dataset": "ToN_IoT",
+      "seed": 43,
+      "scaler": "QuantileTransformer",
+      "poly": -1,
+      "available": 7105,
+      "n_classes": 8,
+      "n_eval": 1860
+    },
+    {
+      "dataset": "ToN_IoT",
+      "seed": 43,
+      "scaler": "QuantileTransformer",
+      "poly": 0,
+      "available": 6977,
+      "n_classes": 8,
+      "n_eval": 1860
+    },
+    {
+      "dataset": "ToN_IoT",
+      "seed": 43,
+      "scaler": "StandardScaler",
+      "poly": -1,
+      "available": 7105,
+      "n_classes": 8,
+      "n_eval": 1860
+    },
+    {
+      "dataset": "ToN_IoT",
+      "seed": 43,
+      "scaler": "StandardScaler",
+      "poly": 0,
+      "available": 6980,
+      "n_classes": 8,
+      "n_eval": 1860
+    },
+    {
+      "dataset": "ToN_IoT",
+      "seed": 44,
+      "scaler": "QuantileTransformer",
+      "poly": -1,
+      "available": 7105,
+      "n_classes": 8,
+      "n_eval": 1860
+    },
+    {
+      "dataset": "ToN_IoT",
+      "seed": 44,
+      "scaler": "QuantileTransformer",
+      "poly": 0,
+      "available": 6994,
+      "n_classes": 8,
+      "n_eval": 1860
+    },
+    {
+      "dataset": "ToN_IoT",
+      "seed": 44,
+      "scaler": "StandardScaler",
+      "poly": -1,
+      "available": 7105,
+      "n_classes": 8,
+      "n_eval": 1860
+    },
+    {
+      "dataset": "ToN_IoT",
+      "seed": 44,
+      "scaler": "StandardScaler",
+      "poly": 0,
+      "available": 7008,
+      "n_classes": 8,
+      "n_eval": 1860
+    }
+  ]
+}

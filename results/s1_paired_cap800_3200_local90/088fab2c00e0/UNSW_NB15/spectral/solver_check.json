@@ -1,0 +1,44 @@
+{
+  "config": {
+    "dataset": "UNSW_NB15_1000",
+    "model": "Spectral NFST",
+    "config_id": 3,
+    "q": 2,
+    "r": null,
+    "scaler": "QuantileTransformer",
+    "poly": 0,
+    "filter": "on",
+    "kernel": "l05_exponential_kernel",
+    "gamma_center": 0.072,
+    "gamma_percent": 100,
+    "gamma": 0.072,
+    "previous_S1_choice": 0,
+    "validation_train_cap": 800,
+    "seed_1": 42,
+    "seed_2": 43,
+    "seed_3": 44
+  },
+  "checks": [
+    {
+      "seed": 42,
+      "fast_ok": true,
+      "solver": "Cholesky-Householder-eigh",
+      "differing_labels": 0,
+      "max_distance_diff": 1.9743281662321088e-11
+    },
+    {
+      "seed": 43,
+      "fast_ok": true,
+      "solver": "Cholesky-Householder-eigh",
+      "differing_labels": 0,
+      "max_distance_diff": 5.77793021760975e-13
+    },
+    {
+      "seed": 44,
+      "fast_ok": true,
+      "solver": "Cholesky-Householder-eigh",
+      "differing_labels": 0,
+      "max_distance_diff": 6.805441626900333e-13
+    }
+  ]
+}

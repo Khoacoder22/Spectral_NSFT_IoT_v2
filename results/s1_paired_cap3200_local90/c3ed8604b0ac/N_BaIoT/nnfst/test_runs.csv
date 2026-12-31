@@ -1,0 +1,4 @@
+﻿dataset,model,config_id,q,r,scaler,poly,filter,kernel,gamma_center,gamma_percent,gamma,previous_S1_choice,validation_train_cap,seed_1,seed_2,seed_3,seed,solver,n_train,n_eval,mcc,macro_f1,accuracy,fit_seconds,predict_seconds,validation_mcc
+N_BaIoT_1000,nNFST,1,,5,QuantileTransformer,0,on,l05_exponential_kernel,0.001,90,0.0009,0,3200,42,43,44,42,nNFST-eigh,6853,1800,0.9981274260071088,99.83360488859118,99.83333333333333,380.9922820000211,17.736184500041418,0.9939265440492406
+N_BaIoT_1000,nNFST,1,,5,QuantileTransformer,0,on,l05_exponential_kernel,0.001,90,0.0009,0,3200,42,43,44,43,nNFST-eigh,6854,1800,0.9968770768294067,99.7222187499262,99.72222222222223,271.49870260001626,9.477560499915853,0.9963511921858753
+N_BaIoT_1000,nNFST,1,,5,QuantileTransformer,0,on,l05_exponential_kernel,0.001,90,0.0009,0,3200,42,43,44,44,nNFST-eigh,6858,1800,0.9912720285120642,99.22416738176031,99.22222222222223,172.95646779995877,9.44507000001613,0.9914899675003002

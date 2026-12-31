@@ -1,0 +1,60 @@
+{
+  "target": 3200,
+  "cap": 3200,
+  "measurements": [
+    {
+      "dataset": "Edge_IIoTset",
+      "seed": 42,
+      "scaler": "QuantileTransformer",
+      "poly": -1,
+      "available": 5896,
+      "n_classes": 15,
+      "n_eval": 1540
+    },
+    {
+      "dataset": "Edge_IIoTset",
+      "seed": 42,
+      "scaler": "StandardScaler",
+      "poly": -1,
+      "available": 5877,
+      "n_classes": 15,
+      "n_eval": 1540
+    },
+    {
+      "dataset": "Edge_IIoTset",
+      "seed": 43,
+      "scaler": "QuantileTransformer",
+      "poly": -1,
+      "available": 5878,
+      "n_classes": 15,
+      "n_eval": 1540
+    },
+    {
+      "dataset": "Edge_IIoTset",
+      "seed": 43,
+      "scaler": "StandardScaler",
+      "poly": -1,
+      "available": 5876,
+      "n_classes": 15,
+      "n_eval": 1540
+    },
+    {
+      "dataset": "Edge_IIoTset",
+      "seed": 44,
+      "scaler": "QuantileTransformer",
+      "poly": -1,
+      "available": 5867,
+      "n_classes": 15,
+      "n_eval": 1540
+    },
+    {
+      "dataset": "Edge_IIoTset",
+      "seed": 44,
+      "scaler": "StandardScaler",
+      "poly": -1,
+      "available": 5886,
+      "n_classes": 15,
+      "n_eval": 1540
+    }
+  ]
+}

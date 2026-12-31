@@ -1,0 +1,4 @@
+﻿dataset,model,config_id,q,r,scaler,poly,filter,kernel,gamma_center,gamma_percent,gamma,previous_S1_choice,validation_train_cap,seed_1,seed_2,seed_3,seed,solver,n_train,n_eval,mcc,macro_f1,accuracy,fit_seconds,predict_seconds,validation_mcc
+UNSW_NB15_1000,nNFST,23,,10,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,100,0.01,1,800,42,43,44,42,nNFST-eigh,5492,1435,0.5745140453146054,62.00134954544421,61.951219512195124,59.83489879999979,2.263758600000074,0.5302219450624096
+UNSW_NB15_1000,nNFST,23,,10,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,100,0.01,1,800,42,43,44,43,nNFST-eigh,5492,1435,0.5851976550027845,63.8277949832083,62.926829268292686,60.27760370000033,2.250892699999895,0.565641193384898
+UNSW_NB15_1000,nNFST,23,,10,QuantileTransformer,-1,off,l05_exponential_kernel,0.01,100,0.01,1,800,42,43,44,44,nNFST-eigh,5492,1435,0.5646031163741405,62.040776476658685,61.46341463414634,60.078806700000314,2.233519699999306,0.5670519891605486

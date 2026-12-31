@@ -1,0 +1,53 @@
+{
+  "config": {
+    "dataset": "ToN_IoT_2000",
+    "model": "nNFST",
+    "config_id": 86,
+    "q": null,
+    "r": 30,
+    "scaler": "StandardScaler",
+    "poly": 0,
+    "filter": "on",
+    "kernel": "l05_exponential_kernel",
+    "gamma_center": 0.01,
+    "gamma_percent": 100,
+    "gamma": 0.01,
+    "previous_S1_choice": 0,
+    "validation_train_cap": 3200,
+    "seed_1": 42,
+    "seed_2": 43,
+    "seed_3": 44
+  },
+  "checks": [
+    {
+      "seed": 42,
+      "fast_ok": true,
+      "solver": "nNFST-eigh-disk",
+      "absolute_differences": {
+        "macro_f1": 0.0,
+        "mcc": 0.0,
+        "accuracy": 0.0
+      }
+    },
+    {
+      "seed": 43,
+      "fast_ok": true,
+      "solver": "nNFST-eigh-disk",
+      "absolute_differences": {
+        "macro_f1": 0.0,
+        "mcc": 0.0,
+        "accuracy": 0.0
+      }
+    },
+    {
+      "seed": 44,
+      "fast_ok": true,
+      "solver": "nNFST-eigh-disk",
+      "absolute_differences": {
+        "macro_f1": 0.0,
+        "mcc": 0.0,
+        "accuracy": 0.0
+      }
+    }
+  ]
+}

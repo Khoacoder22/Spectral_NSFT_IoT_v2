@@ -1,0 +1,60 @@
+{
+  "target": 3200,
+  "cap": 3200,
+  "measurements": [
+    {
+      "dataset": "IoTID20",
+      "seed": 42,
+      "scaler": "QuantileTransformer",
+      "poly": -1,
+      "available": 3912,
+      "n_classes": 5,
+      "n_eval": 1019
+    },
+    {
+      "dataset": "IoTID20",
+      "seed": 42,
+      "scaler": "StandardScaler",
+      "poly": -1,
+      "available": 3912,
+      "n_classes": 5,
+      "n_eval": 1019
+    },
+    {
+      "dataset": "IoTID20",
+      "seed": 43,
+      "scaler": "QuantileTransformer",
+      "poly": -1,
+      "available": 3912,
+      "n_classes": 5,
+      "n_eval": 1019
+    },
+    {
+      "dataset": "IoTID20",
+      "seed": 43,
+      "scaler": "StandardScaler",
+      "poly": -1,
+      "available": 3912,
+      "n_classes": 5,
+      "n_eval": 1019
+    },
+    {
+      "dataset": "IoTID20",
+      "seed": 44,
+      "scaler": "QuantileTransformer",
+      "poly": -1,
+      "available": 3912,
+      "n_classes": 5,
+      "n_eval": 1019
+    },
+    {
+      "dataset": "IoTID20",
+      "seed": 44,
+      "scaler": "StandardScaler",
+      "poly": -1,
+      "available": 3912,
+      "n_classes": 5,
+      "n_eval": 1019
+    }
+  ]
+}

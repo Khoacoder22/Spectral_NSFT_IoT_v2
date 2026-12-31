@@ -1,0 +1,4 @@
+﻿dataset,model,config_id,q,r,scaler,poly,filter,kernel,gamma_center,gamma_percent,gamma,previous_S1_choice,validation_train_cap,seed_1,seed_2,seed_3,seed,solver,n_train,n_eval,mcc,macro_f1,accuracy,fit_seconds,predict_seconds,validation_mcc
+BoT_IoT_1000,nNFST,87,,30,StandardScaler,-1,off,l05_exponential_kernel,0.01,102.5,0.01025,0,3200,42,43,44,42,nNFST-eigh,7729,2024,0.99159110062337,99.08552052041074,99.30830039525692,194.5961444999557,2.3184236000524834,0.9953306935940052
+BoT_IoT_1000,nNFST,87,,30,StandardScaler,-1,off,l05_exponential_kernel,0.01,102.5,0.01025,0,3200,42,43,44,43,nNFST-eigh,7729,2024,0.9874010746324058,98.60471356983602,98.96245059288538,194.2919363999972,2.276881600031629,0.9906691202149153
+BoT_IoT_1000,nNFST,87,,30,StandardScaler,-1,off,l05_exponential_kernel,0.01,102.5,0.01025,0,3200,42,43,44,44,nNFST-eigh,7729,2024,0.99219799963515,99.13577880538782,99.35770750988142,194.70198140002321,2.2753692000405863,0.9953386590032083

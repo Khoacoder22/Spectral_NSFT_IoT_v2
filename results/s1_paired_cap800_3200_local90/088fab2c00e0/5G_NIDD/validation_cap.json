@@ -1,0 +1,60 @@
+{
+  "target": 800,
+  "cap": 800,
+  "measurements": [
+    {
+      "dataset": "5G_NIDD",
+      "seed": 42,
+      "scaler": "QuantileTransformer",
+      "poly": -1,
+      "available": 3527,
+      "n_classes": 9,
+      "n_eval": 924
+    },
+    {
+      "dataset": "5G_NIDD",
+      "seed": 42,
+      "scaler": "StandardScaler",
+      "poly": -1,
+      "available": 3527,
+      "n_classes": 9,
+      "n_eval": 924
+    },
+    {
+      "dataset": "5G_NIDD",
+      "seed": 43,
+      "scaler": "QuantileTransformer",
+      "poly": -1,
+      "available": 3527,
+      "n_classes": 9,
+      "n_eval": 924
+    },
+    {
+      "dataset": "5G_NIDD",
+      "seed": 43,
+      "scaler": "StandardScaler",
+      "poly": -1,
+      "available": 3527,
+      "n_classes": 9,
+      "n_eval": 924
+    },
+    {
+      "dataset": "5G_NIDD",
+      "seed": 44,
+      "scaler": "QuantileTransformer",
+      "poly": -1,
+      "available": 3527,
+      "n_classes": 9,
+      "n_eval": 924
+    },
+    {
+      "dataset": "5G_NIDD",
+      "seed": 44,
+      "scaler": "StandardScaler",
+      "poly": -1,
+      "available": 3527,
+      "n_classes": 9,
+      "n_eval": 924
+    }
+  ]
+}

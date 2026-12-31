@@ -1,0 +1,4 @@
+﻿dataset,model,config_id,q,r,scaler,poly,filter,kernel,gamma_center,gamma_percent,gamma,previous_S1_choice,validation_train_cap,seed_1,seed_2,seed_3,seed,solver,n_train,n_eval,mcc,macro_f1,accuracy,fit_seconds,predict_seconds,validation_mcc
+Edge_IIoTset_1000,nNFST,1,,5,QuantileTransformer,-1,off,l05_exponential_kernel,0.03,90,0.027,0,3200,42,43,44,42,nNFST-eigh,11440,3000,0.8383244603949601,84.69562267682839,84.6,1208.367089,16.483548400000018,0.8784663555654311
+Edge_IIoTset_1000,nNFST,1,,5,QuantileTransformer,-1,off,l05_exponential_kernel,0.03,90,0.027,0,3200,42,43,44,43,nNFST-eigh,11440,3000,0.8334306284397724,83.81978966827171,84.16666666666667,566.4806939,9.719937399999935,0.8274693255945466
+Edge_IIoTset_1000,nNFST,1,,5,QuantileTransformer,-1,off,l05_exponential_kernel,0.03,90,0.027,0,3200,42,43,44,44,nNFST-eigh,11440,3000,0.8298790511451041,83.67063388697828,83.8,561.486729,9.822572799999989,0.8245730729330837
